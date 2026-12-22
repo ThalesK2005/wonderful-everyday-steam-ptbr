@@ -5,7 +5,7 @@
 ![Progresso](https://img.shields.io/badge/Roteiros-5.352%2F5.352%20(100%25)-brightgreen?style=flat-square)
 ![Plataforma](https://img.shields.io/badge/Plataforma-Windows-0078d6?style=flat-square)
 
-Patch de tradução feita por mim para **Português do Brasil (PT-BR)** da edição **Steam** de ***Wonderful Everyday: Down the Rabbit-Hole*** (*Subarashiki Hibi ~Furenzoku Sonzai~* / *Subahibi*).
+Patch de tradução feita por fãs para **Português do Brasil (PT-BR)** da edição **Steam** de ***Wonderful Everyday: Down the Rabbit-Hole*** (*Subarashiki Hibi ~Furenzoku Sonzai~* / *Subahibi*).
 
 ---
 
@@ -45,52 +45,39 @@ Como os versos da abertura do jogo aparecem em tela como imagens pré-renderizad
 
 ---
 
-## Como instalar (passo a passo)
+## Como instalar (super simples — não precisa instalar nada extra!)
 
 ### Pré-requisitos
-1. Possuir uma cópia original de ***Wonderful Everyday: Down the Rabbit-Hole*** instalada pela **Steam** (Windows).
-2. Ter o **[Node.js](https://nodejs.org/)** instalado (versão **18 ou superior** — basta baixar a versão **LTS** no site oficial e avançar até concluir).
+- Possuir uma cópia original de ***Wonderful Everyday: Down the Rabbit-Hole*** instalada pela **Steam** (Windows 10/11).
+- **Não precisa instalar Node.js, Python nem nenhum programa extra!**
 
-### Instalação fácil (1 clique no Windows)
+### Passo a passo (Instalador gráfico `.exe`)
 
-1. Clique no botão verde **`<> Code`** no topo desta página e depois em **`Download ZIP`**.
-2. Extraia o arquivo `.zip` em qualquer pasta do seu PC (por exemplo, na Área de Trabalho ou em Documentos).
+1. Vá na aba **[Releases](../../releases)** à direita (ou clique na versão mais recente) e baixe o arquivo **`.zip`**.
+2. Extraia **todo o conteúdo do `.zip`** para qualquer pasta do seu PC (por exemplo, Área de Trabalho ou Downloads).
 3. **Feche o jogo** caso ele esteja aberto.
-4. Dê um **duplo clique** em **`Instalar-Traducao.bat`**.
-5. Aguarde aparecer a mensagem **`Instalação concluída!`** e pressione qualquer tecla para fechar a janela.
-6. Abra o jogo normalmente pela **Steam** e divirta-se!
+4. Dê um **duplo clique** em **`Instalar-WonderfulEveryday-PTBR.exe`**.
+   - *(Se o Windows SmartScreen mostrar aviso por ser um executável de fãs sem assinatura paga, clique em **"Mais informações"** → **"Executar assim mesmo"**. O código-fonte completo do instalador está aberto em [`installer-src/Installer.cs`](./installer-src/Installer.cs) para conferência!)*
+5. O instalador já **detecta sua pasta da Steam automaticamente** (se estiver em outro lugar, clique em **"Procurar..."**).
+6. Clique no botão azul **"Instalar Tradução PT-BR"**, aguarde concluir e abra o jogo normalmente pela **Steam**!
 
-> O instalador detecta automaticamente sua pasta da Steam (em `C:\`, `D:\`, `E:\` ou `F:\`), verifica a integridade original dos arquivos e cria um **backup automático** com verificação SHA-256 em `.ptbr-steam-backup` dentro da pasta do jogo.
+> O instalador verifica a integridade original dos arquivos e cria um **backup automático** com verificação SHA-256 em `.ptbr-steam-backup` dentro da pasta do jogo.
 
-### Instalação manual (se o jogo estiver em outra pasta)
+### Como desinstalar / voltar ao original
 
-Se o instalador não encontrar a pasta do jogo automaticamente, abra o **PowerShell** ou **Prompt de Comando (CMD)** dentro da pasta extraída do patch e rode:
+- **Opção 1 (pelo instalador):** Abra **`Instalar-WonderfulEveryday-PTBR.exe`** e clique em **"Restaurar Original"**.
+- **Opção 2 (pela Steam):** Clique com o botão direito no jogo na Steam → **Propriedades** → **Arquivos Instalados** → **Verificar integridade dos arquivos**.
 
-```powershell
-node install.mjs install --game "CAMINHO\PARA\Wonderful Everyday Down the Rabbit-Hole"
-```
+<details>
+<summary>Alternativa avançada via linha de comando (Node.js)</summary>
 
-**Exemplo:**
+Se preferir usar via terminal com Node.js 18+:
 ```powershell
 node install.mjs install --game "E:\SteamLibrary\steamapps\common\Wonderful Everyday Down the Rabbit-Hole"
-```
-
-Outros comandos úteis:
-```powershell
-# Verificar se o patch está íntegro e instalado corretamente:
 node install.mjs verify
-
-# Restaurar o jogo 100% ao inglês original da Steam:
 node install.mjs restore
 ```
-
----
-
-## Como desinstalar / voltar ao original
-
-Você pode reverter o jogo a qualquer momento de duas formas:
-- **Opção 1 (1 clique):** Feche o jogo e dê um duplo clique em **`Restaurar-Original.bat`**. Ele restaura os arquivos exatos do backup original.
-- **Opção 2 (pela Steam):** Clique com o botão direito no jogo na Biblioteca da Steam → **Propriedades** → **Arquivos Instalados** → **Verificar integridade dos arquivos**.
+</details>
 
 ---
 
@@ -106,12 +93,12 @@ Para manter a tradução **100% jogável, limpa e sem modificar `BGI.exe`**:
 
 ## Problemas comuns (FAQ)
 
-- **`'node' não é reconhecido como um comando interno ou externo`**
-  → Instale o [Node.js (LTS)](https://nodejs.org/) e, depois de instalar, abra novamente o `Instalar-Traducao.bat`.
-- **`Pasta do jogo não detectada automaticamente`**
-  → Use o comando manual com `--game "caminho\da\pasta"` mostrado acima (é a pasta que contém `BGI.exe`).
+- **`Windows protegeu o computador` (SmartScreen)**
+  → Acontece porque projetos gratuitos de fãs não possuem certificado comercial pago. Clique em **"Mais informações"** → **"Executar assim mesmo"** (ou inspecione o código-fonte em [`installer-src/Installer.cs`](./installer-src/Installer.cs)).
+- **`patch-manifest.json não encontrado`**
+  → Extraia **todos** os arquivos do `.zip` para uma mesma pasta antes de abrir o `.exe` (não execute de dentro do `.zip`).
 - **`Feche o jogo (BGI.exe) antes de instalar ou restaurar`**
-  → Encerre o jogo completamente antes de rodar o instalador ou o restaurador.
+  → Encerre o jogo completamente antes de clicar em Instalar ou Restaurar.
 - **`Roteiro incompatível (SHA-256 diferente do esperado)`**
   → Você provavelmente já tem outro patch instalado ou arquivos modificados. Use **Verificar integridade dos arquivos** na Steam antes de aplicar esta tradução.
 
