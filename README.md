@@ -5,7 +5,7 @@
 ![Progresso](https://img.shields.io/badge/Roteiros-5.352%2F5.352%20(100%25)-brightgreen?style=flat-square)
 ![Plataforma](https://img.shields.io/badge/Plataforma-Windows-0078d6?style=flat-square)
 
-Patch de tradução feita por fãs para **Português do Brasil (PT-BR)** da edição **Steam** de ***Wonderful Everyday: Down the Rabbit-Hole*** (*Subarashiki Hibi ~Furenzoku Sonzai~* / *Subahibi*).
+Patch de tradução feita por mim para **Português do Brasil (PT-BR)** da edição **Steam** de ***Wonderful Everyday: Down the Rabbit-Hole*** (*Subarashiki Hibi ~Furenzoku Sonzai~* / *Subahibi*).
 
 ---
 
