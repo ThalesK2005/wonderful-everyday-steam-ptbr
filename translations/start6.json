@@ -1,0 +1,97 @@
+{
+  "arc": "data01999.arc",
+  "script": "start6",
+  "entries": [
+    {
+      "id": "start6:1",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Hehehehe. I am the one called Otonashi Ayana.",
+      "pt": "Hehehehe. Eu sou a pessoa chamada Otonashi Ayana."
+    },
+    {
+      "id": "start6:2",
+      "kind": "narration",
+      "speaker": null,
+      "en": "This place is just one boundary.",
+      "pt": "Este lugar é apenas uma fronteira."
+    },
+    {
+      "id": "start6:3",
+      "kind": "narration",
+      "speaker": null,
+      "en": "It is a place where a soul can repeat its journey as many times as it wishes.",
+      "pt": "É um lugar onde uma alma pode repetir sua jornada quantas vezes quiser."
+    },
+    {
+      "id": "start6:4",
+      "kind": "narration",
+      "speaker": null,
+      "en": "The world will change depending on the choice you make here.",
+      "pt": "O mundo mudará dependendo da escolha que você fizer aqui."
+    },
+    {
+      "id": "start6:5",
+      "kind": "narration",
+      "speaker": null,
+      "en": "This is a question from me.",
+      "pt": "Essa é uma pergunta minha."
+    },
+    {
+      "id": "start6:6",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Minakami Yuki-san.",
+      "pt": "Minakami Yuki-san."
+    },
+    {
+      "id": "start6:7",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Mamiya Hasaki-san.",
+      "pt": "Mamiya Hasaki-san."
+    },
+    {
+      "id": "start6:8",
+      "kind": "narration",
+      "speaker": null,
+      "en": "And the End Sky.",
+      "pt": "E o Céu do Fim."
+    },
+    {
+      "id": "start6:9",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Or perhaps you have yet to awaken from the dream?",
+      "pt": "Ou talvez você ainda não tenha despertado do sonho?"
+    },
+    {
+      "id": "start6:10",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Where is the place you call 'now'?",
+      "pt": "Onde fica o lugar que você chama de \"agora\"?"
+    },
+    {
+      "id": "start6:11",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Hehe, hehe.",
+      "pt": "Hehe, hehe."
+    },
+    {
+      "id": "start6:12",
+      "kind": "narration",
+      "speaker": null,
+      "en": "The world which you will soon see is your world too.",
+      "pt": "O mundo que você em breve verá também é o seu mundo."
+    },
+    {
+      "id": "start6:13",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Let's go to another beginning.",
+      "pt": "Vamos para um outro início."
+    }
+  ]
+}

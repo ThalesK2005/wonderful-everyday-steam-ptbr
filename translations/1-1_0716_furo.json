@@ -1,0 +1,986 @@
+{
+  "arc": "data01900.arc",
+  "script": "1-1_0716_furo",
+  "entries": [
+    {
+      "id": "1-1_0716_furo:1",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Takashima-san was acting perfectly normal.",
+      "pt": "Takashima-san estava se comportando de maneira perfeitamente normal."
+    },
+    {
+      "id": "1-1_0716_furo:2",
+      "kind": "narration",
+      "speaker": null,
+      "en": "I wanted to ask about what had happened today, but for some reason, I couldn't.",
+      "pt": "Eu queria perguntar o que aconteceu hoje, mas, por algum motivo, não consegui."
+    },
+    {
+      "id": "1-1_0716_furo:3",
+      "kind": "narration",
+      "speaker": null,
+      "en": "That scene I'd seen before, of her dropping the stuffed toy from the rooftop...",
+      "pt": "A cena que eu já tinha visto antes, de ela deixar o brinquedo de pelúcia cair do telhado..."
+    },
+    {
+      "id": "1-1_0716_furo:4",
+      "kind": "narration",
+      "speaker": null,
+      "en": "That was a method of finding the sky's beginning and end.",
+      "pt": "Era um método para encontrar o início e o fim do céu."
+    },
+    {
+      "id": "1-1_0716_furo:5",
+      "kind": "narration",
+      "speaker": null,
+      "en": "That's what I had heard.",
+      "pt": "Foi isso que eu ouvi."
+    },
+    {
+      "id": "1-1_0716_furo:6",
+      "kind": "narration",
+      "speaker": null,
+      "en": "But for some reason, I'd begun to feel uneasy about it.",
+      "pt": "Mas, por algum motivo, eu começara a me sentir desconfortável com isso."
+    },
+    {
+      "id": "1-1_0716_furo:7",
+      "kind": "narration",
+      "speaker": null,
+      "en": "I'm not sure why, either.",
+      "pt": "Também não tenho certeza do porquê."
+    },
+    {
+      "id": "1-1_0716_furo:8",
+      "kind": "narration",
+      "speaker": null,
+      "en": "The girl who is the world itself... and the girl of the sky.",
+      "pt": "A garota que é o próprio mundo... e a garota do céu."
+    },
+    {
+      "id": "1-1_0716_furo:9",
+      "kind": "narration",
+      "speaker": null,
+      "en": "I wonder what those words meant.",
+      "pt": "Me pergunto o que aquelas palavras significavam."
+    },
+    {
+      "id": "1-1_0716_furo:10",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"I'm sorry for keeping you waiting, Yuki-sama.\"",
+      "pt": "\"Sinto muito por ter feito você esperar, Yuki-sama.\""
+    },
+    {
+      "id": "1-1_0716_furo:11",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Huh?\"",
+      "pt": "\"Hã?\""
+    },
+    {
+      "id": "1-1_0716_furo:12",
+      "kind": "narration",
+      "speaker": null,
+      "en": "When I got into the bathtub, I heard Takashima-san's voice.",
+      "pt": "Quando entrei na banheira, ouvi a voz de Takashima-san."
+    },
+    {
+      "id": "1-1_0716_furo:13",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"Wait, you're really going in?\"",
+      "pt": "\"Espera, você tá mesmo entrando?\""
+    },
+    {
+      "id": "1-1_0716_furo:14",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"Of course I am. Have you gotten cold feet?\"",
+      "pt": "\"Claro que sim. Você ficou com medo, não é?\""
+    },
+    {
+      "id": "1-1_0716_furo:15",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"Of course not! It doesn't really bother me, since we're all girls!\"",
+      "pt": "\"Claro que não! Não me incomoda muito, já que somos todas meninas!\""
+    },
+    {
+      "id": "1-1_0716_furo:16",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Wh-What was that? Is someone... making noise in the changing room.",
+      "pt": "Qu-Que foi aquilo? Alguém... está fazendo barulho no vestiário?"
+    },
+    {
+      "id": "1-1_0716_furo:17",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Even though last time they just barged in without thinking about it.",
+      "pt": "Mesmo que da última vez eles simplesmente invadiram sem pensar muito nisso."
+    },
+    {
+      "id": "1-1_0716_furo:18",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"S-Sorry for taking so long, Yuki.\"",
+      "pt": "\"Desculpa por ter demorado tanto, Yuki.\""
+    },
+    {
+      "id": "1-1_0716_furo:19",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"Sorry to keep you waiting.\"",
+      "pt": "\"Desculpe por ter feito você esperar.\""
+    },
+    {
+      "id": "1-1_0716_furo:20",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"What the...\"",
+      "pt": "\"Que porra...\""
+    },
+    {
+      "id": "1-1_0716_furo:21",
+      "kind": "narration",
+      "speaker": null,
+      "en": "What...",
+      "pt": "O quê..."
+    },
+    {
+      "id": "1-1_0716_furo:22",
+      "kind": "narration",
+      "speaker": null,
+      "en": "What on Earth?",
+      "pt": "O que diabos?"
+    },
+    {
+      "id": "1-1_0716_furo:23",
+      "kind": "narration",
+      "speaker": null,
+      "en": "...!",
+      "pt": "...!"
+    },
+    {
+      "id": "1-1_0716_furo:24",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"We came to help wash your body today.\"",
+      "pt": "\"Hoje viemos ajudar a lavar seu corpo.\""
+    },
+    {
+      "id": "1-1_0716_furo:25",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Why are you naked?\"",
+      "pt": "\"Por que você está nua?\""
+    },
+    {
+      "id": "1-1_0716_furo:26",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"Oh, that's a strange thing to ask. Shouldn't one be naked when bathing?\"",
+      "pt": "\"Ah, essa é uma pergunta estranha. Não deveria estar nuo ao tomar banho?\""
+    },
+    {
+      "id": "1-1_0716_furo:27",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"B-But last time you were wearing a swimsuit...\"",
+      "pt": "\"B- Mas da última vez que você estava usando um traje de banho...\""
+    },
+    {
+      "id": "1-1_0716_furo:28",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"L-Like she said, today we came to take a bath with you instead of just washing your back.\"",
+      "pt": "\"Como ela disse, hoje viemos tomar um banho com você, em vez de só lavar suas costas.\""
+    },
+    {
+      "id": "1-1_0716_furo:29",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"I-I see what you mean...\"",
+      "pt": "\"Eu eu entendo o que você quer dizer...\""
+    },
+    {
+      "id": "1-1_0716_furo:30",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"Th-There's nothing weird about it. We're all girls, after all.\"",
+      "pt": "\"Não... Não tem nada de estranho nisso. Afinal, somos todas meninas.\""
+    },
+    {
+      "id": "1-1_0716_furo:31",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"I-I don't think there's anything weird about it.\"",
+      "pt": "\"Eu... eu não acho que haja nada de estranho nisso.\""
+    },
+    {
+      "id": "1-1_0716_furo:32",
+      "kind": "narration",
+      "speaker": null,
+      "en": "I couldn't help but wonder why Kagami's face was so red.",
+      "pt": "Não consegui deixar de me perguntar por que o rosto de Kagami estava tão vermelho."
+    },
+    {
+      "id": "1-1_0716_furo:33",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"Today we're bathing together, so the places we shall wash are not limited to your back. Today, I shall wash your front.\"",
+      "pt": "\"Hoje vamos tomar banho juntos, então os locais que faremos a lavagem não se limitam ao seu dorso. Hoje, eu vou lavar o seu dorso.\""
+    },
+    {
+      "id": "1-1_0716_furo:34",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"L-Like I said, I can wash my front myself!\"",
+      "pt": "\"Como eu disse, eu posso lavar minha frente sozinha!\""
+    },
+    {
+      "id": "1-1_0716_furo:35",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"I can't help?\"",
+      "pt": "\"Não consigo evitar?\""
+    },
+    {
+      "id": "1-1_0716_furo:36",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"O-Of course not!\"",
+      "pt": "\"É claro que não!\""
+    },
+    {
+      "id": "1-1_0716_furo:37",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"Really? It's important to have an equitable division of labor.\"",
+      "pt": "\"Sério? É importante ter uma divisão de trabalho equitativa.\""
+    },
+    {
+      "id": "1-1_0716_furo:38",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Stop saying nonsense like that. I said no.\"",
+      "pt": "\"Pare de falar besteira assim. Eu disse não.\""
+    },
+    {
+      "id": "1-1_0716_furo:39",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"Yuki.\"",
+      "pt": "\"Yuki.\""
+    },
+    {
+      "id": "1-1_0716_furo:40",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Huh?\"",
+      "pt": "\"Hã?\""
+    },
+    {
+      "id": "1-1_0716_furo:41",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"Now then, I'll get started washing.\"",
+      "pt": "\"Bem, então eu vou começar a lavar.\""
+    },
+    {
+      "id": "1-1_0716_furo:42",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Hey! Why are you in front of me?!\"",
+      "pt": "\"Ei! Por que você tá na minha frente?!\""
+    },
+    {
+      "id": "1-1_0716_furo:43",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"Like I was saying, I'll wash your body...\"",
+      "pt": "\"Como eu estava dizendo, vou lavar o seu corpo...\""
+    },
+    {
+      "id": "1-1_0716_furo:44",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"U-Um, Kagami. Didn't you hear what I said?\"",
+      "pt": "\"Hã, Kagami. Você não ouviu o que eu disse?\""
+    },
+    {
+      "id": "1-1_0716_furo:45",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"What do you mean? I'm saying I want to do it, so it's fine.\"",
+      "pt": "\"Como assim? Eu tô dizendo que quero fazer isso, então está tudo bem.\""
+    },
+    {
+      "id": "1-1_0716_furo:46",
+      "kind": "narration",
+      "speaker": null,
+      "en": "What kind of crappy logic is that?",
+      "pt": "Que lógica horrível é essa?"
+    },
+    {
+      "id": "1-1_0716_furo:47",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"Kagami-san, th-that's...\"",
+      "pt": "\"Kagami-san, isso é...\""
+    },
+    {
+      "id": "1-1_0716_furo:48",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"What? Takashima-san, you're the maid, right?\"",
+      "pt": "\"O quê? Takashima-san, você é a empregada, né?\""
+    },
+    {
+      "id": "1-1_0716_furo:49",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"Y-Yes, I am, but...\"",
+      "pt": "\"S-Sim, eu sou, mas...\""
+    },
+    {
+      "id": "1-1_0716_furo:50",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"I was thinking, in this house we're each playing our character roles, right?\"",
+      "pt": "\"Eu estava pensando, nesta casa estamos cada um interpretando nossos papéis, né?\""
+    },
+    {
+      "id": "1-1_0716_furo:51",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"Y-Yes...\"",
+      "pt": "\"S-Sim...\""
+    },
+    {
+      "id": "1-1_0716_furo:52",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"So, if I'm the childhood friend, I should say things like this.\"",
+      "pt": "\"Então, se eu sou a amiga de infância, devo falar coisas assim.\""
+    },
+    {
+      "id": "1-1_0716_furo:53",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"U-Um, you could interpret it like that, but fundamentally the childhood friend is supposed to be more easy-going.\"",
+      "pt": "\"Hã, você poderia interpretar assim, mas, no fundo, a amiga de infância deveria ser mais descontraída.\""
+    },
+    {
+      "id": "1-1_0716_furo:54",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"Sure, sure. Anyway, I'll start the shower.\"",
+      "pt": "\"Tá bom, tá bom. De qualquer forma, vou começar a ducha.\""
+    },
+    {
+      "id": "1-1_0716_furo:55",
+      "kind": "narration",
+      "speaker": null,
+      "en": "I wanted to tell them I'd already finished washing, but I was at a loss for words given the unexpected situation.",
+      "pt": "Eu queria dizer que já tinha terminado de lavar, mas não sabia o que dizer diante da situação inesperada."
+    },
+    {
+      "id": "1-1_0716_furo:56",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"W-Well... I'll, uh, wash your front.\"",
+      "pt": "\"Bom... Eu vou, hã, lavar a sua frente.\""
+    },
+    {
+      "id": "1-1_0716_furo:57",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Uh...\"",
+      "pt": "\"Hã...\""
+    },
+    {
+      "id": "1-1_0716_furo:58",
+      "kind": "narration",
+      "speaker": null,
+      "en": "If she kept acting really embarrassed as she did it, she was going to make me embarrassed too.",
+      "pt": "Se ela continuasse agindo com uma vergonha enorme enquanto fazia isso, ela ia me deixar envergonhado também."
+    },
+    {
+      "id": "1-1_0716_furo:59",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"U-Um... Kagami.\"",
+      "pt": "\"Hã... Kagami.\""
+    },
+    {
+      "id": "1-1_0716_furo:60",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"Wh-What? Th-There's nothing weird about this! We're both girls, and we're childhood friends!\"",
+      "pt": "\"Wh-Quê? N-Não tem nada de estranho nisso! Somos duas garotas e somos amigas de infância!\""
+    },
+    {
+      "id": "1-1_0716_furo:61",
+      "kind": "narration",
+      "speaker": null,
+      "en": "No, even if we're both girls and childhood friends, this is still weird. And besides that...",
+      "pt": "Não, mesmo que sejamos duas meninas e amigas de infância, isso ainda é estranho. E além disso..."
+    },
+    {
+      "id": "1-1_0716_furo:62",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Y-You know... Your hand is trembling for some reason, Kagami.\"",
+      "pt": "\"Y - Você sabe... A sua mão está tremendo por algum motivo, Kagami.\""
+    },
+    {
+      "id": "1-1_0716_furo:63",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"I-It's not trembling! I'm excited because soon I'll be fighting in a great battle.\"",
+      "pt": "\"I—Não é tremor! Estou animada porque em breve vou lutar em uma grande batalha.\""
+    },
+    {
+      "id": "1-1_0716_furo:64",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"I-I see.\"",
+      "pt": "\"Eu-entendi.\""
+    },
+    {
+      "id": "1-1_0716_furo:65",
+      "kind": "narration",
+      "speaker": null,
+      "en": "It was a bit weird having her wash my front while she was so \"excited.\"",
+      "pt": "Foi um pouco estranho ter ela lavando minha parte frontal enquanto ela estava tão \"empolgada\"."
+    },
+    {
+      "id": "1-1_0716_furo:66",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Kagami touched my shoulder, lathering it with soap as if she was caressing it.",
+      "pt": "Kagami tocou meu ombro, esfregando-o com sabão como se estivesse acariciando-o."
+    },
+    {
+      "id": "1-1_0716_furo:67",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Mmm, haa, ooh.\"",
+      "pt": "\"Mmm, haa, ooh.\""
+    },
+    {
+      "id": "1-1_0716_furo:68",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"W-Would you please stop making weird noises like that?\"",
+      "pt": "\"V-Você poderia, por favor, parar de fazer esses barulhos estranhos assim?\""
+    },
+    {
+      "id": "1-1_0716_furo:69",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"I can't really stop. It tickles.\"",
+      "pt": "\"Eu não consigo parar mesmo. É uma coceira.\""
+    },
+    {
+      "id": "1-1_0716_furo:70",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"Th-Th-Th-Then you'll just have to sit and bear it. Jeez.\"",
+      "pt": "\"T-T-T-Aí você vai ter que só sentar e aguentar. Caramba.\""
+    },
+    {
+      "id": "1-1_0716_furo:71",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Kagami averted her gaze and moved the sponge over my neck, shoulders, and chest.",
+      "pt": "Kagami desviou o olhar e passou a esponja pelo meu pescoço, ombros e peito."
+    },
+    {
+      "id": "1-1_0716_furo:72",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"Is this soft part I'm feeling... your chest?\"",
+      "pt": "\"Essa parte macia que estou sentindo... é o seu peito?\""
+    },
+    {
+      "id": "1-1_0716_furo:73",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"W-Well, yes, but...\"",
+      "pt": "\"B-Bom, sim, mas...\""
+    },
+    {
+      "id": "1-1_0716_furo:74",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"You know, your chest is really big.\"",
+      "pt": "\"Sabe, seu peito é bem grande.\""
+    },
+    {
+      "id": "1-1_0716_furo:75",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"U-Uh, could you please not say that so frankly. It's embarrassing.\"",
+      "pt": "\"Hã, você poderia, por favor, não dizer isso tão francamente? É constrangedor.\""
+    },
+    {
+      "id": "1-1_0716_furo:76",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Kagami's gaze flitted back and forth over my body.",
+      "pt": "O olhar de Kagami passou de um lado para o outro pelo meu corpo."
+    },
+    {
+      "id": "1-1_0716_furo:77",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Urgh. I'm gonna die of embarrassment.",
+      "pt": "Urgh. Eu vou morrer de vergonha."
+    },
+    {
+      "id": "1-1_0716_furo:78",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Hey, uh... I think I'd actually rather wash myself.\"",
+      "pt": "\"Ei, hã... Acho que na verdade eu prefiro me lavar.\""
+    },
+    {
+      "id": "1-1_0716_furo:79",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"That's no good. Please allow me, Yuki-sama. I'll make every last corner of your body spotless.\"",
+      "pt": "\"Isso não está certo. Por favor, permita-me, Yuki-sama. Eu vou deixar até o último canto do seu corpo impecável.\""
+    },
+    {
+      "id": "1-1_0716_furo:80",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Rub, rub, rub.",
+      "pt": "Esfregar, esfregar, esfregar."
+    },
+    {
+      "id": "1-1_0716_furo:81",
+      "kind": "narration",
+      "speaker": null,
+      "en": "I felt something soft rubbing on my back.",
+      "pt": "Senti algo macio esfregando nas minhas costas."
+    },
+    {
+      "id": "1-1_0716_furo:82",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Um, what's this? A soft sponge?\"",
+      "pt": "\"Hã, o que é isso? Uma esponja macia?\""
+    },
+    {
+      "id": "1-1_0716_furo:83",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"It's a specially made sponge. Does it feel good?\"",
+      "pt": "\"É uma esponja feita especialmente. Isso faz bem?\""
+    },
+    {
+      "id": "1-1_0716_furo:84",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Rub, rub, rub.",
+      "pt": "Esfregar, esfregar, esfregar."
+    },
+    {
+      "id": "1-1_0716_furo:85",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"I-I kind of have a bad feeling about this.\"",
+      "pt": "\"Eu... eu meio que tenho uma sensação ruim sobre isso.\""
+    },
+    {
+      "id": "1-1_0716_furo:86",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"Doesn't it feel good?\"",
+      "pt": "\"Não é bom?\""
+    },
+    {
+      "id": "1-1_0716_furo:87",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Hmm... It does feel good, I guess.\"",
+      "pt": "\"Hmm... Acho que sim, de fato parece gostoso.\""
+    },
+    {
+      "id": "1-1_0716_furo:88",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"Is that right? If you like it, then that's all that matters. It's a good thing I studied that manga.\"",
+      "pt": "\"É mesmo? Se você gosta, então isso é tudo o que importa. É bom que eu estudei aquele mangá.\""
+    },
+    {
+      "id": "1-1_0716_furo:89",
+      "kind": "narration",
+      "speaker": null,
+      "en": "What was that supposed to mean?!",
+      "pt": "O que isso deveria significar?!"
+    },
+    {
+      "id": "1-1_0716_furo:90",
+      "kind": "narration",
+      "speaker": null,
+      "en": "That's weird! Why would you study how to wash someone's body?!",
+      "pt": "Isque! Por que você estudaria como lavar o corpo de alguém?!"
+    },
+    {
+      "id": "1-1_0716_furo:91",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Um, first off, she was gently embracing me with both arms, and there was no sponge in either of her hands, so...",
+      "pt": "Hm, primeiro de tudo, ela estava me abraçando gentilmente com os dois braços, e não havia esponja em nenhuma das mãos dela, então..."
+    },
+    {
+      "id": "1-1_0716_furo:92",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Rub, rub, rub, rub...",
+      "pt": "Esfregar, esfregar, esfregar, esfregar..."
+    },
+    {
+      "id": "1-1_0716_furo:93",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Something felt soft and supple.",
+      "pt": "Algo parecia macio e flexível."
+    },
+    {
+      "id": "1-1_0716_furo:94",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Which means...",
+      "pt": "O que isso significa..."
+    },
+    {
+      "id": "1-1_0716_furo:95",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"U-Um...\"",
+      "pt": "\"H-Hãm...\""
+    },
+    {
+      "id": "1-1_0716_furo:96",
+      "kind": "narration",
+      "speaker": null,
+      "en": "She's probably just playing around, but...",
+      "pt": "Ela provavelmente só está brincando, mas..."
+    },
+    {
+      "id": "1-1_0716_furo:97",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Right, this is definitely how girls who are friends act around each other. They poke each other's breasts or flip each other's skirts. Surely this isn't any different from that, but...",
+      "pt": "Bem, essa é definitivamente a forma como meninas que são amigas se comportam entre si. Elas cutucam os seios uma da outra ou mexem as saias uma da outra. Com certeza isso não é diferente disso, mas..."
+    },
+    {
+      "id": "1-1_0716_furo:98",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Uhh...",
+      "pt": "Uhh..."
+    },
+    {
+      "id": "1-1_0716_furo:99",
+      "kind": "narration",
+      "speaker": null,
+      "en": "It felt like my heart was beating strangely quickly, as if my body was heating up.",
+      "pt": "Parecia que meu coração batia de forma estranhamente rápida, como se meu corpo estivesse esquentando."
+    },
+    {
+      "id": "1-1_0716_furo:100",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"O-Oooh.\"",
+      "pt": "\"Ooooh.\""
+    },
+    {
+      "id": "1-1_0716_furo:101",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Somehow I took my mind off it. I took my mind off the frighteningly seductive, supple charms assaulting my back.",
+      "pt": "De alguma forma, tirei minha mente disso. Tirei minha mente do ataque dos encantos sedutores e flexíveis, assustadoramente cativantes, que atacavam minhas costas."
+    },
+    {
+      "id": "1-1_0716_furo:102",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"Y-Yuki, uh, could you open your legs a little more? I can't wash you like that.\"",
+      "pt": "\"Y-Yuki, hã, você poderia abrir as pernas um pouco mais? Eu não posso lavar você assim.\""
+    },
+    {
+      "id": "1-1_0716_furo:103",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Hmm? Wait, what?!\"",
+      "pt": "\"Hmm? Espera, o quê?!\""
+    },
+    {
+      "id": "1-1_0716_furo:104",
+      "kind": "narration",
+      "speaker": null,
+      "en": "A blushing Kagami was right in front of me. Why was she breathing so hard?",
+      "pt": "Kagami, corada, estava bem na minha frente. Por que ela estava respirando tão ofegante?"
+    },
+    {
+      "id": "1-1_0716_furo:105",
+      "kind": "narration",
+      "speaker": null,
+      "en": "D-Don't make that face at me.",
+      "pt": "Não faça essa cara comigo."
+    },
+    {
+      "id": "1-1_0716_furo:106",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Calm down. It's just Kagami, right? Isn't she your childhood friend? Isn't she also a girl?",
+      "pt": "Calma. É só a Kagami, não é? Ela não é sua amiga de infância? Ela também é uma menina, não é?"
+    },
+    {
+      "id": "1-1_0716_furo:107",
+      "kind": "narration",
+      "speaker": null,
+      "en": "But even if she was a girl, when she made that face... my heart lurched.",
+      "pt": "Mas mesmo que ela fosse uma menina, quando fez aquela cara... meu coração se agitou."
+    },
+    {
+      "id": "1-1_0716_furo:108",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"Uh, it might hurt if I use a sponge, so I'll do it with my finger.\"",
+      "pt": "\"Hã, pode doer se eu usar uma esponja, então vou fazer com o dedo.\""
+    },
+    {
+      "id": "1-1_0716_furo:109",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Huh?! Wait, wh-where are you touching me, Kagami?!\"",
+      "pt": "\"Hã?! Espera, p-por que você tá tocando eu, Kagami?!\""
+    },
+    {
+      "id": "1-1_0716_furo:110",
+      "kind": "narration",
+      "speaker": null,
+      "en": "My voice almost cracked.",
+      "pt": "A minha voz quase quebrou."
+    },
+    {
+      "id": "1-1_0716_furo:111",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"U-Um, y-your very precious place.\"",
+      "pt": "\"Hã, seu lugar tão precioso.\""
+    },
+    {
+      "id": "1-1_0716_furo:112",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Y-You don't have to say it out loud. Would you please move your hand?\"",
+      "pt": "\"Y — Você não precisa dizer isso em voz alta. Por favor, mova a mão?\""
+    },
+    {
+      "id": "1-1_0716_furo:113",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"I-I don't want to.\"",
+      "pt": "\"Eu... eu não quero.\""
+    },
+    {
+      "id": "1-1_0716_furo:114",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Wh-Why not?!\"",
+      "pt": "\"Por que não?!\""
+    },
+    {
+      "id": "1-1_0716_furo:115",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"B-Because it's not fair if only Takashima-san gets to touch you.\"",
+      "pt": "\"Porque não é justo que só Takashima-san tenha permissão para te tocar.\""
+    },
+    {
+      "id": "1-1_0716_furo:116",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Wh-What kind of reason is that?",
+      "pt": "Que tipo de motivo é esse?"
+    },
+    {
+      "id": "1-1_0716_furo:117",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"I'll be gentle, okay?\"",
+      "pt": "\"Eu vou ser gentil, tá bom?\""
+    },
+    {
+      "id": "1-1_0716_furo:118",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Aaahhh! Someone save me! My chastity is in danger! Someone!",
+      "pt": "Aaaahhh! Alguém me salve! Minha castidade está em perigo! Alguém!"
+    },
+    {
+      "id": "1-1_0716_furo:119",
+      "kind": "dialogue",
+      "speaker": "Tsukasa",
+      "en": "\"E-Excuse me.\"",
+      "pt": "\"D-Desculpe.\""
+    },
+    {
+      "id": "1-1_0716_furo:120",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Good timing, Tsukasa! You came to rescue me.",
+      "pt": "Ótimo momento, Tsukasa! Você veio me resgatar."
+    },
+    {
+      "id": "1-1_0716_furo:121",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Wha[[GAIJI_EF40]]pshhff!\"",
+      "pt": "\"Quê[[GAIJI_EF40]]pshhff!\""
+    },
+    {
+      "id": "1-1_0716_furo:122",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Wh-Why is she naked too?!",
+      "pt": "P-Por que ela também está nua?!"
+    },
+    {
+      "id": "1-1_0716_furo:123",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"Wait, Tsukasa! Why are you naked too?! You brought a swimsuit, didn't you?\"",
+      "pt": "\"Espera, Tsukasa! Por que você também tá nua?! Você trouxe um maiô, não trouxe?\""
+    },
+    {
+      "id": "1-1_0716_furo:124",
+      "kind": "dialogue",
+      "speaker": "Tsukasa",
+      "en": "\"Y-Yes, but when I put it on, it felt a little childish. I thought you'd laugh at me.\"",
+      "pt": "\"S-Sim, mas quando coloquei, pareceu um pouco infantil. Pensei que você ia rir de mim.\""
+    },
+    {
+      "id": "1-1_0716_furo:125",
+      "kind": "dialogue",
+      "speaker": "Tsukasa",
+      "en": "\"You were all getting in the bath, so I was worried about what I should do. I didn't want to bathe alone afterwards, so...\"",
+      "pt": "\"Vocês estavam todos entrando na banheira, então eu estava preocupada com o que deveria fazer. Não queria tomar banho sozinha depois disso, então...\""
+    },
+    {
+      "id": "1-1_0716_furo:126",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"So you found the guts to come in naked.\"",
+      "pt": "\"Então você teve coragem de entrar nua.\""
+    },
+    {
+      "id": "1-1_0716_furo:127",
+      "kind": "dialogue",
+      "speaker": "Tsukasa",
+      "en": "\"Speaking of that, you two aren't wearing swimsuits either. What happened?\"",
+      "pt": "\"A propósito disso, vocês duas também não estão usando trajes de banho. O que aconteceu?\""
+    },
+    {
+      "id": "1-1_0716_furo:128",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"Huh?\"",
+      "pt": "\"Hã?\""
+    },
+    {
+      "id": "1-1_0716_furo:129",
+      "kind": "dialogue",
+      "speaker": "Tsukasa",
+      "en": "\"You said you were gonna put on swimsuits and wash her back.\"",
+      "pt": "\"Você disse que ia colocar os trajes de banho e lavar ela nas costas.\""
+    },
+    {
+      "id": "1-1_0716_furo:130",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"U-Um, you see...\"",
+      "pt": "\"Hã, entende...\""
+    },
+    {
+      "id": "1-1_0716_furo:131",
+      "kind": "dialogue",
+      "speaker": "Tsukasa",
+      "en": "\"And that's not soap in Takashima-san's hand.\"",
+      "pt": "\"E e não é sabão na mão de Takashima-san.\""
+    },
+    {
+      "id": "1-1_0716_furo:132",
+      "kind": "dialogue",
+      "speaker": "Tsukasa",
+      "en": "\"What's that gooey liquid?\"",
+      "pt": "\"Que líquido pegajoso é esse?\""
+    },
+    {
+      "id": "1-1_0716_furo:133",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"!\"",
+      "pt": "\"!\""
+    },
+    {
+      "id": "1-1_0716_furo:134",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Huh?\"",
+      "pt": "\"Hã?\""
+    },
+    {
+      "id": "1-1_0716_furo:135",
+      "kind": "narration",
+      "speaker": null,
+      "en": "I looked at what Takashima-san had in her hand.",
+      "pt": "Eu olhei para o que Takashima-san tinha na mão."
+    },
+    {
+      "id": "1-1_0716_furo:136",
+      "kind": "narration",
+      "speaker": null,
+      "en": "I'd thought it was too slippery, even if she was lathering it up. What she'd been rubbing on me wasn't soap, rather it was lotion.",
+      "pt": "Eu achei que era muito escorregadio, mesmo que ela estivesse espalhando a loção. O que ela estava esfregando em mim não era sabão, mas sim loção."
+    },
+    {
+      "id": "1-1_0716_furo:137",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Y-You two...\"",
+      "pt": "\"V-Vocês duas...\""
+    },
+    {
+      "id": "1-1_0716_furo:138",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"A-Ahaha.\"",
+      "pt": "\"Ahaha.\""
+    },
+    {
+      "id": "1-1_0716_furo:139",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"Huh? Um, Yuki?\"",
+      "pt": "\"Hã? Hmm, Yuki?\""
+    },
+    {
+      "id": "1-1_0716_furo:140",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Quit fucking around! Get out, all of you!\"",
+      "pt": "\"Parem de se foder! Saiam todos!\""
+    }
+  ]
+}

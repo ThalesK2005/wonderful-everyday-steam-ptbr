@@ -1,0 +1,832 @@
+{
+  "arc": "data01101.arc",
+  "script": "1-1_0720_dream",
+  "entries": [
+    {
+      "id": "1-1_0720_dream:1",
+      "kind": "date_label",
+      "speaker": null,
+      "en": "July 20th",
+      "pt": "20 de Julho"
+    },
+    {
+      "id": "1-1_0720_dream:2",
+      "kind": "chapter_title",
+      "speaker": null,
+      "en": "Down the Rabbit-Hole",
+      "pt": "Toca do Coelho"
+    },
+    {
+      "id": "1-1_0720_dream:3",
+      "kind": "narration",
+      "speaker": null,
+      "en": "......",
+      "pt": "......"
+    },
+    {
+      "id": "1-1_0720_dream:4",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"It's the next train, isn't it?\"",
+      "pt": "\"É o próximo trem, não é?\""
+    },
+    {
+      "id": "1-1_0720_dream:5",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"It's a limited express train. It'll take you straight there.\"",
+      "pt": "\"É um trem expresso limitado. Vai te levar direto até lá.\""
+    },
+    {
+      "id": "1-1_0720_dream:6",
+      "kind": "narration",
+      "speaker": null,
+      "en": "I looked away from the display and returned my eyes to Takashima-san.",
+      "pt": "Eu desviei o olhar do mostrador e voltei os olhos para Takashima-san."
+    },
+    {
+      "id": "1-1_0720_dream:7",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"Yeah.\"",
+      "pt": "\"Sim.\""
+    },
+    {
+      "id": "1-1_0720_dream:8",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"Come play with us again if you ever get the chance.\"",
+      "pt": "\"Volte pra brincar conosco de novo, se tiver alguma oportunidade.\""
+    },
+    {
+      "id": "1-1_0720_dream:9",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"Yes. I'll contact you soon as I get settled in there.\"",
+      "pt": "\"Sim. Eu entrarei em contato com vocês assim que me ajustar lá.\""
+    },
+    {
+      "id": "1-1_0720_dream:10",
+      "kind": "dialogue",
+      "speaker": "Tsukasa",
+      "en": "\"Yeah. Call us when you can.\"",
+      "pt": "\"Sim. Ligue pra gente quando puder.\""
+    },
+    {
+      "id": "1-1_0720_dream:11",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"Okay, though it's really far away.\"",
+      "pt": "\"Ok, embora esteja realmente muito distante.\""
+    },
+    {
+      "id": "1-1_0720_dream:12",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"What do you mean? We'll still be living under the same sky. It's not like it's that far.\"",
+      "pt": "\"Como assim? Ainda vamos estar vivendo sob o mesmo céu. Não é que fique tão distante assim.\""
+    },
+    {
+      "id": "1-1_0720_dream:13",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"But that applies to any place in the world.\"",
+      "pt": "\"Mas isso se aplica a qualquer lugar do mundo.\""
+    },
+    {
+      "id": "1-1_0720_dream:14",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"Jeez. You always take everything to the extreme, Yuki.\"",
+      "pt": "\"Caramba. Você sempre leva tudo ao extremo, Yuki.\""
+    },
+    {
+      "id": "1-1_0720_dream:15",
+      "kind": "dialogue",
+      "speaker": "Tsukasa",
+      "en": "\"Yeah, she sure does.\"",
+      "pt": "\"Sim, ela realmente faz isso.\""
+    },
+    {
+      "id": "1-1_0720_dream:16",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"Thank you for everything. I really had fun.\"",
+      "pt": "\"Obrigada por tudo. Eu realmente me diverti muito.\""
+    },
+    {
+      "id": "1-1_0720_dream:17",
+      "kind": "dialogue",
+      "speaker": "Tsukasa",
+      "en": "\"No, thank you. There were a lot of things we only got to experience because you were around.\"",
+      "pt": "\"Não, obrigado. Houve muitas coisas que só pudemos vivenciar porque você estava por perto.\""
+    },
+    {
+      "id": "1-1_0720_dream:18",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"That's right. It really wouldn't have been the same without you.\"",
+      "pt": "\"Isso mesmo. Sem você, realmente não seria a mesma coisa.\""
+    },
+    {
+      "id": "1-1_0720_dream:19",
+      "kind": "dialogue",
+      "speaker": "Tsukasa",
+      "en": "\"Is your train coming soon?\"",
+      "pt": "\"Seu trem está chegando em breve?\""
+    },
+    {
+      "id": "1-1_0720_dream:20",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"Yes. In ten minutes I'll be on my way, swaying with the movement of the train, looking out at the passing scenery through the window.\"",
+      "pt": "\"Sim. Em dez minutos estarei indo, me balançando com o movimento do trem, olhando pela janela para a paisagem que passa.\""
+    },
+    {
+      "id": "1-1_0720_dream:21",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Haa... These past few days were kind of mysterious.\"",
+      "pt": "\"Haa... Os últimos dias foram meio misteriosos.\""
+    },
+    {
+      "id": "1-1_0720_dream:22",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"Heheh. Mysterious, were they?\"",
+      "pt": "\"Heheh. Misteriosos, não é?\""
+    },
+    {
+      "id": "1-1_0720_dream:23",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Yeah. They were the same, yet somehow they were completely different.\"",
+      "pt": "\"Sim. Eram as mesmas coisas, mas de alguma forma eram completamente diferentes.\""
+    },
+    {
+      "id": "1-1_0720_dream:24",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"...\"",
+      "pt": "\"...\""
+    },
+    {
+      "id": "1-1_0720_dream:25",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Takashima-san's expression looked sad for just a moment.",
+      "pt": "O rosto de Takashima-san pareceu triste por um breve instante."
+    },
+    {
+      "id": "1-1_0720_dream:26",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"U-Um, Yuki-san, could I ask you something?\"",
+      "pt": "\"Hã, Yuki-san, posso perguntar algo a você?\""
+    },
+    {
+      "id": "1-1_0720_dream:27",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Huh? What's that?\"",
+      "pt": "\"Hã? O que é isso?\""
+    },
+    {
+      "id": "1-1_0720_dream:28",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"Are you happy with this world?\"",
+      "pt": "\"Você está feliz com este mundo?\""
+    },
+    {
+      "id": "1-1_0720_dream:29",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"What are you saying? Of course I am.\"",
+      "pt": "\"O que você está dizendo? Claro que estou.\""
+    },
+    {
+      "id": "1-1_0720_dream:30",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"I'm incredibly happy.\"",
+      "pt": "\"Estou incrivelmente feliz.\""
+    },
+    {
+      "id": "1-1_0720_dream:31",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"But shouldn't you say, 'happy to be in this world'?\"",
+      "pt": "\"Mas você não deveria dizer, \"feliz por estar neste mundo\"?\""
+    },
+    {
+      "id": "1-1_0720_dream:32",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"Heheh. I guess you're right.\"",
+      "pt": "\"Heheh. Acho que você tem razão.\""
+    },
+    {
+      "id": "1-1_0720_dream:33",
+      "kind": "dialogue",
+      "speaker": "Tsukasa",
+      "en": "\"Oh, your train is coming.\"",
+      "pt": "\"Ah, o trem está chegando.\""
+    },
+    {
+      "id": "1-1_0720_dream:34",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"Tsukasa-san.\"",
+      "pt": "\"Tsukasa-san.\""
+    },
+    {
+      "id": "1-1_0720_dream:35",
+      "kind": "dialogue",
+      "speaker": "Tsukasa",
+      "en": "\"Hmm?\"",
+      "pt": "\"Hmm?\""
+    },
+    {
+      "id": "1-1_0720_dream:36",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"Please take care of Yuki-san.\"",
+      "pt": "\"Por favor, cuide bem de Yuki-san.\""
+    },
+    {
+      "id": "1-1_0720_dream:37",
+      "kind": "dialogue",
+      "speaker": "Tsukasa",
+      "en": "\"Yeah, of course.\"",
+      "pt": "\"Sim, claro.\""
+    },
+    {
+      "id": "1-1_0720_dream:38",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"Kagami-san.\"",
+      "pt": "\"Kagami-san.\""
+    },
+    {
+      "id": "1-1_0720_dream:39",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"Wh-What is it, all of a sudden?\"",
+      "pt": "\"Wh - O que foi isso, de repente?\""
+    },
+    {
+      "id": "1-1_0720_dream:40",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"Nothing. It's just that you should take care of her too, Kagami-san.\"",
+      "pt": "\"Nada. É só que você também precisa cuidar dela, Kagami-san.\""
+    },
+    {
+      "id": "1-1_0720_dream:41",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"What? No way...\"",
+      "pt": "\"O quê? De jeito nenhum...\""
+    },
+    {
+      "id": "1-1_0720_dream:42",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"This world which is not a vessel has nevertheless been filled to the brim.\"",
+      "pt": "\"Este mundo que não é um receptáculo, ainda assim, foi preenchido até a borda.\""
+    },
+    {
+      "id": "1-1_0720_dream:43",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"The shape of that happiness is probably like a soft soap bubble.\"",
+      "pt": "\"A forma daquela felicidade provavelmente é como uma bolha de sabão macia.\""
+    },
+    {
+      "id": "1-1_0720_dream:44",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"The memories we made were real, even if they only happened in this illusionary world expanding like an ephemeral soap bubble.\"",
+      "pt": "\"Os recordações que criamos eram reais, mesmo que só tenham acontecido neste mundo ilusório que se expande como uma bolha de sabão efêmera.\""
+    },
+    {
+      "id": "1-1_0720_dream:45",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Huh? What?\"",
+      "pt": "\"Hã? O quê?\""
+    },
+    {
+      "id": "1-1_0720_dream:46",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"N-Nothing. It's just that I...\"",
+      "pt": "\"N-Nada. É só que eu...\""
+    },
+    {
+      "id": "1-1_0720_dream:47",
+      "kind": "narration",
+      "speaker": null,
+      "en": "The train passed behind me.",
+      "pt": "O trem passou atrás de mim."
+    },
+    {
+      "id": "1-1_0720_dream:48",
+      "kind": "narration",
+      "speaker": null,
+      "en": "I couldn't hear her words over the noise.",
+      "pt": "Eu não conseguia ouvir as palavras dela no meio do barulho."
+    },
+    {
+      "id": "1-1_0720_dream:49",
+      "kind": "narration",
+      "speaker": null,
+      "en": "I think that her lips formed the words \"was happy.\"",
+      "pt": "Acho que seus lábios formaram as palavras \"estava feliz\"."
+    },
+    {
+      "id": "1-1_0720_dream:50",
+      "kind": "narration",
+      "speaker": null,
+      "en": "The train stopped.",
+      "pt": "O trem parou."
+    },
+    {
+      "id": "1-1_0720_dream:51",
+      "kind": "narration",
+      "speaker": null,
+      "en": "The doors opened behind me.",
+      "pt": "As portas se abriram atrás de mim."
+    },
+    {
+      "id": "1-1_0720_dream:52",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"The train's arrived, huh?\"",
+      "pt": "\"O trem chegou, né?\""
+    },
+    {
+      "id": "1-1_0720_dream:53",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"Yes, but it's all right.\"",
+      "pt": "\"Sim, mas está tudo bem.\""
+    },
+    {
+      "id": "1-1_0720_dream:54",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"Did you know that this train goes all the way over there?\"",
+      "pt": "\"Você sabia que esse trem vai até lá ao fundo?\""
+    },
+    {
+      "id": "1-1_0720_dream:55",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"This train goes all the way to the next city.\"",
+      "pt": "\"Este trem vai até a cidade seguinte.\""
+    },
+    {
+      "id": "1-1_0720_dream:56",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Heheh. That's right.\"",
+      "pt": "\"Heheh. É sim.\""
+    },
+    {
+      "id": "1-1_0720_dream:57",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"So if you forget me, I can still come see you again someday.\"",
+      "pt": "\"Então, se você esquecer de mim, ainda posso voltar para te ver novamente algum dia.\""
+    },
+    {
+      "id": "1-1_0720_dream:58",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"Farewell.\"",
+      "pt": "\"Tchau.\""
+    },
+    {
+      "id": "1-1_0720_dream:59",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Takashima-san laughed.",
+      "pt": "Takashima-san riu."
+    },
+    {
+      "id": "1-1_0720_dream:60",
+      "kind": "narration",
+      "speaker": null,
+      "en": "The train doors closed.",
+      "pt": "As portas do trem se fecharam."
+    },
+    {
+      "id": "1-1_0720_dream:61",
+      "kind": "narration",
+      "speaker": null,
+      "en": "The train shook, and then it started to move.",
+      "pt": "O trem balançou, e então começou a se mover."
+    },
+    {
+      "id": "1-1_0720_dream:62",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Zakuro-chan's hand waved in the air.",
+      "pt": "A mão de Zakuro-chan balançou no ar."
+    },
+    {
+      "id": "1-1_0720_dream:63",
+      "kind": "narration",
+      "speaker": null,
+      "en": "It only lasted a moment.",
+      "pt": "Isso durou apenas um momento."
+    },
+    {
+      "id": "1-1_0720_dream:64",
+      "kind": "narration",
+      "speaker": null,
+      "en": "A very, very long moment.",
+      "pt": "Um momento muito, muito longo."
+    },
+    {
+      "id": "1-1_0720_dream:65",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"You look a bit down.\"",
+      "pt": "\"Você parece um pouco desanimada.\""
+    },
+    {
+      "id": "1-1_0720_dream:66",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Huh? What do you mean?\"",
+      "pt": "\"Hã? O que você quer dizer?\""
+    },
+    {
+      "id": "1-1_0720_dream:67",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"Since Takashima-san left, I mean.\"",
+      "pt": "\"Desde que Takashima-san foi embora, quer dizer.\""
+    },
+    {
+      "id": "1-1_0720_dream:68",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Really? Well it's awfully lonely without her, isn't it?\"",
+      "pt": "\"Sério? Bem, é terrível ficar sozinho sem ela, não é?\""
+    },
+    {
+      "id": "1-1_0720_dream:69",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"What the heck? Just go live with her, then.\"",
+      "pt": "\"Que porra é essa? Só vai morar com ela, então.\""
+    },
+    {
+      "id": "1-1_0720_dream:70",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Who?\"",
+      "pt": "\"Quem?\""
+    },
+    {
+      "id": "1-1_0720_dream:71",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"You.\"",
+      "pt": "\"Você.\""
+    },
+    {
+      "id": "1-1_0720_dream:72",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"What are you talking about? Are you jealous?\"",
+      "pt": "\"Do que você tá falando? Você está com ciúmes?\""
+    },
+    {
+      "id": "1-1_0720_dream:73",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"Wh-Why would I be?!\"",
+      "pt": "\"Quê, por que eu seria?!\""
+    },
+    {
+      "id": "1-1_0720_dream:74",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Well, you sure seem like you're upset about something, and you were watching my face really intently when you said that.\"",
+      "pt": "\"Bem, você tá com cara de tão chateada por alguma coisa, e você estava observando meu rosto muito atentamente quando disse aquilo.\""
+    },
+    {
+      "id": "1-1_0720_dream:75",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"Y-You're so self-centered! Wh-Why do you think I care about you?!\"",
+      "pt": "\"V-Você é tão egocêntrica! P-por que você acha que eu me importo com você?!\""
+    },
+    {
+      "id": "1-1_0720_dream:76",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Because you love me, of course?\"",
+      "pt": "\"Porque você me ama, é claro?\""
+    },
+    {
+      "id": "1-1_0720_dream:77",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"Geh!\"",
+      "pt": "\"Vai!\""
+    },
+    {
+      "id": "1-1_0720_dream:78",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"You're all red.\"",
+      "pt": "\"Vocês estão todos vermelhos.\""
+    },
+    {
+      "id": "1-1_0720_dream:79",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"H-Hey, you're teasing me, aren't you?!\"",
+      "pt": "\"Ei, você tá me provocando, né?!\""
+    },
+    {
+      "id": "1-1_0720_dream:80",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Teasing? Whatever could you mean?\"",
+      "pt": "\"Provocando? O que você poderia estar querendo dizer, afinal?\""
+    },
+    {
+      "id": "1-1_0720_dream:81",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"Huh?\"",
+      "pt": "\"Hã?\""
+    },
+    {
+      "id": "1-1_0720_dream:82",
+      "kind": "narration",
+      "speaker": null,
+      "en": "I embraced Kagami.",
+      "pt": "Eu abracei Kagami."
+    },
+    {
+      "id": "1-1_0720_dream:83",
+      "kind": "narration",
+      "speaker": null,
+      "en": "She doesn't look it, but Kagami is actually a very fragile little girl.",
+      "pt": "Ela não parece ser assim, mas Kagami na verdade é uma menina muito frágil."
+    },
+    {
+      "id": "1-1_0720_dream:84",
+      "kind": "narration",
+      "speaker": null,
+      "en": "It seemed as if I could break her in an instant.",
+      "pt": "Parecia que eu poderia quebrá-la num instante."
+    },
+    {
+      "id": "1-1_0720_dream:85",
+      "kind": "narration",
+      "speaker": null,
+      "en": "If there is one thing that changed after Takashima-san came into my life, it's that my childhood friend became something more than a childhood friend.",
+      "pt": "Se houver algo que mudou depois que Takashima-san entrou na minha vida, é que minha amiga de infância se tornou algo mais do que apenas uma amiga de infância."
+    },
+    {
+      "id": "1-1_0720_dream:86",
+      "kind": "narration",
+      "speaker": null,
+      "en": "I got a new girlfriend.",
+      "pt": "Eu ganhei uma nova namorada."
+    },
+    {
+      "id": "1-1_0720_dream:87",
+      "kind": "narration",
+      "speaker": null,
+      "en": "A girlfriend, even though I'm a girl myself. How about that? Though it probably doesn't really matter.",
+      "pt": "Uma namorada, mesmo que eu mesma seja uma menina. Que legal, né? Mas provavelmente isso não importa muito."
+    },
+    {
+      "id": "1-1_0720_dream:88",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Happy days...",
+      "pt": "Dias felizes..."
+    },
+    {
+      "id": "1-1_0720_dream:89",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Something inside me had been filled.",
+      "pt": "Algo dentro de mim já estava preenchido."
+    },
+    {
+      "id": "1-1_0720_dream:90",
+      "kind": "narration",
+      "speaker": null,
+      "en": "That's the kind of world I live in now.",
+      "pt": "Esse é o tipo de mundo em que eu vivo agora."
+    },
+    {
+      "id": "1-1_0720_dream:91",
+      "kind": "dialogue",
+      "speaker": "Tsukasa",
+      "en": "\"Hey there.\"",
+      "pt": "\"Oi.\""
+    },
+    {
+      "id": "1-1_0720_dream:92",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Hey where?\"",
+      "pt": "\"Ei, onde?\""
+    },
+    {
+      "id": "1-1_0720_dream:93",
+      "kind": "dialogue",
+      "speaker": "Tsukasa",
+      "en": "\"I came to play.\"",
+      "pt": "\"Eu vim para brincar.\""
+    },
+    {
+      "id": "1-1_0720_dream:94",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"To play, huh?\"",
+      "pt": "\"Brincar, hein?\""
+    },
+    {
+      "id": "1-1_0720_dream:95",
+      "kind": "dialogue",
+      "speaker": "Tsukasa",
+      "en": "\"You were reading Takashima-san's letter again.\"",
+      "pt": "\"Você estava lendo de novo a carta da Takashima-san.\""
+    },
+    {
+      "id": "1-1_0720_dream:96",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Ah, yeah.\"",
+      "pt": "\"Ah, sim.\""
+    },
+    {
+      "id": "1-1_0720_dream:97",
+      "kind": "dialogue",
+      "speaker": "Tsukasa",
+      "en": "\"Ahaha. She was really interesting.\"",
+      "pt": "\"Ahaa. Ela era realmente interessante.\""
+    },
+    {
+      "id": "1-1_0720_dream:98",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Yeah, she sure was.\"",
+      "pt": "\"Sim, ela era mesmo.\""
+    },
+    {
+      "id": "1-1_0720_dream:99",
+      "kind": "dialogue",
+      "speaker": "Tsukasa",
+      "en": "\"Thanks to her, I was able to catch you.\"",
+      "pt": "\"Graças a ela, consegui te pegar.\""
+    },
+    {
+      "id": "1-1_0720_dream:100",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Ahahaha.\"",
+      "pt": "\"Ahahaha.\""
+    },
+    {
+      "id": "1-1_0720_dream:101",
+      "kind": "dialogue",
+      "speaker": "Tsukasa",
+      "en": "\"A chance!\"",
+      "pt": "\"Uma oportunidade!\""
+    },
+    {
+      "id": "1-1_0720_dream:102",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"You always go for the hug right away.\"",
+      "pt": "\"Você sempre vai pegar o abraço na hora.\""
+    },
+    {
+      "id": "1-1_0720_dream:103",
+      "kind": "narration",
+      "speaker": null,
+      "en": "An unchanging day to day.",
+      "pt": "Um dia cotidiano imutável."
+    },
+    {
+      "id": "1-1_0720_dream:104",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Unchanging scenery.",
+      "pt": "Paisagem imutável."
+    },
+    {
+      "id": "1-1_0720_dream:105",
+      "kind": "narration",
+      "speaker": null,
+      "en": "It was like the world was just a container, made of inorganic matter.",
+      "pt": "Era como se o mundo fosse apenas um recipiente, feito de matéria inorgânica."
+    },
+    {
+      "id": "1-1_0720_dream:106",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Our lives gradually changed.",
+      "pt": "Nossas vidas mudaram gradualmente."
+    },
+    {
+      "id": "1-1_0720_dream:107",
+      "kind": "narration",
+      "speaker": null,
+      "en": "In both good ways and bad.",
+      "pt": "Tanto nos bons como nos maus aspectos."
+    },
+    {
+      "id": "1-1_0720_dream:108",
+      "kind": "narration",
+      "speaker": null,
+      "en": "I got a girlfriend.",
+      "pt": "Eu consegui um namorado."
+    },
+    {
+      "id": "1-1_0720_dream:109",
+      "kind": "narration",
+      "speaker": null,
+      "en": "It might sound strange to say I got a girlfriend even though I'm a girl myself, but still, I was pretty happy about it.",
+      "pt": "Pode soar estranho dizer que eu consegui um namorado mesmo sendo uma menina, mas ainda assim, fiquei bastante feliz com isso."
+    },
+    {
+      "id": "1-1_0720_dream:110",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Tsukasa, you're heavy.\"",
+      "pt": "\"Tsukasa, você é pesada.\""
+    },
+    {
+      "id": "1-1_0720_dream:111",
+      "kind": "dialogue",
+      "speaker": "Tsukasa",
+      "en": "\"Ahahaha.\"",
+      "pt": "\"Ahaaha.\""
+    },
+    {
+      "id": "1-1_0720_dream:112",
+      "kind": "dialogue",
+      "speaker": "Tsukasa",
+      "en": "\"Hey, Yuki.\"",
+      "pt": "\"Ei, Yuki.\""
+    },
+    {
+      "id": "1-1_0720_dream:113",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"What?\"",
+      "pt": "\"O quê?\""
+    },
+    {
+      "id": "1-1_0720_dream:114",
+      "kind": "dialogue",
+      "speaker": "Tsukasa",
+      "en": "\"Kiss me.\"",
+      "pt": "\"Beije-me.\""
+    },
+    {
+      "id": "1-1_0720_dream:115",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Okay, okay.\"",
+      "pt": "\"Tá bom, tá bom.\""
+    },
+    {
+      "id": "1-1_0720_dream:116",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Happy days...",
+      "pt": "Dias felizes..."
+    },
+    {
+      "id": "1-1_0720_dream:117",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Something inside me had been filled.",
+      "pt": "Algo dentro de mim estava preenchido."
+    },
+    {
+      "id": "1-1_0720_dream:118",
+      "kind": "narration",
+      "speaker": null,
+      "en": "That's the kind of world I live in now.",
+      "pt": "Esse é o tipo de mundo em que eu vivo agora."
+    }
+  ]
+}

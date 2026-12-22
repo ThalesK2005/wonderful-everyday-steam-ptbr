@@ -1,0 +1,769 @@
+{
+  "arc": "data01101.arc",
+  "script": "1-1_0710_dream",
+  "entries": [
+    {
+      "id": "1-1_0710_dream:1",
+      "kind": "date_label",
+      "speaker": null,
+      "en": "Prologue",
+      "pt": "Prólogo"
+    },
+    {
+      "id": "1-1_0710_dream:2",
+      "kind": "nvl",
+      "speaker": null,
+      "en": "Oh! We have our pockets full.",
+      "pt": "Ah! Temos os bolsos cheios."
+    },
+    {
+      "id": "1-1_0710_dream:3",
+      "kind": "nvl",
+      "speaker": null,
+      "en": "Our lady-loves,—phantasms of our brains,",
+      "pt": "Nossas amadas — fantasmas de nossas mentes,"
+    },
+    {
+      "id": "1-1_0710_dream:4",
+      "kind": "nvl",
+      "speaker": null,
+      "en": "—Dream-fancies blown into soap-bubbles!",
+      "pt": "— Ilusões oníricas sopradas em bolhas de sabão!"
+    },
+    {
+      "id": "1-1_0710_dream:5",
+      "kind": "nvl",
+      "speaker": null,
+      "en": "Come! Take it,",
+      "pt": "Vamos! Tomai-as,"
+    },
+    {
+      "id": "1-1_0710_dream:6",
+      "kind": "nvl",
+      "speaker": null,
+      "en": "and change ",
+      "pt": "e transformai "
+    },
+    {
+      "id": "1-1_0710_dream:7",
+      "kind": "nvl",
+      "speaker": null,
+      "en": "feigned love-words into true.",
+      "pt": "palavras de amor fingidas em verdade."
+    },
+    {
+      "id": "1-1_0710_dream:8",
+      "kind": "nvl",
+      "speaker": null,
+      "en": "I breathed my sighs and moans haphazard-wise;",
+      "pt": "Soprei meus suspiros e gemidos ao acaso;"
+    },
+    {
+      "id": "1-1_0710_dream:9",
+      "kind": "nvl",
+      "speaker": null,
+      "en": "Call all these wandering love-birds home to nest.",
+      "pt": "Chamem de volta todos esses pássaros amorosos errantes para o ninho."
+    },
+    {
+      "id": "1-1_0710_dream:10",
+      "kind": "nvl",
+      "speaker": null,
+      "en": "Come! Take it.",
+      "pt": "Vamos! Tomai-as."
+    },
+    {
+      "id": "1-1_0710_dream:11",
+      "kind": "nvl",
+      "speaker": null,
+      "en": "You'll see that I was in these lettered lines,",
+      "pt": "Verão que eu estava nestas linhas rimadas,"
+    },
+    {
+      "id": "1-1_0710_dream:12",
+      "kind": "nvl",
+      "speaker": null,
+      "en": "—Eloquent all the more, the less sincere!",
+      "pt": "— Tanto mais eloquentes quanto menos sinceras!"
+    },
+    {
+      "id": "1-1_0710_dream:13",
+      "kind": "nvl",
+      "speaker": null,
+      "en": "—Take it, and make an end!",
+      "pt": "— Tomai-as, e ponde fim a isto!"
+    },
+    {
+      "id": "1-1_0710_dream:14",
+      "kind": "nvl",
+      "speaker": null,
+      "en": "Edmond Rostand",
+      "pt": "Edmond Rostand"
+    },
+    {
+      "id": "1-1_0710_dream:15",
+      "kind": "nvl",
+      "speaker": null,
+      "en": "\"Cyrano de Bergerac\"",
+      "pt": "\"Cyrano de Bergerac\""
+    },
+    {
+      "id": "1-1_0710_dream:16",
+      "kind": "narration",
+      "speaker": null,
+      "en": "A Friday afternoon.",
+      "pt": "Uma sexta-feira à tarde."
+    },
+    {
+      "id": "1-1_0710_dream:17",
+      "kind": "narration",
+      "speaker": null,
+      "en": "They're the final hours of the week, and because of that, the busiest.",
+      "pt": "São as horas finais da semana e, por causa disso, as mais movimentadas."
+    },
+    {
+      "id": "1-1_0710_dream:18",
+      "kind": "narration",
+      "speaker": null,
+      "en": "I was on a rooftop that overlooked a station crowded with people.",
+      "pt": "Eu estava em um telhado com vista para uma estação lotada de gente."
+    },
+    {
+      "id": "1-1_0710_dream:19",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Seeing all those people caught within the city's turmoil made the location seem so serene.",
+      "pt": "Ver toda aquela gente presa na agitação da cidade fazia o lugar parecer tão sereno."
+    },
+    {
+      "id": "1-1_0710_dream:20",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Anyone loafing around in such a spot at this time of day...",
+      "pt": "Qualquer um de bobeira num lugar desses a essa hora do dia..."
+    },
+    {
+      "id": "1-1_0710_dream:21",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Was either cutting class, a NEET, or me.",
+      "pt": "Ou estava cabulando aula, era um NEET, ou era eu."
+    },
+    {
+      "id": "1-1_0710_dream:22",
+      "kind": "narration",
+      "speaker": null,
+      "en": "\"Haa...\"",
+      "pt": "\"Haa...\""
+    },
+    {
+      "id": "1-1_0710_dream:23",
+      "kind": "narration",
+      "speaker": null,
+      "en": "\"All a woman needs in life are",
+      "pt": "\"Tudo o que uma mulher precisa na vida são"
+    },
+    {
+      "id": "1-1_0710_dream:24",
+      "kind": "narration",
+      "speaker": null,
+      "en": " cigarettes,",
+      "pt": " cigarros,"
+    },
+    {
+      "id": "1-1_0710_dream:25",
+      "kind": "narration",
+      "speaker": null,
+      "en": " a roof,",
+      "pt": " um telhado,"
+    },
+    {
+      "id": "1-1_0710_dream:26",
+      "kind": "narration",
+      "speaker": null,
+      "en": " and",
+      "pt": " e"
+    },
+    {
+      "id": "1-1_0710_dream:27",
+      "kind": "narration",
+      "speaker": null,
+      "en": " a frilly dress, right?\"",
+      "pt": " um vestido cheio de babados, né?\""
+    },
+    {
+      "id": "1-1_0710_dream:28",
+      "kind": "narration",
+      "speaker": null,
+      "en": "This brand of cigarettes isn't very popular, but I prefer the kind no one else smokes.",
+      "pt": "Essa marca de cigarros não é muito famosa, mas eu prefiro o tipo que mais ninguém fuma."
+    },
+    {
+      "id": "1-1_0710_dream:29",
+      "kind": "narration",
+      "speaker": null,
+      "en": "A Friday sky.",
+      "pt": "Um céu de sexta-feira."
+    },
+    {
+      "id": "1-1_0710_dream:30",
+      "kind": "narration",
+      "speaker": null,
+      "en": "The sky didn't care that it was the weekend. It hadn't changed one bit.",
+      "pt": "O céu não estava nem aí para o fato de ser fim de semana. Não tinha mudado absolutamente nada."
+    },
+    {
+      "id": "1-1_0710_dream:31",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Though I suppose that's to be expected. It would be a problem if the sky changed every week.",
+      "pt": "Embora, bem, seja de se esperar. Seria um problema se o céu mudasse toda semana."
+    },
+    {
+      "id": "1-1_0710_dream:32",
+      "kind": "narration",
+      "speaker": null,
+      "en": "A crisis suddenly hitting us after every weekend! Hah. What kind of anime or manga would that be from?",
+      "pt": "Uma crise desabando sobre nós depois de cada fim de semana! Há. Que tipo de anime ou mangá seria isso?"
+    },
+    {
+      "id": "1-1_0710_dream:33",
+      "kind": "narration",
+      "speaker": null,
+      "en": "A very ordinary weekend.",
+      "pt": "Um fim de semana muito comum."
+    },
+    {
+      "id": "1-1_0710_dream:34",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Underneath this sky.",
+      "pt": "Sob este céu."
+    },
+    {
+      "id": "1-1_0710_dream:35",
+      "kind": "narration",
+      "speaker": null,
+      "en": "It was, in a way, inevitable that we'd meet.",
+      "pt": "Era, de certo modo, inevitável que nos encontrássemos."
+    },
+    {
+      "id": "1-1_0710_dream:36",
+      "kind": "narration",
+      "speaker": null,
+      "en": "It was, in a way, inevitable that we'd pass each other by.",
+      "pt": "Era, de certo modo, inevitável que passássemos um pelo outro."
+    },
+    {
+      "id": "1-1_0710_dream:37",
+      "kind": "narration",
+      "speaker": null,
+      "en": "He and I met here.",
+      "pt": "Ele e eu nos conhecemos aqui."
+    },
+    {
+      "id": "1-1_0710_dream:38",
+      "kind": "narration",
+      "speaker": null,
+      "en": "And we passed each other by.",
+      "pt": "E passamos um pelo outro."
+    },
+    {
+      "id": "1-1_0710_dream:39",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Even at the very beginning, and even in the future, he and I would never walk the same path.",
+      "pt": "Mesmo bem no começo, e mesmo no futuro, ele e eu jamais trilharíamos o mesmo caminho."
+    },
+    {
+      "id": "1-1_0710_dream:40",
+      "kind": "narration",
+      "speaker": null,
+      "en": "It was inevitable that we wouldn't.",
+      "pt": "Era inevitável que não trilhássemos."
+    },
+    {
+      "id": "1-1_0710_dream:41",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Underneath a Friday sky.",
+      "pt": "Sob um céu de sexta-feira."
+    },
+    {
+      "id": "1-1_0710_dream:42",
+      "kind": "narration",
+      "speaker": null,
+      "en": "The weekend wouldn't be the end of the world.",
+      "pt": "O fim de semana não seria o fim do mundo."
+    },
+    {
+      "id": "1-1_0710_dream:43",
+      "kind": "narration",
+      "speaker": null,
+      "en": "It would be a very ordinary weekend.",
+      "pt": "Seria um fim de semana muito comum."
+    },
+    {
+      "id": "1-1_0710_dream:44",
+      "kind": "narration",
+      "speaker": null,
+      "en": "He was there.",
+      "pt": "Ele estava lá."
+    },
+    {
+      "id": "1-1_0710_dream:45",
+      "kind": "narration",
+      "speaker": null,
+      "en": "When I turned around, I saw an unfamiliar face.",
+      "pt": "Quando me virei, vi um rosto desconhecido."
+    },
+    {
+      "id": "1-1_0710_dream:46",
+      "kind": "narration",
+      "speaker": null,
+      "en": "No. Upon closer inspection, it was a face I recognized.",
+      "pt": "Não. Ao examinar mais de perto, era um rosto que eu reconhecia."
+    },
+    {
+      "id": "1-1_0710_dream:47",
+      "kind": "narration",
+      "speaker": null,
+      "en": "We were both in the same class at school. He sat three seats diagonally ahead of me. His name was...",
+      "pt": "Nós estávamos na mesma turma da escola. Ele sentava três assentos diagonalmente à minha frente. O nome dele era..."
+    },
+    {
+      "id": "1-1_0710_dream:48",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Mamiya Takuji.\"",
+      "pt": "\"Takuji Mamiya.\""
+    },
+    {
+      "id": "1-1_0710_dream:49",
+      "kind": "dialogue",
+      "speaker": "Takuji",
+      "en": "\"Why are you here?\"",
+      "pt": "\"Por que você está aqui?\""
+    },
+    {
+      "id": "1-1_0710_dream:50",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"...\"",
+      "pt": "\"...\""
+    },
+    {
+      "id": "1-1_0710_dream:51",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"What's it matter to you?\"",
+      "pt": "\"Para você, o que isso importa?\""
+    },
+    {
+      "id": "1-1_0710_dream:52",
+      "kind": "dialogue",
+      "speaker": "Takuji",
+      "en": "\"Oh, no. I didn't mean it like that.\"",
+      "pt": "\"Ah, não. Eu não quis dizer isso daquele jeito.\""
+    },
+    {
+      "id": "1-1_0710_dream:53",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Where I go is none of your business.\"",
+      "pt": "\"Onde eu vou não é da sua conta.\""
+    },
+    {
+      "id": "1-1_0710_dream:54",
+      "kind": "dialogue",
+      "speaker": "Takuji",
+      "en": "\"W-Well, that's true, but...\"",
+      "pt": "\"B-Bem, é verdade, mas...\""
+    },
+    {
+      "id": "1-1_0710_dream:55",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"...\"",
+      "pt": "\"...\""
+    },
+    {
+      "id": "1-1_0710_dream:56",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"I have to say I'm surprised.\"",
+      "pt": "\"Tenho que dizer que fico surpresa.\""
+    },
+    {
+      "id": "1-1_0710_dream:57",
+      "kind": "dialogue",
+      "speaker": "Takuji",
+      "en": "\"Huh? Why's that?\"",
+      "pt": "\"Hã? Por quê?\""
+    },
+    {
+      "id": "1-1_0710_dream:58",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"I never would have imagined that you could work up the courage to talk to a girl you didn't know.\"",
+      "pt": "\"Eu nunca imaginaria que você conseguiria reunir coragem para falar com uma garota que você não conhecia.\""
+    },
+    {
+      "id": "1-1_0710_dream:59",
+      "kind": "dialogue",
+      "speaker": "Takuji",
+      "en": "\"W-Well, that's...\"",
+      "pt": "\"Bem, isso é...\""
+    },
+    {
+      "id": "1-1_0710_dream:60",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Sorry, I take that back.\"",
+      "pt": "\"Desculpe, eu revogo isso.\""
+    },
+    {
+      "id": "1-1_0710_dream:61",
+      "kind": "dialogue",
+      "speaker": "Takuji",
+      "en": "\"Huh?\"",
+      "pt": "\"Hã?\""
+    },
+    {
+      "id": "1-1_0710_dream:62",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"I never would have imagined that you could work up the courage to talk to anyone you didn't know, regardless of their gender.\"",
+      "pt": "\"Eu nunca teria imaginado que você conseguiria reunir coragem para falar com qualquer pessoa que não conhecesse, independentemente do gênero dela.\""
+    },
+    {
+      "id": "1-1_0710_dream:63",
+      "kind": "dialogue",
+      "speaker": "Takuji",
+      "en": "\"Th-That's not...\"",
+      "pt": "\"Is-so não é...\""
+    },
+    {
+      "id": "1-1_0710_dream:64",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Not what?\"",
+      "pt": "\"Não o quê?\""
+    },
+    {
+      "id": "1-1_0710_dream:65",
+      "kind": "dialogue",
+      "speaker": "Takuji",
+      "en": "\"Not completely untrue.\"",
+      "pt": "\"Não completamente falso.\""
+    },
+    {
+      "id": "1-1_0710_dream:66",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Nevertheless, you did manage to talk to me.\"",
+      "pt": "\"Ainda assim, você conseguiu mesmo falar comigo.\""
+    },
+    {
+      "id": "1-1_0710_dream:67",
+      "kind": "dialogue",
+      "speaker": "Takuji",
+      "en": "\"W-Well...\"",
+      "pt": "\"B-Bem...\""
+    },
+    {
+      "id": "1-1_0710_dream:68",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Well?\"",
+      "pt": "\"E aí?\""
+    },
+    {
+      "id": "1-1_0710_dream:69",
+      "kind": "dialogue",
+      "speaker": "Takuji",
+      "en": "\"...\"",
+      "pt": "\"...\""
+    },
+    {
+      "id": "1-1_0710_dream:70",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"The silent treatment, huh? Oh, that's right. Mamiya-kun.\"",
+      "pt": "\"Tratamento silencioso, hein? Ah, é mesmo. Mamiya-kun.\""
+    },
+    {
+      "id": "1-1_0710_dream:71",
+      "kind": "dialogue",
+      "speaker": "Takuji",
+      "en": "\"Y-Yes?\"",
+      "pt": "\"S-Sim?\""
+    },
+    {
+      "id": "1-1_0710_dream:72",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Do you smoke 'Never Knows Best' or anything like that?\"",
+      "pt": "\"Você fuma \"Never Knows Best\" ou algo do tipo?\""
+    },
+    {
+      "id": "1-1_0710_dream:73",
+      "kind": "dialogue",
+      "speaker": "Takuji",
+      "en": "\"Ah, no. Tobacco is kind of...\"",
+      "pt": "\"Ah, não. O tabaco é meio que...\""
+    },
+    {
+      "id": "1-1_0710_dream:74",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Oh. You don't smoke.\"",
+      "pt": "\"Ah. Você não fuma.\""
+    },
+    {
+      "id": "1-1_0710_dream:75",
+      "kind": "dialogue",
+      "speaker": "Takuji",
+      "en": "\"Yeah.\"",
+      "pt": "\"Sim.\""
+    },
+    {
+      "id": "1-1_0710_dream:76",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"But I get it. I know why you talked to me.\"",
+      "pt": "\"Mas eu entendo. Eu sei por que você falou comigo.\""
+    },
+    {
+      "id": "1-1_0710_dream:77",
+      "kind": "dialogue",
+      "speaker": "Takuji",
+      "en": "\"Huh?\"",
+      "pt": "\"Hã?\""
+    },
+    {
+      "id": "1-1_0710_dream:78",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"You know, I wonder how long I've been here.\"",
+      "pt": "\"Sabe, eu me pergunto há quanto tempo estou aqui.\""
+    },
+    {
+      "id": "1-1_0710_dream:79",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"How long I've been me.\"",
+      "pt": "\"Há quanto tempo eu sou eu.\""
+    },
+    {
+      "id": "1-1_0710_dream:80",
+      "kind": "dialogue",
+      "speaker": "Takuji",
+      "en": "\"U-Um...\"",
+      "pt": "\"H-Humm...\""
+    },
+    {
+      "id": "1-1_0710_dream:81",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Just kidding.\"",
+      "pt": "\"Só brincando.\""
+    },
+    {
+      "id": "1-1_0710_dream:82",
+      "kind": "dialogue",
+      "speaker": "Takuji",
+      "en": "\"R-Right...\"",
+      "pt": "\"C-Certo...\""
+    },
+    {
+      "id": "1-1_0710_dream:83",
+      "kind": "dialogue",
+      "speaker": "Takuji",
+      "en": "\"...\"",
+      "pt": "\"...\""
+    },
+    {
+      "id": "1-1_0710_dream:84",
+      "kind": "dialogue",
+      "speaker": "Takuji",
+      "en": "\"Minakami-san, how long have you been here?\"",
+      "pt": "\"Minakami-san, há quanto tempo você está aqui?\""
+    },
+    {
+      "id": "1-1_0710_dream:85",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"How about you? How long have you been there?\"",
+      "pt": "\"E você? Há quanto tempo está aqui?\""
+    },
+    {
+      "id": "1-1_0710_dream:86",
+      "kind": "dialogue",
+      "speaker": "Takuji",
+      "en": "\"I-I've been here a long time.\"",
+      "pt": "\"Eu-estou aqui há muito tempo.\""
+    },
+    {
+      "id": "1-1_0710_dream:87",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Oh. I've been here for quite a while too, but I never noticed you.\"",
+      "pt": "\"Ah. Eu também estou aqui há bastante tempo, mas nunca notei você.\""
+    },
+    {
+      "id": "1-1_0710_dream:88",
+      "kind": "dialogue",
+      "speaker": "Takuji",
+      "en": "\"I-I don't really stand out very much.\"",
+      "pt": "\"Eu... eu não me destaco muito.\""
+    },
+    {
+      "id": "1-1_0710_dream:89",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"You're right about that. You don't leave much of an impression.\"",
+      "pt": "\"Você tem razão nisso. Você não deixa muita impressão.\""
+    },
+    {
+      "id": "1-1_0710_dream:90",
+      "kind": "dialogue",
+      "speaker": "Takuji",
+      "en": "\"What were you looking at from up here?\"",
+      "pt": "\"O que você estava olhando daqui de cima?\""
+    },
+    {
+      "id": "1-1_0710_dream:91",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Nothing, really. I was looking at the sky.\"",
+      "pt": "\"Nada mesmo. Eu estava olhando para o céu.\""
+    },
+    {
+      "id": "1-1_0710_dream:92",
+      "kind": "dialogue",
+      "speaker": "Takuji",
+      "en": "\"I see.\"",
+      "pt": "\"Entendi.\""
+    },
+    {
+      "id": "1-1_0710_dream:93",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"You know, if God...\"",
+      "pt": "\"Sabe, se Deus...\""
+    },
+    {
+      "id": "1-1_0710_dream:94",
+      "kind": "dialogue",
+      "speaker": "Takuji",
+      "en": "\"Huh?\"",
+      "pt": "\"Hã?\""
+    },
+    {
+      "id": "1-1_0710_dream:95",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Ah, sorry. It's nothing.\"",
+      "pt": "\"Ah, desculpe. Não é nada.\""
+    },
+    {
+      "id": "1-1_0710_dream:96",
+      "kind": "dialogue",
+      "speaker": "Takuji",
+      "en": "\"God?\"",
+      "pt": "\"Deus?\""
+    },
+    {
+      "id": "1-1_0710_dream:97",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Well... Don't worry about it.\"",
+      "pt": "\"Bem... Não se preocupa com isso.\""
+    },
+    {
+      "id": "1-1_0710_dream:98",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Why did I suddenly utter the word \"God\"?",
+      "pt": "Por que de repente eu pronunciei a palavra \"Deus\"?"
+    },
+    {
+      "id": "1-1_0710_dream:99",
+      "kind": "narration",
+      "speaker": null,
+      "en": "It's not like a god exists in this world.",
+      "pt": "Não é que um deus exista neste mundo."
+    },
+    {
+      "id": "1-1_0710_dream:100",
+      "kind": "narration",
+      "speaker": null,
+      "en": "I wonder why.",
+      "pt": "Me pergunto por que."
+    },
+    {
+      "id": "1-1_0710_dream:101",
+      "kind": "narration",
+      "speaker": null,
+      "en": "When I looked up at the blue sky, that word just came out.",
+      "pt": "Quando olhei para o céu azul, aquela palavra simplesmente saiu."
+    },
+    {
+      "id": "1-1_0710_dream:102",
+      "kind": "narration",
+      "speaker": null,
+      "en": "God, huh?",
+      "pt": "Deus, hein?"
+    },
+    {
+      "id": "1-1_0710_dream:103",
+      "kind": "narration",
+      "speaker": null,
+      "en": "That's something unrelated to me, of course.",
+      "pt": "Claro, isso é algo que não tem nada a ver comigo."
+    },
+    {
+      "id": "1-1_0710_dream:104",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Ah...\"",
+      "pt": "\"Ah...\""
+    },
+    {
+      "id": "1-1_0710_dream:105",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"What the hell? He left.\"",
+      "pt": "\"Que merda? Ele foi embora.\""
+    },
+    {
+      "id": "1-1_0710_dream:106",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"He really doesn't stand out, though.\"",
+      "pt": "\"Mas ele realmente não se destaca.\""
+    },
+    {
+      "id": "1-1_0710_dream:107",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Before I knew it, Mamiya Takuji had already vanished.",
+      "pt": "Sem que eu percebesse, Mamiya Takuji já havia desaparecido."
+    },
+    {
+      "id": "1-1_0710_dream:108",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Which left me all alone, looking out from under this sky.",
+      "pt": "O que me deixou completamente sozinha, olhando para fora sob este céu."
+    },
+    {
+      "id": "1-1_0710_dream:109",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Looking at this world...",
+      "pt": "Olhando para este mundo..."
+    }
+  ]
+}

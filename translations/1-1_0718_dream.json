@@ -1,0 +1,3947 @@
+{
+  "arc": "data01101.arc",
+  "script": "1-1_0718_dream",
+  "entries": [
+    {
+      "id": "1-1_0718_dream:1",
+      "kind": "date_label",
+      "speaker": null,
+      "en": "July 18th",
+      "pt": "18 de Julho"
+    },
+    {
+      "id": "1-1_0718_dream:2",
+      "kind": "chapter_title",
+      "speaker": null,
+      "en": "Down the Rabbit-Hole",
+      "pt": "Toca do Coelho"
+    },
+    {
+      "id": "1-1_0718_dream:3",
+      "kind": "narration",
+      "speaker": null,
+      "en": "It was Saturday afternoon... For some reason, I was riding the train.",
+      "pt": "Era sábado à tarde... Por algum motivo, eu estava viajando de trem."
+    },
+    {
+      "id": "1-1_0718_dream:4",
+      "kind": "narration",
+      "speaker": null,
+      "en": "\"Let's ride this train to the last stop.\"",
+      "pt": "\"Vamos viajar neste trem até a última parada.\""
+    },
+    {
+      "id": "1-1_0718_dream:5",
+      "kind": "narration",
+      "speaker": null,
+      "en": "It kind of felt like Takashima-san forced me into this.",
+      "pt": "Parecia que Takashima-san me forçou a entrar nisso."
+    },
+    {
+      "id": "1-1_0718_dream:6",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"By the way, where is the last stop?\"",
+      "pt": "\"A propósito, onde fica a última parada?\""
+    },
+    {
+      "id": "1-1_0718_dream:7",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"The amusement park. Have you ever been there?\"",
+      "pt": "\"O parque de diversões. Você já foi lá?\""
+    },
+    {
+      "id": "1-1_0718_dream:8",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Is that right? I haven't been there. I didn't even know there was an amusement park there.\"",
+      "pt": "\"É mesmo? Eu nunca fui lá. Nem sabia que havia um parque de diversões ali.\""
+    },
+    {
+      "id": "1-1_0718_dream:9",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"...\"",
+      "pt": "\"...\""
+    },
+    {
+      "id": "1-1_0718_dream:10",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"Is that so...\"",
+      "pt": "\"É mesmo...\""
+    },
+    {
+      "id": "1-1_0718_dream:11",
+      "kind": "narration",
+      "speaker": null,
+      "en": "For a moment, her voice sounded kind of sad.",
+      "pt": "Por um instante, sua voz soou meio triste."
+    },
+    {
+      "id": "1-1_0718_dream:12",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Did I say something wrong?",
+      "pt": "Eu disse algo errado?"
+    },
+    {
+      "id": "1-1_0718_dream:13",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"U-Uh, have you been there before?\"",
+      "pt": "\"Hã, você já foi lá antes?\""
+    },
+    {
+      "id": "1-1_0718_dream:14",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"I... I've been there once before.\"",
+      "pt": "\"Eu... Eu já estive lá uma vez antes.\""
+    },
+    {
+      "id": "1-1_0718_dream:15",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Oh, really? With your parents?\"",
+      "pt": "\"Ah, sério? Com seus pais?\""
+    },
+    {
+      "id": "1-1_0718_dream:16",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"No. I was with the person I loved the most in the world.\"",
+      "pt": "\"Não. Eu estava com a pessoa que eu amava mais no mundo.\""
+    },
+    {
+      "id": "1-1_0718_dream:17",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"That's the first I've heard of that. There's someone that you're in love with?\"",
+      "pt": "\"Essa é a primeira vez que ouvi falar disso. Tem alguém com quem você está apaixonado?\""
+    },
+    {
+      "id": "1-1_0718_dream:18",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"Yes, there was.\"",
+      "pt": "\"Sim, havia.\""
+    },
+    {
+      "id": "1-1_0718_dream:19",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Was? Why are you using the past tense?\"",
+      "pt": "\"Era? Por que você está usando o tempo passado?\""
+    },
+    {
+      "id": "1-1_0718_dream:20",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"Everything about the person I knew, even their face, has changed.\"",
+      "pt": "\"Tudo sobre a pessoa que eu conhecia, até mesmo o rosto dela, mudou.\""
+    },
+    {
+      "id": "1-1_0718_dream:21",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Even their face changed?\"",
+      "pt": "\"Até o rosto deles mudou?\""
+    },
+    {
+      "id": "1-1_0718_dream:22",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"Yes, so the person I loved isn't in this world anymore.\"",
+      "pt": "\"Sim, então a pessoa que eu amava não está mais neste mundo.\""
+    },
+    {
+      "id": "1-1_0718_dream:23",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"You mean...\"",
+      "pt": "\"Você quer dizer...\""
+    },
+    {
+      "id": "1-1_0718_dream:24",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Maybe it was an accident, or sickness, or something...",
+      "pt": "Talvez tenha sido um acidente, ou doença, ou algo assim..."
+    },
+    {
+      "id": "1-1_0718_dream:25",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"D-Did I ask something I shouldn't have?\"",
+      "pt": "\"Eu... Eu perguntei algo que não deveria ter feito?\""
+    },
+    {
+      "id": "1-1_0718_dream:26",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"No, I don't mind at all. It's not your fault. But leaving that aside...\"",
+      "pt": "\"Não, eu não me importo de forma alguma. Não é sua culpa. Mas deixando isso de lado...\""
+    },
+    {
+      "id": "1-1_0718_dream:27",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Takashima-san pointed her finger out the window.",
+      "pt": "Takashima-san apontou o dedo pela janela."
+    },
+    {
+      "id": "1-1_0718_dream:28",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"I can see the last station. Look, there's the amusement park.\"",
+      "pt": "\"Eu consigo ver a última estação. Olha, está o parque de diversões.\""
+    },
+    {
+      "id": "1-1_0718_dream:29",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Ah...\"",
+      "pt": "\"Ah...\""
+    },
+    {
+      "id": "1-1_0718_dream:30",
+      "kind": "narration",
+      "speaker": null,
+      "en": "The last stop was right in front of the amusement park.",
+      "pt": "A última parada ficava bem em frente ao parque de diversões."
+    },
+    {
+      "id": "1-1_0718_dream:31",
+      "kind": "narration",
+      "speaker": null,
+      "en": "I'd been riding this train for years, but I never noticed that it stopped there.",
+      "pt": "Eu viajava neste trem há anos, mas nunca percebi que ele parava exatamente ali."
+    },
+    {
+      "id": "1-1_0718_dream:32",
+      "kind": "narration",
+      "speaker": null,
+      "en": "It was the last stop, so I saw \"Amusement Park Bound\" every time I rode this train, but I probably didn't care.",
+      "pt": "Era a última parada, então eu via \"Partida para Parque de Diversões\" sempre que viajava neste trem, mas provavelmente não me importava."
+    },
+    {
+      "id": "1-1_0718_dream:33",
+      "kind": "narration",
+      "speaker": null,
+      "en": "The doors opened at the last station.",
+      "pt": "As portas se abriram na última estação."
+    },
+    {
+      "id": "1-1_0718_dream:34",
+      "kind": "narration",
+      "speaker": null,
+      "en": "People got off much more slowly than they would at any other stop.",
+      "pt": "As pessoas desciam muito mais devagar do que em qualquer outra parada."
+    },
+    {
+      "id": "1-1_0718_dream:35",
+      "kind": "narration",
+      "speaker": null,
+      "en": "The doors stayed open for a long time at the last stop. There was no need to rush like when you're trying to get off at one of the intermediate stops.",
+      "pt": "As portas permaneceram abertas por muito tempo na última parada. Não havia necessidade de correr, como acontece quando você tenta descer em uma das paradas intermediárias."
+    },
+    {
+      "id": "1-1_0718_dream:36",
+      "kind": "narration",
+      "speaker": null,
+      "en": "At the \"Amusement Park\" station, everyone left slowly, idling nearby.",
+      "pt": "Na estação \"Parque de Diversões\", todos saíram devagar, parados perto."
+    },
+    {
+      "id": "1-1_0718_dream:37",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Next stop: a land of wonder.",
+      "pt": "Próxima parada: um reino de maravilhas."
+    },
+    {
+      "id": "1-1_0718_dream:38",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Though this \"land of wonder\" was old and faded.",
+      "pt": "Embora este \"país das maravilhas\" fosse antigo e desbotado."
+    },
+    {
+      "id": "1-1_0718_dream:39",
+      "kind": "narration",
+      "speaker": null,
+      "en": "The people were all laughing as they stepped into that cheap wonderland.",
+      "pt": "As pessoas estavam todas rindo enquanto entravam naquele paraíso barato."
+    },
+    {
+      "id": "1-1_0718_dream:40",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"Shouldn't we get off here too?\"",
+      "pt": "\"Não deveríamos descer aqui também?\""
+    },
+    {
+      "id": "1-1_0718_dream:41",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"That's why you brought me here, isn't it?\"",
+      "pt": "\"É por isso que você me trouxe aqui, não é?\""
+    },
+    {
+      "id": "1-1_0718_dream:42",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"Yes. That's right, but it's just a place where I have a lot of memories. It probably doesn't mean anything to you, so I don't mind if you would rather go home.\"",
+      "pt": "\"Sim. Isso mesmo, mas é apenas um lugar onde guardo muitas memórias. Provavelmente isso não significa nada para você, então não me incomoda se você preferir ir para casa.\""
+    },
+    {
+      "id": "1-1_0718_dream:43",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"There's no point going home now.\"",
+      "pt": "\"Não adianta ir para casa agora.\""
+    },
+    {
+      "id": "1-1_0718_dream:44",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"Really? Just being with you like this is meaningful enough for me.\"",
+      "pt": "\"Sério? Só estar com você assim já é significativo o suficiente para mim.\""
+    },
+    {
+      "id": "1-1_0718_dream:45",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"There you go again. You shouldn't make those jokes so casually.\"",
+      "pt": "\"De novo você faz isso. Não deveria fazer essas piadas tão casualmente.\""
+    },
+    {
+      "id": "1-1_0718_dream:46",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"So I shouldn't make those jokes because they make Tsukasa-san and Kagami-san act strange?\"",
+      "pt": "\"Então eu não deveria fazer essas piadas porque elas fazem Tsukasa-san e Kagami-san se comportarem de maneira estranha?\""
+    },
+    {
+      "id": "1-1_0718_dream:47",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Yeah, pretty much.\"",
+      "pt": "\"Sim, mais ou menos.\""
+    },
+    {
+      "id": "1-1_0718_dream:48",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"But it's a bit upsetting that you would call them jokes, Yuki-sama.\"",
+      "pt": "\"Mas é um pouco chato que você os chame de piadas, Yuki-sama.\""
+    },
+    {
+      "id": "1-1_0718_dream:49",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Huh?\"",
+      "pt": "\"Hã?\""
+    },
+    {
+      "id": "1-1_0718_dream:50",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"I really do enjoy spending time alone with you, Yuki-sama... even though we can't get away from those other two very often.\"",
+      "pt": "\"Eu realmente gosto muito de passar tempo sozinha com você, Yuki-sama... mesmo que não conseguimos nos afastar daqueles outros dois com muita frequência.\""
+    },
+    {
+      "id": "1-1_0718_dream:51",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Get away from them?\"",
+      "pt": "\"Afaste-se deles?\""
+    },
+    {
+      "id": "1-1_0718_dream:52",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"If Kagami-san and Tsukasa-san knew the truth about what we're doing today, things probably wouldn't end peacefully.\"",
+      "pt": "\"Se Kagami-san e Tsukasa-san soubessem a verdade sobre o que estamos fazendo hoje, provavelmente as coisas não terminariam em paz.\""
+    },
+    {
+      "id": "1-1_0718_dream:53",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Th-There you go again. Those two are just messing around.\"",
+      "pt": "\"Ah, de novo. Aqueles dois só estão brincando.\""
+    },
+    {
+      "id": "1-1_0718_dream:54",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"You're still saying that it's just a... joke, I guess.\"",
+      "pt": "\"Você ainda está dizendo que isso é apenas um... piada, eu acho.\""
+    },
+    {
+      "id": "1-1_0718_dream:55",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Yeah, exactly.\"",
+      "pt": "\"É, exatamente.\""
+    },
+    {
+      "id": "1-1_0718_dream:56",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"Then go on some rides with me here at the amusement park. Just play along, as a joke.\"",
+      "pt": "\"Então vá fazer algumas atrações comigo aqui no parque de diversões. Apenas participe, como uma brincadeira.\""
+    },
+    {
+      "id": "1-1_0718_dream:57",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Oh, sure. That was the plan anyway.\"",
+      "pt": "\"Ah, claro. Era o plano de qualquer forma.\""
+    },
+    {
+      "id": "1-1_0718_dream:58",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"Thank you.\"",
+      "pt": "\"Obrigada.\""
+    },
+    {
+      "id": "1-1_0718_dream:59",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Well, let's go, then.\"",
+      "pt": "\"Bem, então vamos lá.\""
+    },
+    {
+      "id": "1-1_0718_dream:60",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"Yes.\"",
+      "pt": "\"Sim.\""
+    },
+    {
+      "id": "1-1_0718_dream:61",
+      "kind": "narration",
+      "speaker": null,
+      "en": "We walked around together.",
+      "pt": "Fomos passeando juntos."
+    },
+    {
+      "id": "1-1_0718_dream:62",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Our shoes echoed off the hard concrete.",
+      "pt": "Nossos sapatos ecoaram no concreto duro."
+    },
+    {
+      "id": "1-1_0718_dream:63",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"I wonder how long it's been since I last had shaved ice.\"",
+      "pt": "\"Me pergunto há quanto tempo não tenho gelo de água.\""
+    },
+    {
+      "id": "1-1_0718_dream:64",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"Is it good?\"",
+      "pt": "\"É bom?\""
+    },
+    {
+      "id": "1-1_0718_dream:65",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Yeah. It's just ice, but it's really good.\"",
+      "pt": "\"Sim. É só gelo, mas é realmente bom.\""
+    },
+    {
+      "id": "1-1_0718_dream:66",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"Heheh. I dragged you all the way out here, so this is the least I could do.\"",
+      "pt": "\"Heheh. Eu te arrastei até aqui inteiro, então este é o mínimo que eu podia fazer.\""
+    },
+    {
+      "id": "1-1_0718_dream:67",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"You really didn't need to pay for mine too.\"",
+      "pt": "\"Você realmente não precisava pagar pelo meu também.\""
+    },
+    {
+      "id": "1-1_0718_dream:68",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"No, I did. I knew you would say that, because you're so kind.\"",
+      "pt": "\"Não, eu fiz. Eu sabia que você diria isso, porque você é tão gentil.\""
+    },
+    {
+      "id": "1-1_0718_dream:69",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"That's not true.\"",
+      "pt": "\"Isso não é verdade.\""
+    },
+    {
+      "id": "1-1_0718_dream:70",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"Heheh. Really? I think you're kind just for saying that.\"",
+      "pt": "\"Heheh. Sério? Acho que você é gentil só por ter dito isso.\""
+    },
+    {
+      "id": "1-1_0718_dream:71",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"I dunno about that...\"",
+      "pt": "\"Não sei disso...\""
+    },
+    {
+      "id": "1-1_0718_dream:72",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Anyway, there are a lot of people here, even though it's such a shabby amusement park. I heard places like these usually operate in the red nowadays.\"",
+      "pt": "\"De qualquer forma, tem muita gente aqui, mesmo que este parque de diversões seja tão decadente. Ouvi dizer que lugares assim costumam ficar em déficit hoje em dia.\""
+    },
+    {
+      "id": "1-1_0718_dream:73",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"How crowded it is just shows how amazing this amusement park is.\"",
+      "pt": "\"Quão lotado está é só mostra o quão incrível é este parque de diversões.\""
+    },
+    {
+      "id": "1-1_0718_dream:74",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Maybe so.\"",
+      "pt": "\"Talvez sim.\""
+    },
+    {
+      "id": "1-1_0718_dream:75",
+      "kind": "narration",
+      "speaker": null,
+      "en": "There was a fake castle, and mannequins were rusted. The whole place was a bunch of silly dreams, all thrown haphazardly together.",
+      "pt": "Havia um castelo falso e manequins enferrujados. Toda aquela área era um monte de sonhos tolos, todos jogados de forma aleatória juntos."
+    },
+    {
+      "id": "1-1_0718_dream:76",
+      "kind": "narration",
+      "speaker": null,
+      "en": "It was a world where various dreams were put together without any unifying theme or logic.",
+      "pt": "Era um mundo onde vários sonhos eram reunidos sem nenhum tema ou lógica que os unisse."
+    },
+    {
+      "id": "1-1_0718_dream:77",
+      "kind": "narration",
+      "speaker": null,
+      "en": "People laughed and played in such a cheap world. Happy people.",
+      "pt": "As pessoas riam e brincavam em um mundo tão barato. Pessoas felizes."
+    },
+    {
+      "id": "1-1_0718_dream:78",
+      "kind": "narration",
+      "speaker": null,
+      "en": "As I walked among those people, I felt like I had turned into a ghost.",
+      "pt": "Enquanto caminhava entre aquelas pessoas, senti como se tivesse me transformado em um fantasma."
+    },
+    {
+      "id": "1-1_0718_dream:79",
+      "kind": "narration",
+      "speaker": null,
+      "en": "I felt a strange sensation, as if my feet weren't actually touching the ground...",
+      "pt": "Senti uma sensação estranha, como se meus pés não estivessem realmente tocando o chão..."
+    },
+    {
+      "id": "1-1_0718_dream:80",
+      "kind": "narration",
+      "speaker": null,
+      "en": "As if a dream had become real...",
+      "pt": "Como se um sonho tivesse se tornado real..."
+    },
+    {
+      "id": "1-1_0718_dream:81",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"Today is my treat, so let's enjoy ourselves.\"",
+      "pt": "\"Hoje é meu convite, então vamos aproveitar.\""
+    },
+    {
+      "id": "1-1_0718_dream:82",
+      "kind": "narration",
+      "speaker": null,
+      "en": "That strange feeling was dispelled by Takashima-san's smile.",
+      "pt": "A sensação estranha foi dissipada pelo sorriso de Takashima-san."
+    },
+    {
+      "id": "1-1_0718_dream:83",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Oh, sure.\"",
+      "pt": "\"Ah, claro.\""
+    },
+    {
+      "id": "1-1_0718_dream:84",
+      "kind": "narration",
+      "speaker": null,
+      "en": "A herd of smiles surrounded me, gathered here in this cheap world.",
+      "pt": "Um bando de sorrisos me cercou, reunido aqui neste mundo barato."
+    },
+    {
+      "id": "1-1_0718_dream:85",
+      "kind": "narration",
+      "speaker": null,
+      "en": "I was saved from the feeling of floating by the person at my side.",
+      "pt": "Fui salvada da sensação de flutuar pela pessoa ao meu lado."
+    },
+    {
+      "id": "1-1_0718_dream:86",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Oh, but you really don't need to pay for me. Anyway, we're here, so let's enjoy ourselves. I actually haven't been to an amusement park since I was a child.\"",
+      "pt": "\"Ah, mas você realmente não precisa pagar por mim. De qualquer forma, já estamos aqui, então vamos aproveitar. Na verdade, eu nunca fui a um parque de diversões desde criança.\""
+    },
+    {
+      "id": "1-1_0718_dream:87",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"Is that right? Not since you were a child? Oh, by the way, Yuki-sama.\"",
+      "pt": "\"É mesmo? Desde que você era criança? Ah, aliás, Yuki-sama.\""
+    },
+    {
+      "id": "1-1_0718_dream:88",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"What?\"",
+      "pt": "\"O quê?\""
+    },
+    {
+      "id": "1-1_0718_dream:89",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"Can we call this a date?\"",
+      "pt": "\"Podemos chamar isso de encontro?\""
+    },
+    {
+      "id": "1-1_0718_dream:90",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Huh? I don't really mind, but why?\"",
+      "pt": "\"Hã? Eu não me importo muito, mas por quê?\""
+    },
+    {
+      "id": "1-1_0718_dream:91",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"Oh, nothing. Just something for me to remember you by.\"",
+      "pt": "\"Ah, nada. Só algo para eu me lembrar de você.\""
+    },
+    {
+      "id": "1-1_0718_dream:92",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Remember me?\"",
+      "pt": "\"Lembra de mim?\""
+    },
+    {
+      "id": "1-1_0718_dream:93",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"You know, tomorrow is the 19th.\"",
+      "pt": "\"Sabe, amanhã é dia 19.\""
+    },
+    {
+      "id": "1-1_0718_dream:94",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Yeah, it is, but so what?\"",
+      "pt": "\"É, é mesmo, mas e daí?\""
+    },
+    {
+      "id": "1-1_0718_dream:95",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"The date for the stargazing was set for the 19th. We will search for the beginning and end of tomorrow's night sky.\"",
+      "pt": "\"O encontro para observação das estrelas foi marcado para o dia 19. Vamos procurar o início e o fim do céu noturno de amanhã.\""
+    },
+    {
+      "id": "1-1_0718_dream:96",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Yeah, we will. I hope we find it this time.\"",
+      "pt": "\"Sim, vamos. Espero que encontremos isso dessa vez.\""
+    },
+    {
+      "id": "1-1_0718_dream:97",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"Yes, but if we do, we probably can't be together the next day, on the 20th.\"",
+      "pt": "\"Sim, mas se fizermos isso, provavelmente não poderemos ficar juntos no dia seguinte, no dia 20.\""
+    },
+    {
+      "id": "1-1_0718_dream:98",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Huh? Wh-What do you mean?\"",
+      "pt": "\"Hã? Quê — O que você quer dizer?\""
+    },
+    {
+      "id": "1-1_0718_dream:99",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Did she mean that she was the world girl? That she thought she was going to return to the sky on the 19th?",
+      "pt": "Ela queria dizer que era a garota do mundo? Que achava que voltaria ao céu no dia 19?"
+    },
+    {
+      "id": "1-1_0718_dream:100",
+      "kind": "narration",
+      "speaker": null,
+      "en": "But if she really tried to do that...",
+      "pt": "Mas se ela realmente tentasse fazer aquilo..."
+    },
+    {
+      "id": "1-1_0718_dream:101",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"E-Excuse me, Takashima-san.\"",
+      "pt": "\"E—Com licença, Takashima-san.\""
+    },
+    {
+      "id": "1-1_0718_dream:102",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"Heheh. What is it? Did you think I was planning to jump off the roof on the 19th?\"",
+      "pt": "\"Heheh. O que foi? Você achou que eu estava planejando pular do telhado no dia 19?\""
+    },
+    {
+      "id": "1-1_0718_dream:103",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Uh, no. How should I put it?\"",
+      "pt": "\"Hm, não. Como devo dizer?\""
+    },
+    {
+      "id": "1-1_0718_dream:104",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"Don't worry. I won't do anything like that.\"",
+      "pt": "\"Não se preocupe. Eu não farei nada assim.\""
+    },
+    {
+      "id": "1-1_0718_dream:105",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"That was a joke. Just a joke. It's not true that we won't be able to be together after the 20th.\"",
+      "pt": "\"Foi uma brincadeira. Apenas uma brincadeira. Não é verdade que não poderemos ficar juntas depois do dia 20.\""
+    },
+    {
+      "id": "1-1_0718_dream:106",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Oh, really? Don't scare me like that.\"",
+      "pt": "\"Ah, sério? Não me assuste assim.\""
+    },
+    {
+      "id": "1-1_0718_dream:107",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"I'm sorry.\"",
+      "pt": "\"Desculpe.\""
+    },
+    {
+      "id": "1-1_0718_dream:108",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"You know, the other day...\"",
+      "pt": "\"Sabe, outro dia...\""
+    },
+    {
+      "id": "1-1_0718_dream:109",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"The other day?\"",
+      "pt": "\"O outro dia?\""
+    },
+    {
+      "id": "1-1_0718_dream:110",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Those words tumbled out of my mouth almost by accident. I hesitated, not knowing if I should finish the sentence, but I had to ask her about it.",
+      "pt": "Aquelas palavras saíram da minha boca quase por acaso. Eu hesitei, sem saber se deveria terminar a frase, mas precisava perguntar a ela sobre isso."
+    },
+    {
+      "id": "1-1_0718_dream:111",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"I saw you dropping a doll at school. You told me that ritual was supposed to be done when the Summer Triangle was visible, so...\"",
+      "pt": "\"Vi você deixando uma boneca na escola. Você me disse que esse ritual deveria ser feito quando o Triângulo de Verão ficasse visível, então...\""
+    },
+    {
+      "id": "1-1_0718_dream:112",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"July 16th, 2012, 5:58 PM. Right?\"",
+      "pt": "\"16 de Julho de 2012, às 17h58. Certo?\""
+    },
+    {
+      "id": "1-1_0718_dream:113",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"?!\"",
+      "pt": "\"?!\""
+    },
+    {
+      "id": "1-1_0718_dream:114",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Why did she remember the exact time? That was the same time that Ayana said it was.",
+      "pt": "Por que ela se lembrou do horário exato? Era a mesma hora em que Ayana disse que tinha sido."
+    },
+    {
+      "id": "1-1_0718_dream:115",
+      "kind": "narration",
+      "speaker": null,
+      "en": "The time was accurate down to the minute.",
+      "pt": "O horário era preciso até o minuto."
+    },
+    {
+      "id": "1-1_0718_dream:116",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Maybe there was some meaning in the exact time she did it.",
+      "pt": "Talvez houvesse algum significado na hora exata em que ela fez aquilo."
+    },
+    {
+      "id": "1-1_0718_dream:117",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Yeah, at that time, you dropped the doll from Building C, right?\"",
+      "pt": "\"Sim, naquela época, você deixou cair a boneca do Edifício C, certo?\""
+    },
+    {
+      "id": "1-1_0718_dream:118",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"You saw it, huh?\"",
+      "pt": "\"Você viu, né?\""
+    },
+    {
+      "id": "1-1_0718_dream:119",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Was I not supposed to?\"",
+      "pt": "\"Eu não deveria ter feito isso?\""
+    },
+    {
+      "id": "1-1_0718_dream:120",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"It doesn't really matter. I was just dropping the doll.\"",
+      "pt": "\"Não importa muito. Eu só estava deixando cair a boneca.\""
+    },
+    {
+      "id": "1-1_0718_dream:121",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"But why did you drop it at that kind of time? Wasn't that a way of searching for something in the sky?\"",
+      "pt": "\"Mas por que você deixou cair aquilo naquele horário? Não era uma forma de procurar algo no céu?\""
+    },
+    {
+      "id": "1-1_0718_dream:122",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"Yes, that's right.\"",
+      "pt": "\"Sim, é verdade.\""
+    },
+    {
+      "id": "1-1_0718_dream:123",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"But the landmark, the Summer Triangle, wasn't visible at that time.\"",
+      "pt": "\"Mas o marco, o Triângulo de Verão, não estava visível naquela época.\""
+    },
+    {
+      "id": "1-1_0718_dream:124",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"You're right. I guess it wasn't.\"",
+      "pt": "\"Você está certa. Acho que não foi.\""
+    },
+    {
+      "id": "1-1_0718_dream:125",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Then why did you drop the doll at that time?\"",
+      "pt": "\"Então, por que você deixou a boneca cair naquele momento?\""
+    },
+    {
+      "id": "1-1_0718_dream:126",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"I guess you could call it the borderline.\"",
+      "pt": "\"Acho que você poderia chamar isso de limite.\""
+    },
+    {
+      "id": "1-1_0718_dream:127",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"The borderline?\"",
+      "pt": "\"O limite?\""
+    },
+    {
+      "id": "1-1_0718_dream:128",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"Yes.\"",
+      "pt": "\"Sim.\""
+    },
+    {
+      "id": "1-1_0718_dream:129",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Um, Ayana-san said it was supposed to have an effect on another world...\"",
+      "pt": "\"Um, Ayana-san disse que isso deveria ter um efeito em outro mundo...\""
+    },
+    {
+      "id": "1-1_0718_dream:130",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"Otonashi Ayana...\"",
+      "pt": "\"Ayana Otonashi...\""
+    },
+    {
+      "id": "1-1_0718_dream:131",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Takashima-san's expression suddenly disappeared.",
+      "pt": "A expressão de Takashima-san de repente desapareceu."
+    },
+    {
+      "id": "1-1_0718_dream:132",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Wh-What's the matter?\"",
+      "pt": "\"Wh—O que foi?\""
+    },
+    {
+      "id": "1-1_0718_dream:133",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"Otonashi Ayana, you said? So something like her can exist even in this kind of place.\"",
+      "pt": "\"Otonashi Ayana, você disse? Então algo assim pode existir até mesmo neste tipo de lugar.\""
+    },
+    {
+      "id": "1-1_0718_dream:134",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Even in this kind of place?\"",
+      "pt": "\"Mesmo nesse tipo de lugar?\""
+    },
+    {
+      "id": "1-1_0718_dream:135",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"But that was inevitable. Now I understand. I can understand why something like her would exist even here.\"",
+      "pt": "\"Mas isso era inevitável. Agora eu entendo. Consigo entender por que algo assim poderia existir até aqui.\""
+    },
+    {
+      "id": "1-1_0718_dream:136",
+      "kind": "narration",
+      "speaker": null,
+      "en": "I was getting goosebumps for some reason. What the heck was this conversation we were having?",
+      "pt": "Por algum motivo, eu estava arrepiada. Que diabos era essa conversa que estávamos tendo?"
+    },
+    {
+      "id": "1-1_0718_dream:137",
+      "kind": "narration",
+      "speaker": null,
+      "en": "I'd been perspiring for a while now. It was a cold sweat.",
+      "pt": "Eu já estava suando há algum tempo. Era um suor frio."
+    },
+    {
+      "id": "1-1_0718_dream:138",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Takashima-san's expression was dead. I'd never seen a face like that.",
+      "pt": "O rosto de Takashima-san estava completamente inexpressivo. Eu nunca tinha visto um rosto assim."
+    },
+    {
+      "id": "1-1_0718_dream:139",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Why would her expression change like that when talking about Ayana?",
+      "pt": "Por que sua expressão mudaria assim ao falar sobre Ayana?"
+    },
+    {
+      "id": "1-1_0718_dream:140",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"But Otonashi-san... Now that I think about it, there were parts of her that were kind, too.\"",
+      "pt": "\"Mas Otonashi-san... Agora que penso sobre isso, havia partes dela que também eram gentis.\""
+    },
+    {
+      "id": "1-1_0718_dream:141",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"The fate I've chosen can't be changed now.\"",
+      "pt": "\"O destino que escolhi não pode ser mudado agora.\""
+    },
+    {
+      "id": "1-1_0718_dream:142",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"Whether it is inevitable or just coincidence isn't a distinction that a human can make.\"",
+      "pt": "\"Seja inevitável ou apenas coincidência, não é uma distinção que um ser humano possa fazer.\""
+    },
+    {
+      "id": "1-1_0718_dream:143",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"What are you talking about?\"",
+      "pt": "\"Você está falando sobre o quê?\""
+    },
+    {
+      "id": "1-1_0718_dream:144",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"The last words Otonashi-san said to me.\"",
+      "pt": "\"As últimas palavras que Otonashi-san me disse.\""
+    },
+    {
+      "id": "1-1_0718_dream:145",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"The last?\"",
+      "pt": "\"As últimas?\""
+    },
+    {
+      "id": "1-1_0718_dream:146",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"Ah, I'm sorry!\"",
+      "pt": "\"Ah, desculpe!\""
+    },
+    {
+      "id": "1-1_0718_dream:147",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"Y-You see, I had an argument with her. Those were the words she said when we parted.\"",
+      "pt": "\"Y- Você vê, eu tive uma discussão com ela. Essas foram as palavras que ela disse quando nos separamos.\""
+    },
+    {
+      "id": "1-1_0718_dream:148",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"I-Is that what it was?\"",
+      "pt": "\"É — Foi isso mesmo?\""
+    },
+    {
+      "id": "1-1_0718_dream:149",
+      "kind": "narration",
+      "speaker": null,
+      "en": "So Takashima-san and Otonashi-san knew each other.",
+      "pt": "Então, Takashima-san e Otonashi-san se conheciam."
+    },
+    {
+      "id": "1-1_0718_dream:150",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Now that I thought about it, they did both kind of fit into the \n\"mysterious girl\" mold.",
+      "pt": "Agora que pensei nisso, ambos de alguma forma se encaixavam no molde da \"garota misteriosa\"."
+    },
+    {
+      "id": "1-1_0718_dream:151",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Takashima-san, you had an argument with Ayana-san?\"",
+      "pt": "\"Takashima-san, você teve uma discussão com Ayana-san?\""
+    },
+    {
+      "id": "1-1_0718_dream:152",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"That's right. Please don't worry too much about what I just said, nor about the incident with the doll.\"",
+      "pt": "\"Isso mesmo. Por favor, não se preocupe demais com o que eu acabei de dizer, nem com o incidente da boneca.\""
+    },
+    {
+      "id": "1-1_0718_dream:153",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"When I dropped the doll from Building C, that was just practice.\"",
+      "pt": "\"Quando eu deixei cair a boneca do Edifício C, aquilo foi apenas treino.\""
+    },
+    {
+      "id": "1-1_0718_dream:154",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Practice?\"",
+      "pt": "\"Prática?\""
+    },
+    {
+      "id": "1-1_0718_dream:155",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"Yes. I haven't dropped a doll from the roof in a while, so I was worried I might be out of practice.\"",
+      "pt": "\"Sim. Há algum tempo que não deixo cair uma boneca do telhado, então eu estava preocupada de que talvez não estivesse em boa forma para isso.\""
+    },
+    {
+      "id": "1-1_0718_dream:156",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Can you get 'out of practice' at something like that?\"",
+      "pt": "\"Você consegue \"despregar a prática\" em algo assim?\""
+    },
+    {
+      "id": "1-1_0718_dream:157",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"Yes. It's rather difficult. You have to throw it so that it floats in the air.\"",
+      "pt": "\"Sim. É bem difícil. Você precisa jogá-lo de modo que ele flutue no ar.\""
+    },
+    {
+      "id": "1-1_0718_dream:158",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"But it's never floated before, has it?\"",
+      "pt": "\"Mas ele nunca flutuou antes, não é?\""
+    },
+    {
+      "id": "1-1_0718_dream:159",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"It hasn't.\"",
+      "pt": "\"Não flutuou.\""
+    },
+    {
+      "id": "1-1_0718_dream:160",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Then how can you practice?\"",
+      "pt": "\"Então como você pode praticar?\""
+    },
+    {
+      "id": "1-1_0718_dream:161",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"It doesn't float because the sky is wrong. With the correct technique, the doll will float in the right sky.\"",
+      "pt": "\"Não flutua porque o céu está errado. Com a técnica correta, a boneca flutuará no céu certo.\""
+    },
+    {
+      "id": "1-1_0718_dream:162",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"But if you can't throw it correctly, it won't float even in the right sky.\"",
+      "pt": "\"Mas se você não conseguir lançá-lo corretamente, ele não flutuará nem mesmo no céu certo.\""
+    },
+    {
+      "id": "1-1_0718_dream:163",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"And then we would never find the beginning and end of the sky.\"",
+      "pt": "\"E então nunca encontraríamos o começo e o fim do céu.\""
+    },
+    {
+      "id": "1-1_0718_dream:164",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"I-I guess that makes sense.\"",
+      "pt": "\"Eu-acho que faz sentido.\""
+    },
+    {
+      "id": "1-1_0718_dream:165",
+      "kind": "narration",
+      "speaker": null,
+      "en": "I guess for all these \"mysterious\" people, it must be a pain following all these \"mysterious\" rules.",
+      "pt": "Acho que, para todas essas pessoas \"misteriosas\", deve ser uma dor seguir todas essas regras \"misteriosas\"."
+    },
+    {
+      "id": "1-1_0718_dream:166",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"But...\"",
+      "pt": "\"Mas...\""
+    },
+    {
+      "id": "1-1_0718_dream:167",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Takashima-san's face suddenly softened.",
+      "pt": "O rosto de Takashima-san de repente se suavizou."
+    },
+    {
+      "id": "1-1_0718_dream:168",
+      "kind": "narration",
+      "speaker": null,
+      "en": "When she looked at me, the smile had returned to her lips.",
+      "pt": "Quando ela me olhou, o sorriso voltou aos seus lábios."
+    },
+    {
+      "id": "1-1_0718_dream:169",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"What is it?\"",
+      "pt": "\"O que é isso?\""
+    },
+    {
+      "id": "1-1_0718_dream:170",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"This is nothing like that time, when I was so nervous. Right now, I'm totally relaxed, and I'm enjoying this calm, peaceful, happy moment.\"",
+      "pt": "\"Isso não tem nada a ver com aquela vez, quando eu estava tão nervosa. Agora, estou completamente relaxada e aproveitando este momento calmo, sereno e feliz.\""
+    },
+    {
+      "id": "1-1_0718_dream:171",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Are you talking about the person you came with the last time you were here?\"",
+      "pt": "\"Você está falando da pessoa com quem veio da última vez que esteve aqui?\""
+    },
+    {
+      "id": "1-1_0718_dream:172",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"Ah, yes. That's right.\"",
+      "pt": "\"Ah, sim. É isso mesmo.\""
+    },
+    {
+      "id": "1-1_0718_dream:173",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"There's really no comparison there, though. You were nervous because you were with the person you liked.\"",
+      "pt": "\"Mas na verdade não há comparação alguma nisso. Você estava nervosa porque estava com a pessoa que gostava.\""
+    },
+    {
+      "id": "1-1_0718_dream:174",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"But I like you too.\"",
+      "pt": "\"Mas eu também gosto de você.\""
+    },
+    {
+      "id": "1-1_0718_dream:175",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"But that's something different. Not 'love,' just plain old 'like.'\"",
+      "pt": "\"Mas isso é algo diferente. Não é \"amor\", é só o simples \"gostar\".\""
+    },
+    {
+      "id": "1-1_0718_dream:176",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"If that's how you want to put it, I loved the person I was here with last, and I love you too.\"",
+      "pt": "\"Se é assim que você quer dizer, eu amei a pessoa com quem estive na última vez, e também amo você.\""
+    },
+    {
+      "id": "1-1_0718_dream:177",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Ugh...\"",
+      "pt": "\"Ugh...\""
+    },
+    {
+      "id": "1-1_0718_dream:178",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Now she's saying it too. Jeez.",
+      "pt": "Agora ela também está dizendo isso. Caramba."
+    },
+    {
+      "id": "1-1_0718_dream:179",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"But still, there's no way you would get nervous around me, since we're both girls.\"",
+      "pt": "\"Mas mesmo assim, não há como você ficar nervosa perto de mim, já que somos duas meninas.\""
+    },
+    {
+      "id": "1-1_0718_dream:180",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"Heheh. Who cares about that? We still have time to enjoy this wonderland!\"",
+      "pt": "\"Heheh. Quem se importa com isso? Ainda temos tempo para aproveitar este paraíso!\""
+    },
+    {
+      "id": "1-1_0718_dream:181",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Wonderland, huh? What a cheap wonderland it is.\"",
+      "pt": "\"Paraíso, hein? Que paraíso barato ele é.\""
+    },
+    {
+      "id": "1-1_0718_dream:182",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"Dreams are nice because they're cheap. If they weren't cheap, they wouldn't be dreams. What do you think about that?\"",
+      "pt": "\"Sonhos são bons porque são baratos. Se não fossem baratos, não seriam sonhos. O que você acha disso?\""
+    },
+    {
+      "id": "1-1_0718_dream:183",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"We rode a lot of different ones, huh?\"",
+      "pt": "\"Nós andamos em muitos tipos diferentes, né?\""
+    },
+    {
+      "id": "1-1_0718_dream:184",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Yeah. Are there any others you want to try?\"",
+      "pt": "\"Sim. Você quer tentar mais algum?\""
+    },
+    {
+      "id": "1-1_0718_dream:185",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"Now that you mention it, there's a boat ride here.\"",
+      "pt": "\"Agora que você mencionou isso, há uma viagem de barco aqui.\""
+    },
+    {
+      "id": "1-1_0718_dream:186",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Oh, is there?\"",
+      "pt": "\"Ah, existe mesmo?\""
+    },
+    {
+      "id": "1-1_0718_dream:187",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"How does that sound? Does the boat sound like fun?\"",
+      "pt": "\"Que tal? Aquele passeio de barco parece divertido?\""
+    },
+    {
+      "id": "1-1_0718_dream:188",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"That one?\"",
+      "pt": "\"Aquele?\""
+    },
+    {
+      "id": "1-1_0718_dream:189",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"Yes, that ride looks like fun.\"",
+      "pt": "\"Sim, aquela viagem parece divertida.\""
+    },
+    {
+      "id": "1-1_0718_dream:190",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Spirit room: 'The End Sky'...\"",
+      "pt": "\"Salão dos Espíritos: \"O Fim do Céu\"...\""
+    },
+    {
+      "id": "1-1_0718_dream:191",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"That's a strange name. It obviously means 'the end of the sky,' but it's written 'The End Sky.'\"",
+      "pt": "\"Que nome estranho. Obviamente significa \"o fim do céu\", mas está escrito como \"The End Sky\".\""
+    },
+    {
+      "id": "1-1_0718_dream:192",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"I wonder what it is. It says it's a spirit room, so it's probably one of those scary attractions.\"",
+      "pt": "\"Me pergunto o que é. Diz que é uma sala de espíritos, então provavelmente é uma dessas atrações assustadoras.\""
+    },
+    {
+      "id": "1-1_0718_dream:193",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"I'm not really sure, but it looks odd, doesn't it? It says it's a 'spirit room,' not a 'haunted house.' It sounds kind of creepy.\"",
+      "pt": "\"Não tenho muita certeza, mas parece estranho, não é? Diz que é uma \"sala de espíritos\", e não uma \"casa assombrada\". Soa meio assustador.\""
+    },
+    {
+      "id": "1-1_0718_dream:194",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Yeah. Let's check it out.\"",
+      "pt": "\"É. Vamos dar uma olhada.\""
+    },
+    {
+      "id": "1-1_0718_dream:195",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"Okay.\"",
+      "pt": "\"Ok.\""
+    },
+    {
+      "id": "1-1_0718_dream:196",
+      "kind": "narration",
+      "speaker": null,
+      "en": "The building had a bizarre structure.",
+      "pt": "O edifício tinha uma estrutura bizarra."
+    },
+    {
+      "id": "1-1_0718_dream:197",
+      "kind": "narration",
+      "speaker": null,
+      "en": "That was the one thing that made me uncomfortable. Other than that, it looked like an ordinary attraction.",
+      "pt": "Essa foi a única coisa que me deixou desconfortável. Fora isso, parecia uma atração comum."
+    },
+    {
+      "id": "1-1_0718_dream:198",
+      "kind": "narration",
+      "speaker": null,
+      "en": "It was one of those attractions where you ride around in a gondola. I couldn't tell if the rails rusted or what, but they were making an unpleasant noise.",
+      "pt": "Era uma daquelas atrações em que se anda em um gondolão. Eu não conseguia dizer se as trilhos estavam enferrujados ou o que fosse, mas eles faziam um barulho desagradável."
+    },
+    {
+      "id": "1-1_0718_dream:199",
+      "kind": "narration",
+      "speaker": null,
+      "en": "We sat in the gondola and looked at various worlds that passed us by, each of which had been neatly demarcated from the last.",
+      "pt": "Sentamo-nos na gôndola e observamos vários mundos que passavam por nós, cada um deles bem delimitado do anterior."
+    },
+    {
+      "id": "1-1_0718_dream:200",
+      "kind": "narration",
+      "speaker": null,
+      "en": "At first, we were surrounded by never-ending darkness.",
+      "pt": "No início, estávamos cercados por uma escuridão sem fim."
+    },
+    {
+      "id": "1-1_0718_dream:201",
+      "kind": "narration",
+      "speaker": null,
+      "en": "It felt like we were rising and falling, or even moving from side to side sometimes, but we couldn't really tell for sure what was happening in the dark.",
+      "pt": "Parecia que estávamos subindo e descendo, ou até mesmo movendo-se de lado para lado às vezes, mas não conseguíamos ter certeza do que estava acontecendo na escuridão."
+    },
+    {
+      "id": "1-1_0718_dream:202",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Wh-What is this?\"",
+      "pt": "\"Yuki: \"O que é isso?\"\""
+    },
+    {
+      "id": "1-1_0718_dream:203",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"What the heck? Are we in a convenience store? Did we go the wrong way?\"",
+      "pt": "\"Que merda? Estamos numa loja de conveniência? Erramos o caminho?\""
+    },
+    {
+      "id": "1-1_0718_dream:204",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"That can't be it. Why would anyone come to a convenience store on a creepy gondola like this? Besides, there aren't any customers or employees.\"",
+      "pt": "\"Isso não pode ser. Por que alguém iria até uma loja de conveniência em uma gôndola assombrosa assim? Além disso, não há clientes nem funcionários.\""
+    },
+    {
+      "id": "1-1_0718_dream:205",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"There really isn't anyone here. It's kinda scary how dark it is, too. If something popped out right now, it might actually scare me.\"",
+      "pt": "\"Não há realmente ninguém aqui. Está meio assustador o quanto está escuro também. Se algo surgisse agora mesmo, talvez até me assustasse de verdade.\""
+    },
+    {
+      "id": "1-1_0718_dream:206",
+      "kind": "narration",
+      "speaker": null,
+      "en": "The gondola slowly passed through the deserted store.",
+      "pt": "A gôndola passou lentamente pelo loja deserta."
+    },
+    {
+      "id": "1-1_0718_dream:207",
+      "kind": "narration",
+      "speaker": null,
+      "en": "I was expecting someone dressed up like a ghost to pop out at any moment, but nothing happened.",
+      "pt": "Eu esperava que alguém disfarçado de fantasma surgisse a qualquer momento, mas nada aconteceu."
+    },
+    {
+      "id": "1-1_0718_dream:208",
+      "kind": "narration",
+      "speaker": null,
+      "en": "The thin layer of dust on all the shelves was a bit eerie.",
+      "pt": "A fina camada de poeira em todos os prateleiras era um pouco assombrosa."
+    },
+    {
+      "id": "1-1_0718_dream:209",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Hm... Do you think they would mind if I took a piece of candy?\"",
+      "pt": "\"Hm... Você acha que eles se importariam se eu pegar um pedaço de doce?\""
+    },
+    {
+      "id": "1-1_0718_dream:210",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"You can't do that. It's not like there's a sign that says 'free samples' or anything.\"",
+      "pt": "\"Você não pode fazer isso. Não é como se houvesse um cartaz dizendo \"amostras grátis\" ou algo assim.\""
+    },
+    {
+      "id": "1-1_0718_dream:211",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"But the security cameras aren't even turned on.\"",
+      "pt": "\"Mas as câmeras de segurança nem estão ligadas.\""
+    },
+    {
+      "id": "1-1_0718_dream:212",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"That's not the problem here...\"",
+      "pt": "\"O problema não é isso...\""
+    },
+    {
+      "id": "1-1_0718_dream:213",
+      "kind": "narration",
+      "speaker": null,
+      "en": "I grabbed a bag of potato chips from a nearby shelf.",
+      "pt": "Peguei um saco de batatas fritas de uma prateleira próxima."
+    },
+    {
+      "id": "1-1_0718_dream:214",
+      "kind": "narration",
+      "speaker": null,
+      "en": "The expiration date was July 20th, 1999.",
+      "pt": "A data de validade era 20 de Julho de 1999."
+    },
+    {
+      "id": "1-1_0718_dream:215",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Ahaha... This is an antique.\"",
+      "pt": "\"Ahaa... Isso é um antigo.\""
+    },
+    {
+      "id": "1-1_0718_dream:216",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"Let's stop this.\"",
+      "pt": "\"Vamos parar com isso.\""
+    },
+    {
+      "id": "1-1_0718_dream:217",
+      "kind": "narration",
+      "speaker": null,
+      "en": "It was starting to make sense. The scenery didn't just look old. It really was old.",
+      "pt": "Estava começando a fazer sentido. A paisagem não parecia apenas antiga. Ela realmente era antiga."
+    },
+    {
+      "id": "1-1_0718_dream:218",
+      "kind": "narration",
+      "speaker": null,
+      "en": "What the heck was the designer thinking when he made this ride?",
+      "pt": "O que diabos o designer estava pensando ao criar esse passeio?"
+    },
+    {
+      "id": "1-1_0718_dream:219",
+      "kind": "narration",
+      "speaker": null,
+      "en": "A deserted store. It definitely was creepy, but as an attraction in an amusement park, it was kind of lacking.",
+      "pt": "Uma loja deserta. Era definitivamente assombrosa, mas, como atração em um parque de diversões, era meio que carente."
+    },
+    {
+      "id": "1-1_0718_dream:220",
+      "kind": "narration",
+      "speaker": null,
+      "en": "The rusty rails squeaked as the gondola turned toward a door behind the register.",
+      "pt": "As asas enferrujadas rangem quando o teleférico virou em direção à porta atrás do balcão."
+    },
+    {
+      "id": "1-1_0718_dream:221",
+      "kind": "narration",
+      "speaker": null,
+      "en": "I looked at the register.",
+      "pt": "Olhei para o caixa."
+    },
+    {
+      "id": "1-1_0718_dream:222",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Something was scribbled on a piece of paper there.",
+      "pt": "Algo estava rabiscado em um pedaço de papel ali."
+    },
+    {
+      "id": "1-1_0718_dream:223",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Just one sentence.",
+      "pt": "Só uma frase."
+    },
+    {
+      "id": "1-1_0718_dream:224",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Title of this piece\n\"Convenience Store End\"",
+      "pt": "Título deste texto"
+    },
+    {
+      "id": "1-1_0718_dream:225",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"This piece? Convenience Store End? What does that mean?",
+      "pt": "\"Essa frase? Convenience Store End? O que isso significa?\""
+    },
+    {
+      "id": "1-1_0718_dream:226",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"Maybe it means that this is the end of the convenience store?\"",
+      "pt": "\"Talvez isso signifique que este é o fim da loja de conveniência?\""
+    },
+    {
+      "id": "1-1_0718_dream:227",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"The end of the convenience store, huh?\"",
+      "pt": "\"O fim da loja de conveniência, hein?\""
+    },
+    {
+      "id": "1-1_0718_dream:228",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"What is this supposed to be? Some sort of commentary on consumerism?\"",
+      "pt": "\"O que isso deveria ser? Algum tipo de comentário sobre o consumismo?\""
+    },
+    {
+      "id": "1-1_0718_dream:229",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"I don't know. That seems kind of complicated.\"",
+      "pt": "\"Não sei. Isso parece meio complicado.\""
+    },
+    {
+      "id": "1-1_0718_dream:230",
+      "kind": "narration",
+      "speaker": null,
+      "en": "The gondola skirted the wall and entered a staircase. We watched the convenience store recede below us as we ascended.",
+      "pt": "A gôndola contornou a parede e entrou em uma escada. Observamos o supermercado desaparecer abaixo de nós enquanto subíamos."
+    },
+    {
+      "id": "1-1_0718_dream:231",
+      "kind": "narration",
+      "speaker": null,
+      "en": "The gondola went up the endless stairs.",
+      "pt": "A gôndola subiu as escadas sem fim."
+    },
+    {
+      "id": "1-1_0718_dream:232",
+      "kind": "narration",
+      "speaker": null,
+      "en": "I was a bit surprised that it could go up the steps. It was quite the agile machine.",
+      "pt": "Fiquei um pouco surpresa que ela pudesse subir as escadas. Era uma máquina bem ágil."
+    },
+    {
+      "id": "1-1_0718_dream:233",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"This is a really long stairway, isn't it?\"",
+      "pt": "\"Essa é uma escadaria bem longa, não é?\""
+    },
+    {
+      "id": "1-1_0718_dream:234",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"It's just stairs and stairs, stretching on forever.\"",
+      "pt": "\"São apenas escadas e escadas, se estendendo para sempre.\""
+    },
+    {
+      "id": "1-1_0718_dream:235",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"Oh, I can see the end.\"",
+      "pt": "\"Ah, eu consigo ver o fim.\""
+    },
+    {
+      "id": "1-1_0718_dream:236",
+      "kind": "narration",
+      "speaker": null,
+      "en": "The staircase that we thought was about to end doubled back in the opposite direction, and after we passed that...",
+      "pt": "A escada que pensávamos que estaria prestes a terminar voltou no sentido oposto, e depois de passarmos por aquilo..."
+    },
+    {
+      "id": "1-1_0718_dream:237",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Was the building really this big?\"",
+      "pt": "\"O prédio era mesmo tão grande assim?\""
+    },
+    {
+      "id": "1-1_0718_dream:238",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"No. From the outside, it didn't look this big...\"",
+      "pt": "\"Não. Do lado de fora, não parecia tão grande assim...\""
+    },
+    {
+      "id": "1-1_0718_dream:239",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Wh-What?\"",
+      "pt": "\"Wh - O quê?\""
+    },
+    {
+      "id": "1-1_0718_dream:240",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"It's pitch black.\"",
+      "pt": "\"É totalmente escuro.\""
+    },
+    {
+      "id": "1-1_0718_dream:241",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"What is this?\"",
+      "pt": "\"O que é isso?\""
+    },
+    {
+      "id": "1-1_0718_dream:242",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"It looks like the gondola got on an elevator.\"",
+      "pt": "\"Parece que a gôndola entrou em um elevador.\""
+    },
+    {
+      "id": "1-1_0718_dream:243",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"What kind of ride is this?\"",
+      "pt": "\"Que tipo de viagem é essa?\""
+    },
+    {
+      "id": "1-1_0718_dream:244",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"This part looks like an apartment building.\"",
+      "pt": "\"Esta parte parece um prédio de apartamentos.\""
+    },
+    {
+      "id": "1-1_0718_dream:245",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"An apartment building...\"",
+      "pt": "\"Um prédio de apartamentos...\""
+    },
+    {
+      "id": "1-1_0718_dream:246",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"Oh, the gondola is moving again.\"",
+      "pt": "\"Ah, a nova viagem da gôndola está acontecendo de novo.\""
+    },
+    {
+      "id": "1-1_0718_dream:247",
+      "kind": "narration",
+      "speaker": null,
+      "en": "It moved steadily through the concrete hallway. That was a barren, lifeless hallway, and there was no telling where it would lead.",
+      "pt": "Ela se moveu de forma constante pelo corredor de concreto. Era um corredor estéril e sem vida, e não dava para saber para onde ela iria levar."
+    },
+    {
+      "id": "1-1_0718_dream:248",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Hey. This is a hallway, right? We have to be in an apartment complex...\"",
+      "pt": "\"Ei. Este é um corredor, né? Temos que estar em um complexo de apartamentos...\""
+    },
+    {
+      "id": "1-1_0718_dream:249",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"Yes, probably.\"",
+      "pt": "\"Sim, provavelmente.\""
+    },
+    {
+      "id": "1-1_0718_dream:250",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Then why are there curtains on the hallway windows?\"",
+      "pt": "\"Então, por que há cortinas nas janelas do corredor?\""
+    },
+    {
+      "id": "1-1_0718_dream:251",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"Huh?\"",
+      "pt": "\"Hã?\""
+    },
+    {
+      "id": "1-1_0718_dream:252",
+      "kind": "narration",
+      "speaker": null,
+      "en": "The windows of the once-modern hallway had at some point changed into the decrepit windows of a condemned apartment.",
+      "pt": "As janelas do corredor outrora moderno haviam, em algum momento, se transformado nas janelas deterioradas de um apartamento condenado."
+    },
+    {
+      "id": "1-1_0718_dream:253",
+      "kind": "narration",
+      "speaker": null,
+      "en": "I had thought that we were still in the hallway, but maybe the gondola turned into one of the rooms without either of us noticing.",
+      "pt": "Eu pensava que ainda estávamos no corredor, mas talvez a gôndola tenha se transformado em uma das salas sem que nenhum de nós percebesse."
+    },
+    {
+      "id": "1-1_0718_dream:254",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"This is a room, isn't it?\"",
+      "pt": "\"Isso é um cômodo, não é?\""
+    },
+    {
+      "id": "1-1_0718_dream:255",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"It looks so old.\"",
+      "pt": "\"Parece tão velho.\""
+    },
+    {
+      "id": "1-1_0718_dream:256",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"Ah.\"",
+      "pt": "\"Ah.\""
+    },
+    {
+      "id": "1-1_0718_dream:257",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Would you call this the living room?\"",
+      "pt": "\"Você chamaria isso de sala de estar?\""
+    },
+    {
+      "id": "1-1_0718_dream:258",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"It feels like we're back in the Shouwa era.\"",
+      "pt": "\"Parece que voltamos à era Showa.\""
+    },
+    {
+      "id": "1-1_0718_dream:259",
+      "kind": "narration",
+      "speaker": null,
+      "en": "There was an engraved plate on the table.",
+      "pt": "Havia uma placa entalhada na mesa."
+    },
+    {
+      "id": "1-1_0718_dream:260",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Title of this piece\n\"Living Room End\"",
+      "pt": "Título deste texto"
+    },
+    {
+      "id": "1-1_0718_dream:261",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"What's this? Maybe it really is some sort of criticism of modern culture.\"",
+      "pt": "\"O que é isso? Talvez realmente seja algum tipo de crítica à cultura moderna.\""
+    },
+    {
+      "id": "1-1_0718_dream:262",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"Maybe it's trying to express a father's fear that the tight-knit family unit is falling apart.\"",
+      "pt": "\"Talvez esteja tentando expressar o medo de um pai de que o núcleo familiar, tão unido, está se desfazendo.\""
+    },
+    {
+      "id": "1-1_0718_dream:263",
+      "kind": "narration",
+      "speaker": null,
+      "en": "The sound of grinding rust filled the room as the gondola advanced forward. The entire scene felt kind of surreal, or rather, downright eerie.",
+      "pt": "O som do ferrugem raspando encheu o cômodo enquanto a gôndola avançava para a frente. Toda a cena parecia meio surreal, ou melhor, absolutamente assombrosa."
+    },
+    {
+      "id": "1-1_0718_dream:264",
+      "kind": "narration",
+      "speaker": null,
+      "en": "The calendar and clock were both stopped at the same point.",
+      "pt": "O calendário e o relógio estavam parados no mesmo instante."
+    },
+    {
+      "id": "1-1_0718_dream:265",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"July of 1999, again.\"",
+      "pt": "\"Julho de 1999, mais uma vez.\""
+    },
+    {
+      "id": "1-1_0718_dream:266",
+      "kind": "narration",
+      "speaker": null,
+      "en": "What was up with that date? It must have been the date when this attraction was made.",
+      "pt": "O que houve com essa data? Deve ter sido a data em que essa atração foi criada."
+    },
+    {
+      "id": "1-1_0718_dream:267",
+      "kind": "narration",
+      "speaker": null,
+      "en": "We left the living room and emerged into another staircase, except this time it was a small set of stairs like in someone's house.",
+      "pt": "Saímos da sala de estar e emergimos para outra escada, só que desta vez era um pequeno conjunto de degraus, como em alguma casa."
+    },
+    {
+      "id": "1-1_0718_dream:268",
+      "kind": "narration",
+      "speaker": null,
+      "en": "It was really creepy.",
+      "pt": "Isso era realmente assombroso."
+    },
+    {
+      "id": "1-1_0718_dream:269",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Huh? Those stairs led right into a classroom.\"",
+      "pt": "\"Hã? Aquelas escadas levavam direto para uma sala de aula.\""
+    },
+    {
+      "id": "1-1_0718_dream:270",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"The living room was connected to the classroom, huh? Heheh. If you lived in a house like that, you would never be late, would you?\"",
+      "pt": "\"O salão estava conectado à sala de aula, né? Heheh. Se você morasse em uma casa assim, nunca ficaria atrasada, não é?\""
+    },
+    {
+      "id": "1-1_0718_dream:271",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"But on the other hand, your teacher could come to your room and ask, 'Are you doing your homework?'\"",
+      "pt": "\"Mas por outro lado, o seu professor poderia vir à sua sala e perguntar: \"Você está fazendo a lição de casa?\"\""
+    },
+    {
+      "id": "1-1_0718_dream:272",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"Ahaha. You're right, that might be annoying.\"",
+      "pt": "\"Ahaha. Você tem razão, isso pode ser irritante.\""
+    },
+    {
+      "id": "1-1_0718_dream:273",
+      "kind": "narration",
+      "speaker": null,
+      "en": "A plate was set upon the podium.",
+      "pt": "Um prato foi colocado sobre o pódio."
+    },
+    {
+      "id": "1-1_0718_dream:274",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Title of this piece\n\"End of the Classroom\"",
+      "pt": "Título deste texto"
+    },
+    {
+      "id": "1-1_0718_dream:275",
+      "kind": "narration",
+      "speaker": null,
+      "en": "A convenience store, a living room, and then a classroom.",
+      "pt": "Uma loja de conveniência, um salão de estar e depois uma sala de aula."
+    },
+    {
+      "id": "1-1_0718_dream:276",
+      "kind": "narration",
+      "speaker": null,
+      "en": "I see. So the designer was trying to bring out a feeling of unease.",
+      "pt": "Entendi. Então o designer estava tentando trazer uma sensação de desconforto."
+    },
+    {
+      "id": "1-1_0718_dream:277",
+      "kind": "narration",
+      "speaker": null,
+      "en": "There was no one in all these places where people should be, and the riders feel like intruders for being in places where they shouldn't be.",
+      "pt": "Não havia ninguém em todos esses lugares onde as pessoas deveriam estar, e os cavaleiros sentem-se como intrusos por estarem em locais onde não deveriam estar."
+    },
+    {
+      "id": "1-1_0718_dream:278",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"I see. So that's what it meant by 'spirit room.'\"",
+      "pt": "\"Entendi. Então é isso que significava \"sala do espírito\".\""
+    },
+    {
+      "id": "1-1_0718_dream:279",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"What do you mean?\"",
+      "pt": "\"Como assim?\""
+    },
+    {
+      "id": "1-1_0718_dream:280",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"All of the rooms are places that exist so that people can live in them. And when you suddenly take the people out of them, and look at all of these places from this gondola...\"",
+      "pt": "\"Todas as salas são lugares que existem para que as pessoas possam viver nelas. E quando de repente você tira as pessoas deles, e olha para todas essas lugares a partir dessa gôndola...\""
+    },
+    {
+      "id": "1-1_0718_dream:281",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"We get to look into these people's lifestyles, as if those lifestyles had been amputated and preserved in a jar.\"",
+      "pt": "\"Vamos conhecer os estilos de vida dessas pessoas, como se esses estilos de vida tivessem sido amputados e preservados em um pote.\""
+    },
+    {
+      "id": "1-1_0718_dream:282",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"I think we're the spirits on this ride.\"",
+      "pt": "\"Acho que somos os espíritos nesta viagem.\""
+    },
+    {
+      "id": "1-1_0718_dream:283",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"So there won't be any ghosts popping out and scaring us?\"",
+      "pt": "\"Então não vão surgir fantasmas saindo e assustando a gente?\""
+    },
+    {
+      "id": "1-1_0718_dream:284",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"I don't think they're going to do anything crude like that.\"",
+      "pt": "\"Acho que eles não vão fazer nada tão grosseiro assim.\""
+    },
+    {
+      "id": "1-1_0718_dream:285",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"If any ghosts appeared, we would go back to being human.\"",
+      "pt": "\"Se aparecessem fantasmas, voltaríamos a ser humanos.\""
+    },
+    {
+      "id": "1-1_0718_dream:286",
+      "kind": "narration",
+      "speaker": null,
+      "en": "The gondola left the classroom and went out into the hallway.",
+      "pt": "A gôndola saiu da sala de aula e desceu para o corredor."
+    },
+    {
+      "id": "1-1_0718_dream:287",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Just how big was this building?",
+      "pt": "Que tamanho era esse prédio?"
+    },
+    {
+      "id": "1-1_0718_dream:288",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"It's a really long ride, isn't it?\"",
+      "pt": "\"É uma viagem bem longa, não é?\""
+    },
+    {
+      "id": "1-1_0718_dream:289",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Yeah. It's just showing us all these deserted scenes, but it's scary how big this place is.\"",
+      "pt": "\"Sim. É só nos mostrando todas essas cenas desertas, mas é assustador como esse lugar é grande.\""
+    },
+    {
+      "id": "1-1_0718_dream:290",
+      "kind": "narration",
+      "speaker": null,
+      "en": "The gondola kept moving through the hallway. The rust was causing a high-pitched whine.",
+      "pt": "A gôndola continuava a deslocar-se pelo corredor. O ferrugem emitia um chiado agudo."
+    },
+    {
+      "id": "1-1_0718_dream:291",
+      "kind": "narration",
+      "speaker": null,
+      "en": "The gondola advanced past the classroom and... stopped.",
+      "pt": "A gondola avançou passando pelo sala de aula e... parou."
+    },
+    {
+      "id": "1-1_0718_dream:292",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"It stopped.\"",
+      "pt": "\"Ela parou.\""
+    },
+    {
+      "id": "1-1_0718_dream:293",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Yeah.\"",
+      "pt": "\"Sim.\""
+    },
+    {
+      "id": "1-1_0718_dream:294",
+      "kind": "narration",
+      "speaker": null,
+      "en": "A bell rang behind us as a door closed.",
+      "pt": "Um sino tocou atrás de nós enquanto uma porta se fechava."
+    },
+    {
+      "id": "1-1_0718_dream:295",
+      "kind": "narration",
+      "speaker": null,
+      "en": "The gondola rotated around, and...",
+      "pt": "A gondola girou, e..."
+    },
+    {
+      "id": "1-1_0718_dream:296",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Somehow we ended up in another elevator.\"",
+      "pt": "\"De alguma forma, acabamos em outro elevador.\""
+    },
+    {
+      "id": "1-1_0718_dream:297",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"Yes. It really is a huge building, isn't it?\"",
+      "pt": "\"Sim. É realmente um prédio enorme, não é?\""
+    },
+    {
+      "id": "1-1_0718_dream:298",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Title of this piece\n\"The Final Abode\"",
+      "pt": "Título deste texto"
+    },
+    {
+      "id": "1-1_0718_dream:299",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"'The Final Abode'... That's kind of a gross name for a hospital.\"",
+      "pt": "\"\"O Final Abade\"... Esse é meio que um nome nojento para um hospital.\""
+    },
+    {
+      "id": "1-1_0718_dream:300",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"By the 'The Final Abode,' they mean the place where you live while waiting to die, I guess.\"",
+      "pt": "\"Pelo \"The Final Abode\", eles querem dizer o lugar onde se mora enquanto se espera a morte, eu acho.\""
+    },
+    {
+      "id": "1-1_0718_dream:301",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"You might be right. Most people die in the hospital, but that's a creepy way of saying it.\"",
+      "pt": "\"Você pode ter razão. A maioria das pessoas morre no hospital, mas é uma forma esquisita de dizer isso.\""
+    },
+    {
+      "id": "1-1_0718_dream:302",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Nevertheless, this was a hell of a design.",
+      "pt": "Mesmo assim, era um design de verdadeira loucura."
+    },
+    {
+      "id": "1-1_0718_dream:303",
+      "kind": "narration",
+      "speaker": null,
+      "en": "The gondola started to move into the bed.",
+      "pt": "A gôndola começou a se mover para dentro da cama."
+    },
+    {
+      "id": "1-1_0718_dream:304",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"Whoa, we're going to run into it.\"",
+      "pt": "\"Uau, vamos nos deparar com isso.\""
+    },
+    {
+      "id": "1-1_0718_dream:305",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Whoa!\"",
+      "pt": "\"Uau!\""
+    },
+    {
+      "id": "1-1_0718_dream:306",
+      "kind": "narration",
+      "speaker": null,
+      "en": "The gondola went into the bed.",
+      "pt": "A gôndola entrou no leito."
+    },
+    {
+      "id": "1-1_0718_dream:307",
+      "kind": "narration",
+      "speaker": null,
+      "en": "What kind of structure did this ride have?",
+      "pt": "Que tipo de estrutura tinha esse passeio?"
+    },
+    {
+      "id": "1-1_0718_dream:308",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"It's dark, isn't it?\"",
+      "pt": "\"Está escuro, não é?\""
+    },
+    {
+      "id": "1-1_0718_dream:309",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Yeah. It's pitch black.\"",
+      "pt": "\"Sim. É total escuridão.\""
+    },
+    {
+      "id": "1-1_0718_dream:310",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"Oh, there's a light.\"",
+      "pt": "\"Ah, tem uma luz.\""
+    },
+    {
+      "id": "1-1_0718_dream:311",
+      "kind": "narration",
+      "speaker": null,
+      "en": "The blue sky spread out above us.",
+      "pt": "O céu azul se estendia acima de nós."
+    },
+    {
+      "id": "1-1_0718_dream:312",
+      "kind": "narration",
+      "speaker": null,
+      "en": "And...",
+      "pt": "E..."
+    },
+    {
+      "id": "1-1_0718_dream:313",
+      "kind": "narration",
+      "speaker": null,
+      "en": "When we looked down...",
+      "pt": "Quando olhamos para baixo..."
+    },
+    {
+      "id": "1-1_0718_dream:314",
+      "kind": "narration",
+      "speaker": null,
+      "en": "There was another plate.",
+      "pt": "Havia outra placa."
+    },
+    {
+      "id": "1-1_0718_dream:315",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Title of this piece\n\"The End Sky\"",
+      "pt": "Título deste texto"
+    },
+    {
+      "id": "1-1_0718_dream:316",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"I see. So that's what it was.\"",
+      "pt": "\"Entendo. Então foi isso mesmo.\""
+    },
+    {
+      "id": "1-1_0718_dream:317",
+      "kind": "narration",
+      "speaker": null,
+      "en": "A tremor ran up my spine, twisting my face into a jagged smile.",
+      "pt": "Um tremor percorreu minha espinha, torcendo meu rosto em um sorriso agudo e irreguarado."
+    },
+    {
+      "id": "1-1_0718_dream:318",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Normally, you were supposed to be scared when you were inside a haunted house, not when you left it.",
+      "pt": "Normalmente, você deveria ter ficado com medo quando estava dentro de uma casa assombrada, não quando saía dela."
+    },
+    {
+      "id": "1-1_0718_dream:319",
+      "kind": "narration",
+      "speaker": null,
+      "en": "But for some reason, this one was different.",
+      "pt": "Mas, por algum motivo, este era diferente."
+    },
+    {
+      "id": "1-1_0718_dream:320",
+      "kind": "narration",
+      "speaker": null,
+      "en": "It felt as if everything up to this point was a prelude.",
+      "pt": "Parecia que tudo até esse momento tinha sido um prelúdio."
+    },
+    {
+      "id": "1-1_0718_dream:321",
+      "kind": "narration",
+      "speaker": null,
+      "en": "The creepy feeling from all the deserted places where people should've been, and all the places where we had no right to be, culminated beneath this sky.",
+      "pt": "A sensação assombrosa de todos os lugares desertos onde as pessoas deveriam estar, e de todos os locais em que não tínhamos o direito de estar, culminou sob este céu."
+    },
+    {
+      "id": "1-1_0718_dream:322",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Just like that, the gondola stopped.",
+      "pt": "Assim mesmo, a gôndola parou."
+    },
+    {
+      "id": "1-1_0718_dream:323",
+      "kind": "narration",
+      "speaker": null,
+      "en": "It seemed like the ride should return to the beginning for the next person, but if this wasn't the end, it would be like the plate was lying.",
+      "pt": "Parecia que o passeio deveria voltar ao início para a próxima pessoa, mas se isso não fosse o fim, seria como se a placa estivesse deitada."
+    },
+    {
+      "id": "1-1_0718_dream:324",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Th-That was kind of weird.\"",
+      "pt": "\"Isso foi meio estranho.\""
+    },
+    {
+      "id": "1-1_0718_dream:325",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"Heheh. I suppose so.\"",
+      "pt": "\"Heheh. Acho que sim.\""
+    },
+    {
+      "id": "1-1_0718_dream:326",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Well then, how about we ride something fun next?\"",
+      "pt": "\"Bem, então, que tal tentarmos algo divertido na próxima vez?\""
+    },
+    {
+      "id": "1-1_0718_dream:327",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"That sounds good. It would be nice to ride something more relaxing.\"",
+      "pt": "\"Isso soa bom. Seria legal andar em algo mais relaxante.\""
+    },
+    {
+      "id": "1-1_0718_dream:328",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Really, who the heck would make a ride like that?",
+      "pt": "Sério, quem, no mundo, faria um passeio assim?"
+    },
+    {
+      "id": "1-1_0718_dream:329",
+      "kind": "narration",
+      "speaker": null,
+      "en": "I doubted there was any particular meaning to it. But still, it wasn't a very pleasant experience.",
+      "pt": "Eu duvidei que houvesse algum significado específico nisso. Mas mesmo assim, não foi uma experiência muito agradável."
+    },
+    {
+      "id": "1-1_0718_dream:330",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"A ride where you can experience the feeling of being a ghost...\"",
+      "pt": "\"Uma viagem na qual você pode vivenciar a sensação de ser um fantasma...\""
+    },
+    {
+      "id": "1-1_0718_dream:331",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"Yuki-sama, look! There's a boat over here!\"",
+      "pt": "\"Yuki-sama, olhe! Tem um barco aqui!\""
+    },
+    {
+      "id": "1-1_0718_dream:332",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Oh, sure. Just a sec.\"",
+      "pt": "\"Ah, claro. Só um segundo.\""
+    },
+    {
+      "id": "1-1_0718_dream:333",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"Yuki-sama, how does that sound? Would you ride the boat with me?\"",
+      "pt": "\"Yuki-sama, que tal? Você iria naquela barco comigo?\""
+    },
+    {
+      "id": "1-1_0718_dream:334",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Oh, that might be nice. After that weird ride, a boat ride would probably feel good.\"",
+      "pt": "\"Ah, isso poderia ser legal. Depois daquela viagem estranha, um passeio de barco provavelmente ficaria bem bom.\""
+    },
+    {
+      "id": "1-1_0718_dream:335",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Creak... Creak...",
+      "pt": "Cric... Cric..."
+    },
+    {
+      "id": "1-1_0718_dream:336",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Creak... Creak...",
+      "pt": "Creak... Creak..."
+    },
+    {
+      "id": "1-1_0718_dream:337",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"I'm sorry about this. I'm making you row, even though I'm the maid.\"",
+      "pt": "\"Sinto muito por isso. Estou fazendo você remar, mesmo que eu seja a empregada.\""
+    },
+    {
+      "id": "1-1_0718_dream:338",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"It's nothing. Ahaha...\"",
+      "pt": "\"Não é nada. Ahaha...\""
+    },
+    {
+      "id": "1-1_0718_dream:339",
+      "kind": "narration",
+      "speaker": null,
+      "en": "At first, Takashima-san said she was going to row, but with her at the oars, we'd hardly moved at all.",
+      "pt": "No início, Takashima-san disse que ia remar, mas com ela nas varetas, mal avançávamos nada."
+    },
+    {
+      "id": "1-1_0718_dream:340",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"I'm not very good at this, so just say something if you're feeling seasick.\"",
+      "pt": "\"Não sou muito boa nisso, então diga alguma coisa se estiver sentindo náuseas.\""
+    },
+    {
+      "id": "1-1_0718_dream:341",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"I'm fine. There's no way I would get sick from your rowing.\"",
+      "pt": "\"Estou bem. Não há como eu ficar doente por causa do seu remar.\""
+    },
+    {
+      "id": "1-1_0718_dream:342",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"How can you say that with such certainty?\"",
+      "pt": "\"Como você pode dizer isso com tanta certeza?\""
+    },
+    {
+      "id": "1-1_0718_dream:343",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"Ahaha. I wonder why.\"",
+      "pt": "\"Ahaha. Me pergunto por que.\""
+    },
+    {
+      "id": "1-1_0718_dream:344",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"The breeze on this lake is always nice and cool.\"",
+      "pt": "\"A brisa neste lago é sempre agradável e fresca.\""
+    },
+    {
+      "id": "1-1_0718_dream:345",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"This is the first time I've been here, so I wouldn't know.\"",
+      "pt": "\"Essa é a primeira vez que estou aqui, então eu não saberia.\""
+    },
+    {
+      "id": "1-1_0718_dream:346",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"It feels really good. I think it's wonderful.\"",
+      "pt": "\"Isso parece realmente bom. Acho que é maravilhoso.\""
+    },
+    {
+      "id": "1-1_0718_dream:347",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Yeah, the water draws the cool breeze over the lake, doesn't it?\"",
+      "pt": "\"É, a água atrai a brisa fresca sobre o lago, não é?\""
+    },
+    {
+      "id": "1-1_0718_dream:348",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"It feels so nice...\"",
+      "pt": "\"É tão agradável...\""
+    },
+    {
+      "id": "1-1_0718_dream:349",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"The water looks like a mirror reflecting the sky, like we're in a boat flying through the heavens.\"",
+      "pt": "\"A água parece um espelho refletindo o céu, como se estivéssemos em um barco voando pelos céus.\""
+    },
+    {
+      "id": "1-1_0718_dream:350",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"I see what you mean, but that would be kinda scary.\"",
+      "pt": "\"Entendo o que você quer dizer, mas isso seria meio assustador.\""
+    },
+    {
+      "id": "1-1_0718_dream:351",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"Do you think so? I think it feels good to walk through the clouds.\"",
+      "pt": "\"Você acha que sim? Acho que é bom caminhar pelas nuvens.\""
+    },
+    {
+      "id": "1-1_0718_dream:352",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Ahaha. You say that as if you've actually done it before.\"",
+      "pt": "\"Ahaha. Você diz isso como se já tivesse feito isso de verdade.\""
+    },
+    {
+      "id": "1-1_0718_dream:353",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"I've never walked on a cloud before, so I wouldn't know. I just think it's kind of scary to imagine us being up in the sky.\"",
+      "pt": "\"Nunca passei numa nuvem antes, então não sei. Só acho meio assustador imaginar que estamos no céu.\""
+    },
+    {
+      "id": "1-1_0718_dream:354",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"Scary, is it? That's the opposite of what you said last time.\"",
+      "pt": "\"Assustador, não é? Isso é o oposto do que você disse na última vez.\""
+    },
+    {
+      "id": "1-1_0718_dream:355",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Last time?\"",
+      "pt": "\"Da última vez?\""
+    },
+    {
+      "id": "1-1_0718_dream:356",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"Oh, it's nothing. I'm just talking to myself.\"",
+      "pt": "\"Ah, não é nada. Estou só falando comigo mesmo.\""
+    },
+    {
+      "id": "1-1_0718_dream:357",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Creak... Creak...",
+      "pt": "Creak... Creak..."
+    },
+    {
+      "id": "1-1_0718_dream:358",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Creak... Creak...",
+      "pt": "Creak... Creak..."
+    },
+    {
+      "id": "1-1_0718_dream:359",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"Heheh.\"",
+      "pt": "\"Heheh.\""
+    },
+    {
+      "id": "1-1_0718_dream:360",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Hmm? What's up?\"",
+      "pt": "\"Hmm? O que foi?\""
+    },
+    {
+      "id": "1-1_0718_dream:361",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"Oh, it's just... Look, if I touch the water, it's like I can reach out and touch the sky, I guess. That's all.\"",
+      "pt": "\"Ah, é só que... Olha, se eu tocar a água, parece que consigo estender o braço e tocar o céu, acho. É só isso.\""
+    },
+    {
+      "id": "1-1_0718_dream:362",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Hehehe. That's interesting.\"",
+      "pt": "\"Hehehe. Isso é interessante.\""
+    },
+    {
+      "id": "1-1_0718_dream:363",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"That's something I heard from the person I loved.\"",
+      "pt": "\"Isso é algo que ouvi da pessoa que amei.\""
+    },
+    {
+      "id": "1-1_0718_dream:364",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Oh? He was a poet, wasn't he?\"",
+      "pt": "\"Ah? Ele era poeta, não era?\""
+    },
+    {
+      "id": "1-1_0718_dream:365",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"He was a poet, a swordsman, a philosopher, and a pioneer of aerodynamics.\"",
+      "pt": "\"Ele era poeta, espadachim, filósofo e pioneiro da aerodinâmica.\""
+    },
+    {
+      "id": "1-1_0718_dream:366",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"...\"",
+      "pt": "\"...\""
+    },
+    {
+      "id": "1-1_0718_dream:367",
+      "kind": "narration",
+      "speaker": null,
+      "en": "......",
+      "pt": "......"
+    },
+    {
+      "id": "1-1_0718_dream:368",
+      "kind": "narration",
+      "speaker": null,
+      "en": "...",
+      "pt": "..."
+    },
+    {
+      "id": "1-1_0718_dream:369",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"...[[GAIJI_EF41]]\"",
+      "pt": "\"...[[GAIJI_EF41]]\""
+    },
+    {
+      "id": "1-1_0718_dream:370",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"...\"",
+      "pt": "\"...\""
+    },
+    {
+      "id": "1-1_0718_dream:371",
+      "kind": "narration",
+      "speaker": null,
+      "en": "We were on the train back home.",
+      "pt": "Estávamos no trem de volta para casa."
+    },
+    {
+      "id": "1-1_0718_dream:372",
+      "kind": "narration",
+      "speaker": null,
+      "en": "It felt nice. Our languid spirits swayed back and forth with the movement of the train.",
+      "pt": "Foi agradável. Nossos espíritos despreocupados balançavam para frente e para trás com o movimento do trem."
+    },
+    {
+      "id": "1-1_0718_dream:373",
+      "kind": "narration",
+      "speaker": null,
+      "en": "And then...",
+      "pt": "E então..."
+    },
+    {
+      "id": "1-1_0718_dream:374",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Music.",
+      "pt": "Música."
+    },
+    {
+      "id": "1-1_0718_dream:375",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Takashima-san looked like she was enjoying listening to my music.",
+      "pt": "Takashima-san parecia estar gostando de ouvir a minha música."
+    },
+    {
+      "id": "1-1_0718_dream:376",
+      "kind": "narration",
+      "speaker": null,
+      "en": "I had her listen to a few songs, judging what genres she liked from her expression. It seemed like Takashima-san enjoyed the classical music.",
+      "pt": "Eu fiz ela ouvir algumas músicas, avaliando os gêneros que ela gostava pelo seu jeito de se expressar. Parecia que Takashima-san gostava da música clássica."
+    },
+    {
+      "id": "1-1_0718_dream:377",
+      "kind": "narration",
+      "speaker": null,
+      "en": "I told her that this recording was from a New Year's concert they held every year in a foreign country.",
+      "pt": "Eu disse a ela que essa gravação era de um concerto de Ano Novo que eles realizavam todos os anos em um país estrangeiro."
+    },
+    {
+      "id": "1-1_0718_dream:378",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Their conductor was lauded as a genius, and he led the most famous philharmonic in the world.",
+      "pt": "O maestro foi elogiado como um gênio, e ele dirigia a orquestra filarmônica mais famosa do mundo."
+    },
+    {
+      "id": "1-1_0718_dream:379",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Waltz.",
+      "pt": "Valsa."
+    },
+    {
+      "id": "1-1_0718_dream:380",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Polka.",
+      "pt": "Polca."
+    },
+    {
+      "id": "1-1_0718_dream:381",
+      "kind": "narration",
+      "speaker": null,
+      "en": "March.",
+      "pt": "Março."
+    },
+    {
+      "id": "1-1_0718_dream:382",
+      "kind": "narration",
+      "speaker": null,
+      "en": "A dancing melody.",
+      "pt": "Uma melodia dançante."
+    },
+    {
+      "id": "1-1_0718_dream:383",
+      "kind": "narration",
+      "speaker": null,
+      "en": "The swaying of the train seemed to match the rhythm of the songs.",
+      "pt": "O balançar do trem parecia acompanhar o ritmo das canções."
+    },
+    {
+      "id": "1-1_0718_dream:384",
+      "kind": "narration",
+      "speaker": null,
+      "en": "I felt her softly put her hand on my hand that was holding the music player.",
+      "pt": "Senti que ela, suavemente, colocou a mão na minha mão, que segurava o aparelho de música."
+    },
+    {
+      "id": "1-1_0718_dream:385",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Fittingly, the name on the screen was Vergnugungszug, \"Pleasure Train.\"",
+      "pt": "De forma adequada, o nome na tela era Vergnugungszug, \"Trem do Prazer.\""
+    },
+    {
+      "id": "1-1_0718_dream:386",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Ours was just a ride across town, not a journey, but the relaxed feeling was the same. The song almost made the scenery outside look like it was glowing.",
+      "pt": "O nosso era apenas um trajeto pela cidade, não uma viagem, mas a sensação de relaxamento era a mesma. A música quase fazia com que o cenário lá fora parecesse brilhando."
+    },
+    {
+      "id": "1-1_0718_dream:387",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"Do you like classical music?\"",
+      "pt": "\"Você gosta de música clássica?\""
+    },
+    {
+      "id": "1-1_0718_dream:388",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Well, my mother used to be really strict, and she made me practice the piano.\"",
+      "pt": "\"Bem, minha mãe costumava ser muito rigorosa e me fazia praticar piano.\""
+    },
+    {
+      "id": "1-1_0718_dream:389",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"You can play the piano, then?\"",
+      "pt": "\"Então você consegue tocar piano?\""
+    },
+    {
+      "id": "1-1_0718_dream:390",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Yeah, as long as it's not too hard, I can manage.\"",
+      "pt": "\"Sim, desde que não seja muito difícil, eu consigo lidar.\""
+    },
+    {
+      "id": "1-1_0718_dream:391",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"Then could you play for me, tonight?\"",
+      "pt": "\"Então, você poderia tocar para mim hoje à noite?\""
+    },
+    {
+      "id": "1-1_0718_dream:392",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Tonight?\"",
+      "pt": "\"Hoje à noite?\""
+    },
+    {
+      "id": "1-1_0718_dream:393",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"Yes. I know a store where they have a piano.\"",
+      "pt": "\"Sim. Conheço uma loja onde têm um piano.\""
+    },
+    {
+      "id": "1-1_0718_dream:394",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Is that so?\"",
+      "pt": "\"É mesmo?\""
+    },
+    {
+      "id": "1-1_0718_dream:395",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"Yes, though it's a place I heard about from the person I loved.\"",
+      "pt": "\"Sim, embora seja um lugar sobre o qual ouvi falar da pessoa que amei.\""
+    },
+    {
+      "id": "1-1_0718_dream:396",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Oh, is it?\"",
+      "pt": "\"Ah, é mesmo?\""
+    },
+    {
+      "id": "1-1_0718_dream:397",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"Would you mind going with me?\"",
+      "pt": "\"Você se importaria de vir comigo?\""
+    },
+    {
+      "id": "1-1_0718_dream:398",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"I'd be glad to.\"",
+      "pt": "\"Ficaria feliz em ir.\""
+    },
+    {
+      "id": "1-1_0718_dream:399",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"This kind of looks like a bar or something.\"",
+      "pt": "\"Isso parece um bar ou algo assim.\""
+    },
+    {
+      "id": "1-1_0718_dream:400",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"Don't worry about that. Here, sit on this seat.\"",
+      "pt": "\"Não se preocupe com isso. Aqui, sente-se nesse assento.\""
+    },
+    {
+      "id": "1-1_0718_dream:401",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"You're right. There is a piano.\"",
+      "pt": "\"Você tem razão. Há um piano.\""
+    },
+    {
+      "id": "1-1_0718_dream:402",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"Yes. Here.\"",
+      "pt": "\"Sim. Aqui.\""
+    },
+    {
+      "id": "1-1_0718_dream:403",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Takashima-san handed me a key.",
+      "pt": "Takashima-san me deu uma chave."
+    },
+    {
+      "id": "1-1_0718_dream:404",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"What's this?\"",
+      "pt": "\"O que é isso?\""
+    },
+    {
+      "id": "1-1_0718_dream:405",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"The key to the piano... This bar's piano.\"",
+      "pt": "\"A chave do piano... O piano desse bar.\""
+    },
+    {
+      "id": "1-1_0718_dream:406",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Why do you have a key? Do you work here or something?\"",
+      "pt": "\"Por que você tem uma chave? Você trabalha aqui ou algo assim?\""
+    },
+    {
+      "id": "1-1_0718_dream:407",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"Heheh. Who knows?\"",
+      "pt": "\"Heheh. Quem sabe?\""
+    },
+    {
+      "id": "1-1_0718_dream:408",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"The name is... Hakushuukyou Bar. Hmm?\"",
+      "pt": "\"O nome é... Bar Hakushuukyou. Hmm?\""
+    },
+    {
+      "id": "1-1_0718_dream:409",
+      "kind": "narration",
+      "speaker": null,
+      "en": "I guess all bars really do look the same. This was my first time in the place, but it felt oddly familiar.",
+      "pt": "Acho que todos os bares realmente têm a mesma aparência. Foi a minha primeira vez no lugar, mas pareceu estranhamente familiar."
+    },
+    {
+      "id": "1-1_0718_dream:410",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Is it all right if I play this piano?\"",
+      "pt": "\"É tudo bem se eu tocar neste piano?\""
+    },
+    {
+      "id": "1-1_0718_dream:411",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"There's no problem at all. Please, play the piano.\"",
+      "pt": "\"Não há nenhum problema. Por favor, toque o piano.\""
+    },
+    {
+      "id": "1-1_0718_dream:412",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Ah, sure.\"",
+      "pt": "\"Ah, claro.\""
+    },
+    {
+      "id": "1-1_0718_dream:413",
+      "kind": "narration",
+      "speaker": null,
+      "en": "I played a few notes. It was pretty well tuned.",
+      "pt": "Toquei algumas notas. Estava bem afinado."
+    },
+    {
+      "id": "1-1_0718_dream:414",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Actually, the piano felt like it was really easy to play. It seemed that the piano and I were compatible.",
+      "pt": "Na verdade, o piano parecia muito fácil de tocar. Parecia que eu e o piano éramos compatíveis."
+    },
+    {
+      "id": "1-1_0718_dream:415",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Is there anything you'd like to hear?\"",
+      "pt": "\"Você gostaria de ouvir alguma coisa?\""
+    },
+    {
+      "id": "1-1_0718_dream:416",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"Yes. For the first one, Erik Satie. Le Picadilly would be nice.\"",
+      "pt": "\"Sim. Para o primeiro, Erik Satie. O Le Picadilly seria bom.\""
+    },
+    {
+      "id": "1-1_0718_dream:417",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Oh, you listen to Satie. Good taste.\"",
+      "pt": "\"Ah, você ouve Satie? Bons gostos.\""
+    },
+    {
+      "id": "1-1_0718_dream:418",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"That's right. Enjoying Satie is in good taste. He was a great composer.\"",
+      "pt": "\"Exatamente. Gostar de Satie é um bom gosto. Ele foi um grande compositor.\""
+    },
+    {
+      "id": "1-1_0718_dream:419",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Oh, that's rare. Are you singing your own praises now?\"",
+      "pt": "\"Ah, isso é raro. Você está cantando elogios para si mesma agora?\""
+    },
+    {
+      "id": "1-1_0718_dream:420",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"I guess I am.\"",
+      "pt": "\"Acho que sim.\""
+    },
+    {
+      "id": "1-1_0718_dream:421",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"What a coincidence, though. I like Satie too.\"",
+      "pt": "\"Mas que coincidência. Eu também gosto de Satie.\""
+    },
+    {
+      "id": "1-1_0718_dream:422",
+      "kind": "narration",
+      "speaker": null,
+      "en": "I spread my fingers over the keys.",
+      "pt": "Eu espalho meus dedos sobre as teclas."
+    },
+    {
+      "id": "1-1_0718_dream:423",
+      "kind": "narration",
+      "speaker": null,
+      "en": "I closed my eyes for a moment, and then...",
+      "pt": "Fechei os olhos por um instante, e então..."
+    },
+    {
+      "id": "1-1_0718_dream:424",
+      "kind": "narration",
+      "speaker": null,
+      "en": "My fingers danced.",
+      "pt": "Meus dedos dançaram."
+    },
+    {
+      "id": "1-1_0718_dream:425",
+      "kind": "narration",
+      "speaker": null,
+      "en": "As I struck the keys, layers of different tones flowed out from the piano.",
+      "pt": "Ao tocar as teclas, camadas de tons diferentes fluíam do piano."
+    },
+    {
+      "id": "1-1_0718_dream:426",
+      "kind": "narration",
+      "speaker": null,
+      "en": "The music wove a tapestry of good cheer.",
+      "pt": "A música teceu um tapete de alegria."
+    },
+    {
+      "id": "1-1_0718_dream:427",
+      "kind": "narration",
+      "speaker": null,
+      "en": "It was a happy rhythm.",
+      "pt": "Era um ritmo feliz."
+    },
+    {
+      "id": "1-1_0718_dream:428",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Bright.",
+      "pt": "Brilhante."
+    },
+    {
+      "id": "1-1_0718_dream:429",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Ornate.",
+      "pt": "Ornamentado."
+    },
+    {
+      "id": "1-1_0718_dream:430",
+      "kind": "narration",
+      "speaker": null,
+      "en": "And somehow nostalgic.",
+      "pt": "E de alguma forma nostálgico."
+    },
+    {
+      "id": "1-1_0718_dream:431",
+      "kind": "narration",
+      "speaker": null,
+      "en": "It felt simple and candid.",
+      "pt": "Parecia simples e sincero."
+    },
+    {
+      "id": "1-1_0718_dream:432",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Satie's music blends into the human lifestyle like a piece of furniture.",
+      "pt": "A música de Satie se integra ao estilo de vida humano como um móvel."
+    },
+    {
+      "id": "1-1_0718_dream:433",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Takashima-san listened quietly.",
+      "pt": "Takashima-san ouviu em silêncio."
+    },
+    {
+      "id": "1-1_0718_dream:434",
+      "kind": "narration",
+      "speaker": null,
+      "en": "I was having fun playing.",
+      "pt": "Eu estava me divertindo jogando."
+    },
+    {
+      "id": "1-1_0718_dream:435",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"How was it?\"",
+      "pt": "\"Como foi?\""
+    },
+    {
+      "id": "1-1_0718_dream:436",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"It was wonderful.\"",
+      "pt": "\"Foi maravilhoso.\""
+    },
+    {
+      "id": "1-1_0718_dream:437",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"I had fun, too. I haven't played in a long time.\"",
+      "pt": "\"Eu também me diverti. Faz muito tempo que não toco piano.\""
+    },
+    {
+      "id": "1-1_0718_dream:438",
+      "kind": "narration",
+      "speaker": null,
+      "en": "And I didn't feel rusty at all.",
+      "pt": "E eu não me senti nem um pouco enferrujada."
+    },
+    {
+      "id": "1-1_0718_dream:439",
+      "kind": "narration",
+      "speaker": null,
+      "en": "I hadn't been practicing on the piano at home, so I thought that I would mess up, but...",
+      "pt": "Eu não tinha praticado no piano em casa, então pensei que ia errar, mas..."
+    },
+    {
+      "id": "1-1_0718_dream:440",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"Could you play one more?\"",
+      "pt": "\"Você poderia tocar mais uma?\""
+    },
+    {
+      "id": "1-1_0718_dream:441",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Yeah, sure. What song?\"",
+      "pt": "\"É, claro. Que música?\""
+    },
+    {
+      "id": "1-1_0718_dream:442",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"I would like to hear your favorite song.\"",
+      "pt": "\"Gostaria de ouvir sua música favorita.\""
+    },
+    {
+      "id": "1-1_0718_dream:443",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"My favorite?\"",
+      "pt": "\"Meu favorito?\""
+    },
+    {
+      "id": "1-1_0718_dream:444",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"Yes, your number one favorite song.\"",
+      "pt": "\"Sim, sua música favorita número um.\""
+    },
+    {
+      "id": "1-1_0718_dream:445",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"My favorite, huh?\"",
+      "pt": "\"Meu favorito, hein?\""
+    },
+    {
+      "id": "1-1_0718_dream:446",
+      "kind": "narration",
+      "speaker": null,
+      "en": "I faced the piano again and closed my eyes.",
+      "pt": "Voltei a encarar o piano e fechei os olhos."
+    },
+    {
+      "id": "1-1_0718_dream:447",
+      "kind": "narration",
+      "speaker": null,
+      "en": "I slowly opened my hands, and...",
+      "pt": "Eu lentamente abri as mãos, e..."
+    },
+    {
+      "id": "1-1_0718_dream:448",
+      "kind": "narration",
+      "speaker": null,
+      "en": "I began to play.",
+      "pt": "Comecei a tocar."
+    },
+    {
+      "id": "1-1_0718_dream:449",
+      "kind": "narration",
+      "speaker": null,
+      "en": "I played my favorite song.",
+      "pt": "Toquei minha música favorita."
+    },
+    {
+      "id": "1-1_0718_dream:450",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Takashima-san listened with a happy expression on her face.",
+      "pt": "Takashima-san ouviu com uma expressão feliz no rosto."
+    },
+    {
+      "id": "1-1_0718_dream:451",
+      "kind": "narration",
+      "speaker": null,
+      "en": "I had to wonder if she knew this song.",
+      "pt": "Eu tive que me perguntar se ela conhecia essa música."
+    },
+    {
+      "id": "1-1_0718_dream:452",
+      "kind": "narration",
+      "speaker": null,
+      "en": "If she liked Satie, she might have heard it before. It was a famous song.",
+      "pt": "Se ela gostava de Satie, talvez já tivesse ouvido essa música antes. Era uma canção famosa."
+    },
+    {
+      "id": "1-1_0718_dream:453",
+      "kind": "narration",
+      "speaker": null,
+      "en": "\"The Dreamy Fish.\" That was the title.",
+      "pt": "\"O Peixe Sonhador.\" Era o título."
+    },
+    {
+      "id": "1-1_0718_dream:454",
+      "kind": "narration",
+      "speaker": null,
+      "en": "It was about the dream a fish living in the ocean might have. That was the image the melody evoked.",
+      "pt": "Era sobre o sonho que um peixe que vivia no oceano poderia ter. Essa era a imagem que a melodia evocava."
+    },
+    {
+      "id": "1-1_0718_dream:455",
+      "kind": "narration",
+      "speaker": null,
+      "en": "They say Satie's titles were often different from the actual content of the pieces.",
+      "pt": "Dizem que os títulos de Satie costumavam ser diferentes do conteúdo real das peças."
+    },
+    {
+      "id": "1-1_0718_dream:456",
+      "kind": "narration",
+      "speaker": null,
+      "en": "He didn't want people's impressions to be affected by the title he gave it.",
+      "pt": "Ele não queria que as impressões das pessoas fossem influenciadas pelo título que ele lhe deu."
+    },
+    {
+      "id": "1-1_0718_dream:457",
+      "kind": "narration",
+      "speaker": null,
+      "en": "That was why a lot of his compositions had strange titles.",
+      "pt": "Foi por isso que muitas de suas composições tinham títulos estranhos."
+    },
+    {
+      "id": "1-1_0718_dream:458",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Embryons desseches. Deux preludes pour un chien. Sonatine bureaucratique. Trois morceaux en forme de poire. Tons of songs like that.",
+      "pt": "Embriões dessecados. Dois prelúdios para um cachorro. Sonata burocrática. Três peças em forma de pera. Tantas canções assim."
+    },
+    {
+      "id": "1-1_0718_dream:459",
+      "kind": "narration",
+      "speaker": null,
+      "en": "But it felt like this song really was about a fish dreaming.",
+      "pt": "Mas parecia que essa música realmente falava sobre um peixe sonhando."
+    },
+    {
+      "id": "1-1_0718_dream:460",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"How was it?\"",
+      "pt": "\"Como foi?\""
+    },
+    {
+      "id": "1-1_0718_dream:461",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"...\"",
+      "pt": "\"...\""
+    },
+    {
+      "id": "1-1_0718_dream:462",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Wh-What's wrong?\"",
+      "pt": "\"Wh - O que foi?\""
+    },
+    {
+      "id": "1-1_0718_dream:463",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"Yes... Thank you very much.\"",
+      "pt": "\"Sim... Muito obrigada.\""
+    },
+    {
+      "id": "1-1_0718_dream:464",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Huh? A-Are you crying?\"",
+      "pt": "\"Hã? V-Você está chorando?\""
+    },
+    {
+      "id": "1-1_0718_dream:465",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"No... I'm not crying.\"",
+      "pt": "\"Não... Eu não estou chorando.\""
+    },
+    {
+      "id": "1-1_0718_dream:466",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"But...\"",
+      "pt": "\"Mas...\""
+    },
+    {
+      "id": "1-1_0718_dream:467",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"No, just... thank you.\"",
+      "pt": "\"Não, só... agradeço.\""
+    },
+    {
+      "id": "1-1_0718_dream:468",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"This semester is going to end soon.\"",
+      "pt": "\"Este semestre logo vai acabar.\""
+    },
+    {
+      "id": "1-1_0718_dream:469",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Yeah it is, although we skipped today.\"",
+      "pt": "\"É sim, embora hoje a gente deixou passar.\""
+    },
+    {
+      "id": "1-1_0718_dream:470",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"Yep. So with today, it's over.\"",
+      "pt": "\"Sim. Então, com hoje, acabou.\""
+    },
+    {
+      "id": "1-1_0718_dream:471",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"It's over?\"",
+      "pt": "\"Acabou?\""
+    },
+    {
+      "id": "1-1_0718_dream:472",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"Yes, that's why I dragged you along to the amusement park.\"",
+      "pt": "\"Sim, é por isso que eu te trouxe até o parque de diversões.\""
+    },
+    {
+      "id": "1-1_0718_dream:473",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Wh-What do you mean? I don't understand what you're saying.\"",
+      "pt": "\"Yuki: Como assim? Não entendo o que você está dizendo.\""
+    },
+    {
+      "id": "1-1_0718_dream:474",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"At the end of this semester, I'm transferring to a different school.\"",
+      "pt": "\"No final deste semestre, vou me transferir para outra escola.\""
+    },
+    {
+      "id": "1-1_0718_dream:475",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Huh?\"",
+      "pt": "\"Hã?\""
+    },
+    {
+      "id": "1-1_0718_dream:476",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"I'll only be here in this city until the 20th, when the semester ends.\"",
+      "pt": "\"Eu só ficarei nesta cidade até o dia 20, quando o semestre acaba.\""
+    },
+    {
+      "id": "1-1_0718_dream:477",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"R-Really?\"",
+      "pt": "\"É sério?\""
+    },
+    {
+      "id": "1-1_0718_dream:478",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"Yes. I've almost completely moved out already, but I wanted to at least stay and finish the semester.\"",
+      "pt": "\"Sim. Já me mudei quase por completo, mas queria pelo menos ficar e terminar o semestre.\""
+    },
+    {
+      "id": "1-1_0718_dream:479",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Oh... I see.\"",
+      "pt": "\"Ah... Entendi.\""
+    },
+    {
+      "id": "1-1_0718_dream:480",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"So tomorrow is the last day I can stay at your house.\"",
+      "pt": "\"Então amanhã é o último dia em que posso ficar na sua casa.\""
+    },
+    {
+      "id": "1-1_0718_dream:481",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"I have to leave this city the day after tomorrow.\"",
+      "pt": "\"Eu preciso deixar esta cidade no dia seguinte ao amanhã.\""
+    },
+    {
+      "id": "1-1_0718_dream:482",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Why did you stay until now, then?\"",
+      "pt": "\"Então, por que você ficou até agora?\""
+    },
+    {
+      "id": "1-1_0718_dream:483",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"It sounds like your parents have already moved. It must have been hard to convince them to let you stay.\"",
+      "pt": "\"Parece que seus pais já se mudaram. Deve ter sido difícil convencê-los a deixar você ficar.\""
+    },
+    {
+      "id": "1-1_0718_dream:484",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"Yes. I insisted they let me stay at least until the semester ended.\"",
+      "pt": "\"Sim. Eu insisti para que me deixassem ficar pelo menos até o fim do semestre.\""
+    },
+    {
+      "id": "1-1_0718_dream:485",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Why did you do that? Was there something you still had to do before leaving?\"",
+      "pt": "\"Por que você fez aquilo? Tinha algo que ainda precisava fazer antes de ir embora?\""
+    },
+    {
+      "id": "1-1_0718_dream:486",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"Yes, there was. There was a person that I had to meet, no matter what.\"",
+      "pt": "\"Sim, havia. Havia uma pessoa que eu precisava encontrar, não importasse o que.\""
+    },
+    {
+      "id": "1-1_0718_dream:487",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"And I remembered the legend.\"",
+      "pt": "\"E eu me lembrei da lenda.\""
+    },
+    {
+      "id": "1-1_0718_dream:488",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"What legend?\"",
+      "pt": "\"Que lenda?\""
+    },
+    {
+      "id": "1-1_0718_dream:489",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"About the place where the girl of the sky meets the girl who is the world itself.\"",
+      "pt": "\"Sobre o lugar onde a menina do céu encontra a menina que é o próprio mundo.\""
+    },
+    {
+      "id": "1-1_0718_dream:490",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"That legend has become a sort of spell on this town.\"",
+      "pt": "\"Aquela lenda se tornou uma espécie de feitiço nesta cidade.\""
+    },
+    {
+      "id": "1-1_0718_dream:491",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"A spell?\"",
+      "pt": "\"Um feitiço?\""
+    },
+    {
+      "id": "1-1_0718_dream:492",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"It's famous. So you really didn't know. It's a spell that lets you find the person you love.\"",
+      "pt": "\"É famoso. Então você realmente não sabia. É um feitiço que permite encontrar a pessoa que você ama.\""
+    },
+    {
+      "id": "1-1_0718_dream:493",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"I see. So then, the last person you wanted to meet was the person you loved.\"",
+      "pt": "\"Entendi. Então, a última pessoa que você queria encontrar era a pessoa que você amava.\""
+    },
+    {
+      "id": "1-1_0718_dream:494",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"Yes.\"",
+      "pt": "\"Sim.\""
+    },
+    {
+      "id": "1-1_0718_dream:495",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Then you shouldn't be trying to use a charm or anything. If you asked us, we could've helped you find him.\"",
+      "pt": "\"Então você não deveria estar tentando usar um encanto ou algo do tipo. Se você nos tivesse perguntado, poderíamos ter ajudado você a encontrá-lo.\""
+    },
+    {
+      "id": "1-1_0718_dream:496",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"No, there's no need to search.\"",
+      "pt": "\"Não, não há necessidade de procurar.\""
+    },
+    {
+      "id": "1-1_0718_dream:497",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Huh? What do you mean, no need?\"",
+      "pt": "\"Hã? O que você quer dizer com \"não precisa\"?\""
+    },
+    {
+      "id": "1-1_0718_dream:498",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"You see, the spell worked properly.\"",
+      "pt": "\"Vê, o feitiço funcionou corretamente.\""
+    },
+    {
+      "id": "1-1_0718_dream:499",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"It worked? You mean you managed to find the person you were looking for?\"",
+      "pt": "\"Funcionou? Você quer dizer que conseguiu encontrar a pessoa que estava procurando?\""
+    },
+    {
+      "id": "1-1_0718_dream:500",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"Yes, thanks to you.\"",
+      "pt": "\"Sim, graças a você.\""
+    },
+    {
+      "id": "1-1_0718_dream:501",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"B-But isn't that a bit strange? You say you found the person you loved, but you spent the entire time at my place, right? What exactly were you doing?\"",
+      "pt": "\"B- Mas não é meio estranho? Você diz que encontrou a pessoa que amava, mas passou todo o tempo no meu lugar, né? O que você estava fazendo exatamente?\""
+    },
+    {
+      "id": "1-1_0718_dream:502",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"Because the person I wanted to meet was Yuki-sama. It was you.\"",
+      "pt": "\"Porque a pessoa que eu queria conhecer era Yuki-sama. Era você.\""
+    },
+    {
+      "id": "1-1_0718_dream:503",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Me?\"",
+      "pt": "\"Eu?\""
+    },
+    {
+      "id": "1-1_0718_dream:504",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"Yes.\"",
+      "pt": "\"Sim.\""
+    },
+    {
+      "id": "1-1_0718_dream:505",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Um, let me get this straight. Uh, first off, we're both girls, and besides, you didn't even know me until after you dropped the doll on my head.\"",
+      "pt": "\"Hm, vou deixar isso bem claro. Ah, primeiro de tudo, somos duas garotas, e além disso, você nem me conhecia até depois que jogou a boneca na minha cabeça.\""
+    },
+    {
+      "id": "1-1_0718_dream:506",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"That's how it seems to you, but that's just because you're so forgetful.\"",
+      "pt": "\"Parece que é assim para você, mas isso só acontece porque você é tão esquecida.\""
+    },
+    {
+      "id": "1-1_0718_dream:507",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"If my being a girl is a problem, you should say that to the other two, not just me.\"",
+      "pt": "\"Se ser mulher é um problema, você deveria dizer isso às outras duas, não só para mim.\""
+    },
+    {
+      "id": "1-1_0718_dream:508",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"By the other two, you mean...\"",
+      "pt": "\"Pelas outras duas, você quer dizer...\""
+    },
+    {
+      "id": "1-1_0718_dream:509",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"Kagami-san and Tsukasa-san.\"",
+      "pt": "\"Kagami-san e Tsukasa-san.\""
+    },
+    {
+      "id": "1-1_0718_dream:510",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Um, they were probably just playing along, you know?\"",
+      "pt": "\"Hm, provavelmente eles só estavam fazendo de conta, sabe?\""
+    },
+    {
+      "id": "1-1_0718_dream:511",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"Maybe so. They probably were.\"",
+      "pt": "\"Talvez sim. Provavelmente eram.\""
+    },
+    {
+      "id": "1-1_0718_dream:512",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"But when someone falls in love with another person, that's just how it is. Or do you think falling in love is something intentional?\"",
+      "pt": "\"Mas quando alguém se apaixona por outra pessoa, é exatamente assim que acontece. Ou você acha que se apaixonar é algo intencional?\""
+    },
+    {
+      "id": "1-1_0718_dream:513",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Uh, no... That's not it. How can I put it?\"",
+      "pt": "\"Hm, não... Não é isso. Como eu posso dizer?\""
+    },
+    {
+      "id": "1-1_0718_dream:514",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"I had a lot of fun the last few days.\"",
+      "pt": "\"Nos últimos dias, eu me diverti muito.\""
+    },
+    {
+      "id": "1-1_0718_dream:515",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"At first I thought that I only wanted to be with you because I like you, but as the days went by, I realized that I like Kagami-san and Tsukasa-san too.\"",
+      "pt": "\"No início, pensei que só queria ficar com você porque gosto de você, mas conforme os dias passaram, percebi que também gosto de Kagami-san e Tsukasa-san.\""
+    },
+    {
+      "id": "1-1_0718_dream:516",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"I loved being together with you all.\"",
+      "pt": "\"Eu amei estar com vocês todos.\""
+    },
+    {
+      "id": "1-1_0718_dream:517",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Takashima-san...\"",
+      "pt": "\"Takashima-san...\""
+    },
+    {
+      "id": "1-1_0718_dream:518",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"Competing with Kagami-san for you, playing with Tsukasa-san...\"",
+      "pt": "\"Competindo por você com Kagami-san, brincando com Tsukasa-san...\""
+    },
+    {
+      "id": "1-1_0718_dream:519",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"So thank you for everything.\"",
+      "pt": "\"Então, obrigada por tudo.\""
+    },
+    {
+      "id": "1-1_0718_dream:520",
+      "kind": "narration",
+      "speaker": null,
+      "en": "The legend that tells of the meeting between the world girl and the sky girl.",
+      "pt": "A lenda que narra o encontro entre a garota do mundo e a garota do céu."
+    },
+    {
+      "id": "1-1_0718_dream:521",
+      "kind": "narration",
+      "speaker": null,
+      "en": "The legend that led to some kind of spell for the two girls.",
+      "pt": "A lenda que levou a algum tipo de feitiço para as duas garotas."
+    },
+    {
+      "id": "1-1_0718_dream:522",
+      "kind": "narration",
+      "speaker": null,
+      "en": "The sky we were going to search for was in Takashima-san's hand from the moment we started to search.",
+      "pt": "O céu que estávamos prestes a procurar estava na mão de Takashima-san desde o momento em que começamos a busca."
+    },
+    {
+      "id": "1-1_0718_dream:523",
+      "kind": "narration",
+      "speaker": null,
+      "en": "That was the answer.",
+      "pt": "Essa foi a resposta."
+    },
+    {
+      "id": "1-1_0718_dream:524",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"And... I'm sorry.\"",
+      "pt": "\"E... sinto muito.\""
+    },
+    {
+      "id": "1-1_0718_dream:525",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"You're sorry?\"",
+      "pt": "\"Você está arrependida?\""
+    },
+    {
+      "id": "1-1_0718_dream:526",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"Maybe I shouldn't say this.\"",
+      "pt": "\"Talvez eu não devesse dizer isso.\""
+    },
+    {
+      "id": "1-1_0718_dream:527",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"What's wrong, Takashima-san?\"",
+      "pt": "\"O que houve, Takashima-san?\""
+    },
+    {
+      "id": "1-1_0718_dream:528",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"Tomorrow, when we go stargazing, let's start right after midnight.\"",
+      "pt": "\"Amanhã, quando formos observar as estrelas, vamos começar logo após a meia-noite.\""
+    },
+    {
+      "id": "1-1_0718_dream:529",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Right after midnight? You mean right when the date changes to the 20th?\"",
+      "pt": "\"Logo após a meia-noite? Você quer dizer exatamente quando o dia muda para o dia 20?\""
+    },
+    {
+      "id": "1-1_0718_dream:530",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"Yes.\"",
+      "pt": "\"Sim.\""
+    },
+    {
+      "id": "1-1_0718_dream:531",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Why? If we want to find the sky, it would be easier to do at an earlier time. And besides, we can't really be in the building that late.\"",
+      "pt": "\"Por quê? Se quisermos encontrar o céu, seria mais fácil fazer isso em um horário mais cedo. Além disso, não podemos mesmo estar no prédio tão tarde assim.\""
+    },
+    {
+      "id": "1-1_0718_dream:532",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"There's no problem. We can get into the building.\"",
+      "pt": "\"Não há problema. Podemos entrar no prédio.\""
+    },
+    {
+      "id": "1-1_0718_dream:533",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Huh?\"",
+      "pt": "\"Hã?\""
+    },
+    {
+      "id": "1-1_0718_dream:534",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"If the world girl desires it, nothing in this world is impossible.\"",
+      "pt": "\"Se a garota do mundo assim desejar, nada neste mundo é impossível.\""
+    },
+    {
+      "id": "1-1_0718_dream:535",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Uh, excuse me. Takashima-san, by that...\"",
+      "pt": "\"Hã, desculpa. Takashima-san, com isso...\""
+    },
+    {
+      "id": "1-1_0718_dream:536",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"I understand. It sounds like I'm saying something strange to you right now. You probably think I'm some 'mysterious girl,' or maybe that I'm some 'crazy weirdo'...\"",
+      "pt": "\"Entendo. Parece que estou dizendo algo estranho para você agora. Você provavelmente acha que sou alguma \"garota misteriosa\", ou talvez pense que sou algum \"louco excêntrico\"...\""
+    },
+    {
+      "id": "1-1_0718_dream:537",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Ah, no, that's not...\"",
+      "pt": "\"Ah, não, isso não é...\""
+    },
+    {
+      "id": "1-1_0718_dream:538",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"It's fine. I understand now. I understand everything.\"",
+      "pt": "\"Está tudo bem. Agora eu entendo. Eu entendo tudo.\""
+    },
+    {
+      "id": "1-1_0718_dream:539",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"At first, I suffered for my own sin.\"",
+      "pt": "\"No início, sofri por meu próprio pecado.\""
+    },
+    {
+      "id": "1-1_0718_dream:540",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Your own sin?\"",
+      "pt": "\"O seu próprio pecado?\""
+    },
+    {
+      "id": "1-1_0718_dream:541",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"Yes. I thought that I had to atone for the crime I'd committed.\"",
+      "pt": "\"Sim. Eu achei que precisava expiar o crime que cometi.\""
+    },
+    {
+      "id": "1-1_0718_dream:542",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Some kind of redemption?\"",
+      "pt": "\"Algum tipo de redenção?\""
+    },
+    {
+      "id": "1-1_0718_dream:543",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"But I understand after walking through this world together with you.\"",
+      "pt": "\"Mas eu entendo depois de ter percorrido este mundo junto com você.\""
+    },
+    {
+      "id": "1-1_0718_dream:544",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"The redemption that I seek will only end up making you suffer.\"",
+      "pt": "\"A redenção que procuro só acabará fazendo você sofrer.\""
+    },
+    {
+      "id": "1-1_0718_dream:545",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"If I don't do it, then you'll be happy. You can live the rest of your life like this, in this Wonderful Everyday. But...\"",
+      "pt": "\"Se eu não fizer isso, então você ficará feliz. Você pode viver o resto da vida assim, neste Dias Maravilhosos. Mas...\""
+    },
+    {
+      "id": "1-1_0718_dream:546",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"My redemption would take that all away.\"",
+      "pt": "\"Minha redenção levaria tudo isso embora.\""
+    },
+    {
+      "id": "1-1_0718_dream:547",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"U-Uh, I don't really get it.\"",
+      "pt": "\"Hã, eu não entendo muito bem.\""
+    },
+    {
+      "id": "1-1_0718_dream:548",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"Tomorrow, before the 19th ends, please come to Building C.\"",
+      "pt": "\"Amanhã, antes que o dia 19 termine, por favor venha ao Edifício C.\""
+    },
+    {
+      "id": "1-1_0718_dream:549",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Um, then, Kagami and Tsukasa...\"",
+      "pt": "\"Hm, então, Kagami e Tsukasa...\""
+    },
+    {
+      "id": "1-1_0718_dream:550",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"If you wish, I think you'll be able to bring them along. But if you don't wish to, you won't be able to.\"",
+      "pt": "\"Se quiser, acho que você conseguirá levá-los junto. Mas se não quiser, não conseguirá.\""
+    },
+    {
+      "id": "1-1_0718_dream:551",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"What does that...\"",
+      "pt": "\"O que isso...\""
+    },
+    {
+      "id": "1-1_0718_dream:552",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"You'll understand tomorrow.\"",
+      "pt": "\"Você vai entender amanhã.\""
+    },
+    {
+      "id": "1-1_0718_dream:553",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"Depending on how you approach the day we call tomorrow, the shape of the world could change greatly.\"",
+      "pt": "\"Dependendo de como você aborda o dia que chamamos de amanhã, a forma do mundo pode mudar muito.\""
+    },
+    {
+      "id": "1-1_0718_dream:554",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"The day we call tomorrow?\"",
+      "pt": "\"O dia que chamamos de amanhã?\""
+    },
+    {
+      "id": "1-1_0718_dream:555",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"Yes, just like this shop...\"",
+      "pt": "\"Sim, exatamente como este estabelecimento...\""
+    },
+    {
+      "id": "1-1_0718_dream:556",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"This shop is...\"",
+      "pt": "\"Este estabelecimento é...\""
+    },
+    {
+      "id": "1-1_0718_dream:557",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Then it hit me. The other customers were gone. Even the bartender was nowhere to be seen.",
+      "pt": "Então me ocorreu. Os outros clientes haviam ido embora. Até o barman não estava por aqui em lugar nenhum."
+    },
+    {
+      "id": "1-1_0718_dream:558",
+      "kind": "narration",
+      "speaker": null,
+      "en": "The only two people here were Takashima-san and me.",
+      "pt": "As únicas duas pessoas aqui eram Takashima-san e eu."
+    },
+    {
+      "id": "1-1_0718_dream:559",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Th-This is...\"",
+      "pt": "\"Isso é...\""
+    },
+    {
+      "id": "1-1_0718_dream:560",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"Most likely, it's because you wish for a long journey.\"",
+      "pt": "\"Provavelmente é porque você deseja uma longa jornada.\""
+    },
+    {
+      "id": "1-1_0718_dream:561",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"A long journey?\"",
+      "pt": "\"Uma viagem longa?\""
+    },
+    {
+      "id": "1-1_0718_dream:562",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"Yes. So, tomorrow, on the rooftop...\"",
+      "pt": "\"Sim. Então, amanhã, no telhado...\""
+    },
+    {
+      "id": "1-1_0718_dream:563",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Wait, Takashima-san!\"",
+      "pt": "\"Espera, Takashima-san!\""
+    }
+  ]
+}

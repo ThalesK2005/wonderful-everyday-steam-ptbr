@@ -1,0 +1,1301 @@
+{
+  "arc": "data01900.arc",
+  "script": "1-1_0719_yk-kg",
+  "entries": [
+    {
+      "id": "1-1_0719_yk-kg:1",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"U-Um, Yuki.\"",
+      "pt": "\"U-Um, Yuki.\""
+    },
+    {
+      "id": "1-1_0719_yk-kg:2",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Huh? Wh-What?\"",
+      "pt": "\"Hã? Quê? O quê?\""
+    },
+    {
+      "id": "1-1_0719_yk-kg:3",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"You know, the other day, we kissed, didn't we?\"",
+      "pt": "\"Sabe, outro dia, a gente se beijou, né?\""
+    },
+    {
+      "id": "1-1_0719_yk-kg:4",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Huh? Uh, yeah...\"",
+      "pt": "\"Hã? Hm, sim...\""
+    },
+    {
+      "id": "1-1_0719_yk-kg:5",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Why the hell was she bringing that up?",
+      "pt": "Por que diabos ela estava trazendo isso à tona?"
+    },
+    {
+      "id": "1-1_0719_yk-kg:6",
+      "kind": "narration",
+      "speaker": null,
+      "en": "I was trying not to think about that.",
+      "pt": "Eu estava tentando não pensar nisso."
+    },
+    {
+      "id": "1-1_0719_yk-kg:7",
+      "kind": "narration",
+      "speaker": null,
+      "en": "For some reason, I could feel my heart beating faster.",
+      "pt": "Por algum motivo, eu podia sentir meu coração batendo mais rápido."
+    },
+    {
+      "id": "1-1_0719_yk-kg:8",
+      "kind": "narration",
+      "speaker": null,
+      "en": "I wondered why I could feel it so clearly. You don't normally pay attention to the beating of your own heart.",
+      "pt": "Fiquei me perguntando por que conseguia sentir aquilo com tanta clareza. Normalmente você não presta atenção no batimento do próprio coração."
+    },
+    {
+      "id": "1-1_0719_yk-kg:9",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Kagami and I looked into each other's eyes.",
+      "pt": "Kagami e eu nos olhamos nos olhos um do outro."
+    },
+    {
+      "id": "1-1_0719_yk-kg:10",
+      "kind": "narration",
+      "speaker": null,
+      "en": "She was the first to speak again.",
+      "pt": "Ela foi a primeira a falar novamente."
+    },
+    {
+      "id": "1-1_0719_yk-kg:11",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"You see, when our lips touched, I was incredibly happy. Ahaha, am I a pervert?\"",
+      "pt": "\"Sabe, quando nossos lábios se tocaram, fiquei incrivelmente feliz. Ahaha, eu sou pervertida?\""
+    },
+    {
+      "id": "1-1_0719_yk-kg:12",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"You're a pervert, huh?\"",
+      "pt": "\"Você é um pervertido, hein?\""
+    },
+    {
+      "id": "1-1_0719_yk-kg:13",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"Wh-What did you say?!\"",
+      "pt": "\"Q-Quer dizer o quê?!\""
+    },
+    {
+      "id": "1-1_0719_yk-kg:14",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Kagami looked upset.",
+      "pt": "Kagami parecia aborrecido."
+    },
+    {
+      "id": "1-1_0719_yk-kg:15",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Somehow, seeing that face made me want to tease her.",
+      "pt": "De alguma forma, ver aquele rosto me fez querer provocá-la."
+    },
+    {
+      "id": "1-1_0719_yk-kg:16",
+      "kind": "narration",
+      "speaker": null,
+      "en": "My heart started to beat even faster.",
+      "pt": "Meu coração começou a bater ainda mais rápido."
+    },
+    {
+      "id": "1-1_0719_yk-kg:17",
+      "kind": "narration",
+      "speaker": null,
+      "en": "If I kept looking at Kagami's pale skin, here in the darkness, I might...",
+      "pt": "Se eu continuasse a olhar para a pele pálida de Kagami, aqui na escuridão, talvez eu..."
+    },
+    {
+      "id": "1-1_0719_yk-kg:18",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Yeah. When you kissed me all of a sudden, it was pretty surprising. Even though you're a girl, you kissed another girl like me.\"",
+      "pt": "\"Sim. Quando você me beijou de repente, foi bem surpreendente. Mesmo que você seja uma garota, você me beijou como outra garota igual a mim.\""
+    },
+    {
+      "id": "1-1_0719_yk-kg:19",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"Th-That was because we were playing the King Game.\"",
+      "pt": "\"É - Era porque estávamos jogando o Jogo do Rei.\""
+    },
+    {
+      "id": "1-1_0719_yk-kg:20",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"So you just kissed me out of the blue like that?\"",
+      "pt": "\"Então você simplesmente me beijou de repente assim?\""
+    },
+    {
+      "id": "1-1_0719_yk-kg:21",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"W-Well, yeah.\"",
+      "pt": "\"B-Bom, é.\""
+    },
+    {
+      "id": "1-1_0719_yk-kg:22",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"In that case...\"",
+      "pt": "\"Nesse caso...\""
+    },
+    {
+      "id": "1-1_0719_yk-kg:23",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"Huh?\"",
+      "pt": "\"Hã?\""
+    },
+    {
+      "id": "1-1_0719_yk-kg:24",
+      "kind": "narration",
+      "speaker": null,
+      "en": "I pushed Kagami's body down and whispered, my mouth right next to hers.",
+      "pt": "Eu empurrei o corpo de Kagami para baixo e sussurrei, minha boca bem ao lado da dela."
+    },
+    {
+      "id": "1-1_0719_yk-kg:25",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"What if this time, I kissed you right here and now?\"",
+      "pt": "\"E se desta vez eu te beijasse aqui e agora?\""
+    },
+    {
+      "id": "1-1_0719_yk-kg:26",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"Huh?\"",
+      "pt": "\"Hã?\""
+    },
+    {
+      "id": "1-1_0719_yk-kg:27",
+      "kind": "narration",
+      "speaker": null,
+      "en": "My lips slowly approached hers.",
+      "pt": "Meus lábios se aproximaram lentamente dos dela."
+    },
+    {
+      "id": "1-1_0719_yk-kg:28",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Kagami closed her eyes.",
+      "pt": "Kagami fechou os olhos."
+    },
+    {
+      "id": "1-1_0719_yk-kg:29",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Mmh...\"",
+      "pt": "\"Mmmh...\""
+    },
+    {
+      "id": "1-1_0719_yk-kg:30",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"Ah!\"",
+      "pt": "\"Ah!\""
+    },
+    {
+      "id": "1-1_0719_yk-kg:31",
+      "kind": "narration",
+      "speaker": null,
+      "en": "My tongue traced the outline of Kagami's lips.",
+      "pt": "Minha língua traçou o contorno dos lábios de Kagami."
+    },
+    {
+      "id": "1-1_0719_yk-kg:32",
+      "kind": "narration",
+      "speaker": null,
+      "en": "A simple joke.",
+      "pt": "Uma piada simples."
+    },
+    {
+      "id": "1-1_0719_yk-kg:33",
+      "kind": "narration",
+      "speaker": null,
+      "en": "We'd kissed before, and I was just touching her lips.",
+      "pt": "Já tínhamos nos beijado antes, e eu estava apenas tocando os lábios dela."
+    },
+    {
+      "id": "1-1_0719_yk-kg:34",
+      "kind": "narration",
+      "speaker": null,
+      "en": "It was just a prank, a continuation of before.",
+      "pt": "Foi apenas uma peça de teatro, uma continuação do que aconteceu antes."
+    },
+    {
+      "id": "1-1_0719_yk-kg:35",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Somehow, the beating of my heart made it impossible to resist such a prank.",
+      "pt": "De alguma forma, o batimento do meu coração tornou impossível resistir a uma brincadeira dessas."
+    },
+    {
+      "id": "1-1_0719_yk-kg:36",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Hehe. That was hardly a kiss.\"",
+      "pt": "\"Hehe. Isso dificilmente foi um beijo.\""
+    },
+    {
+      "id": "1-1_0719_yk-kg:37",
+      "kind": "narration",
+      "speaker": null,
+      "en": "I laughed as I said that.",
+      "pt": "Eu ri quando disse aquilo."
+    },
+    {
+      "id": "1-1_0719_yk-kg:38",
+      "kind": "narration",
+      "speaker": null,
+      "en": "And then...",
+      "pt": "E então..."
+    },
+    {
+      "id": "1-1_0719_yk-kg:39",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"Ahh...\"",
+      "pt": "\"Ahh...\""
+    },
+    {
+      "id": "1-1_0719_yk-kg:40",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Hh?!\"",
+      "pt": "\"Hh?!\""
+    },
+    {
+      "id": "1-1_0719_yk-kg:41",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Seizing my face between her hands, Kagami kissed me back.",
+      "pt": "Segurando meu rosto entre as mãos, Kagami beijou-me de volta."
+    },
+    {
+      "id": "1-1_0719_yk-kg:42",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"Ngha... mmha, ngh... hnn... chu... ngha... nn...\"",
+      "pt": "\"Ngha... mmha, ngh... hnn... chu... ngha... nn...\""
+    },
+    {
+      "id": "1-1_0719_yk-kg:43",
+      "kind": "narration",
+      "speaker": null,
+      "en": "We were too eager, so our teeth kept bumping each other. But Kagami didn't notice at all, so she kept kissing me.",
+      "pt": "Estávamos demasiado ansiosos, então nossos dentes continuavam se esbarrando. Mas Kagami não percebeu nada, então continuou me beijando."
+    },
+    {
+      "id": "1-1_0719_yk-kg:44",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"Auh... hnn... psh... hnn... Aha... ngh... haa... ha...\"",
+      "pt": "\"Auh... hnn... psh... hnn... Aha... ngh... haa... ha...\""
+    },
+    {
+      "id": "1-1_0719_yk-kg:45",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Even as we drew apart, a silver thread connected our lips.",
+      "pt": "Mesmo quando nos afastamos, um fio prateado uniu nossos lábios."
+    },
+    {
+      "id": "1-1_0719_yk-kg:46",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Kagami looked at me silently, her eyes moist.",
+      "pt": "Kagami me olhou em silêncio, os olhos úmidos."
+    },
+    {
+      "id": "1-1_0719_yk-kg:47",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Those were the exact same eyes as she'd had the other day. Since she first looked at me with those eyes, it was just a matter of time until we ended up doing this.",
+      "pt": "Foram exatamente os mesmos olhos que ela tinha no outro dia. Desde o primeiro momento em que ela me olhou com aqueles olhos, só era questão de tempo até chegarmos a isso."
+    },
+    {
+      "id": "1-1_0719_yk-kg:48",
+      "kind": "narration",
+      "speaker": null,
+      "en": "I teased her even as I felt my own heart beating like a drum in my chest. Eventually, it was beating so fast that I was no longer just teasing her.",
+      "pt": "Eu brincava com ela enquanto sentia meu próprio coração bater como um tambor no peito. Por fim, ele batia tão rápido que eu já não estava apenas brincando com ela."
+    },
+    {
+      "id": "1-1_0719_yk-kg:49",
+      "kind": "narration",
+      "speaker": null,
+      "en": "The situation grew like a snowball rolling downhill.",
+      "pt": "A situação cresceu como uma bola de neve rolando montanha abaixo."
+    },
+    {
+      "id": "1-1_0719_yk-kg:50",
+      "kind": "narration",
+      "speaker": null,
+      "en": "As it rolls, it grows bigger.",
+      "pt": "À medida que rola, ela fica cada vez maior."
+    },
+    {
+      "id": "1-1_0719_yk-kg:51",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Just like our hearts.",
+      "pt": "Assim como os nossos corações."
+    },
+    {
+      "id": "1-1_0719_yk-kg:52",
+      "kind": "narration",
+      "speaker": null,
+      "en": "I found myself moving in for another kiss before I realized it.",
+      "pt": "Eu me vi me aproximando para outro beijo antes que percebesse."
+    },
+    {
+      "id": "1-1_0719_yk-kg:53",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"Ahn... hnn... psh... ngh... ha... ha...\"",
+      "pt": "\"Ah... hnn... psh... ngh... ha... ha...\""
+    },
+    {
+      "id": "1-1_0719_yk-kg:54",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Kagami's soft tongue made its way inside my mouth.",
+      "pt": "A língua macia de Kagami deslizou para dentro da minha boca."
+    },
+    {
+      "id": "1-1_0719_yk-kg:55",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Hmm... hmm... psh... ha... hnn... ha...\"",
+      "pt": "\"Hmm... hmm... psh... ha... hnn... ha...\""
+    },
+    {
+      "id": "1-1_0719_yk-kg:56",
+      "kind": "narration",
+      "speaker": null,
+      "en": "I responded by twining my tongue around hers.",
+      "pt": "Respondijo entrelaçando minha língua na dela."
+    },
+    {
+      "id": "1-1_0719_yk-kg:57",
+      "kind": "narration",
+      "speaker": null,
+      "en": "We moistened each other's lips, the sound escaping them seeming obscene.",
+      "pt": "Nós umedecemos os lábios um do outro; o som que escapava deles parecia obsceno."
+    },
+    {
+      "id": "1-1_0719_yk-kg:58",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"Haa... Yuki.\"",
+      "pt": "\"Haa... Yuki.\""
+    },
+    {
+      "id": "1-1_0719_yk-kg:59",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"What is it, Kagami?\"",
+      "pt": "\"O que foi, Kagami?\""
+    },
+    {
+      "id": "1-1_0719_yk-kg:60",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"Yuki, you dummy. Dummy, dummy, dummy.\"",
+      "pt": "\"Yuki, você é uma idiota. Idiota, idiota, idiota.\""
+    },
+    {
+      "id": "1-1_0719_yk-kg:61",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"You shouldn't call people dummies all the time.\"",
+      "pt": "\"Você não deveria chamar as pessoas de idiotas o tempo todo.\""
+    },
+    {
+      "id": "1-1_0719_yk-kg:62",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"Jeez. It's your fault that I couldn't hold back my feelings any longer.\"",
+      "pt": "\"Caramba. É culpa sua que eu não consegui mais segurar meus sentimentos.\""
+    },
+    {
+      "id": "1-1_0719_yk-kg:63",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"It's my fault?\"",
+      "pt": "\"É minha culpa?\""
+    },
+    {
+      "id": "1-1_0719_yk-kg:64",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"That's right. Yuki, I...\"",
+      "pt": "\"Isso mesmo. Yuki, eu...\""
+    },
+    {
+      "id": "1-1_0719_yk-kg:65",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"You know, there's nothing you need to hold back.\"",
+      "pt": "\"Sabe, não há nada que você precise segurar para trás.\""
+    },
+    {
+      "id": "1-1_0719_yk-kg:66",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"Huh?\"",
+      "pt": "\"Hã?\""
+    },
+    {
+      "id": "1-1_0719_yk-kg:67",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Because I feel the same as you do.\"",
+      "pt": "\"Porque eu sinto a mesma coisa que você sente.\""
+    },
+    {
+      "id": "1-1_0719_yk-kg:68",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Nn... huh... ngh... ha... ha... ngh... hmm...\"",
+      "pt": "\"Nn... huh... ngh... ha... ha... ngh... hmm...\""
+    },
+    {
+      "id": "1-1_0719_yk-kg:69",
+      "kind": "narration",
+      "speaker": null,
+      "en": "I'd tried to deny it, but...",
+      "pt": "Eu tentei negar isso, mas..."
+    },
+    {
+      "id": "1-1_0719_yk-kg:70",
+      "kind": "narration",
+      "speaker": null,
+      "en": "In reality, I knew it ever since that day.",
+      "pt": "Na realidade, eu sabia desde aquele dia."
+    },
+    {
+      "id": "1-1_0719_yk-kg:71",
+      "kind": "narration",
+      "speaker": null,
+      "en": "I knew it since we kissed during the King Game.",
+      "pt": "Eu sabia desde que nos beijamos durante o Jogo do Rei."
+    },
+    {
+      "id": "1-1_0719_yk-kg:72",
+      "kind": "narration",
+      "speaker": null,
+      "en": "A game can change reality.",
+      "pt": "Um jogo pode mudar a realidade."
+    },
+    {
+      "id": "1-1_0719_yk-kg:73",
+      "kind": "narration",
+      "speaker": null,
+      "en": "The mischief in my heart had turned into true love.",
+      "pt": "A travessura no meu coração havia se transformado em amor verdadeiro."
+    },
+    {
+      "id": "1-1_0719_yk-kg:74",
+      "kind": "narration",
+      "speaker": null,
+      "en": "I ran my fingers over Kagami's thigh.",
+      "pt": "Passei os dedos pela coxa de Kagami."
+    },
+    {
+      "id": "1-1_0719_yk-kg:75",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Your skin is so soft and smooth.\"",
+      "pt": "\"Sua pele é tão macia e lisa.\""
+    },
+    {
+      "id": "1-1_0719_yk-kg:76",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"Auh, Y-Yuki?\"",
+      "pt": "\"Auh, Y-Yuki?\""
+    },
+    {
+      "id": "1-1_0719_yk-kg:77",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"What? You want me to stop?\"",
+      "pt": "\"O quê? Você quer que eu pare?\""
+    },
+    {
+      "id": "1-1_0719_yk-kg:78",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"Ah, no! If you stop...\"",
+      "pt": "\"Ah, não! Se você parar...\""
+    },
+    {
+      "id": "1-1_0719_yk-kg:79",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Hmm? What?\"",
+      "pt": "\"Hmm? O quê?\""
+    },
+    {
+      "id": "1-1_0719_yk-kg:80",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"Grr... Dummy, dummy, dummy!\"",
+      "pt": "\"Grr... Idiota, idiota, idiota!\""
+    },
+    {
+      "id": "1-1_0719_yk-kg:81",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"Ah, haa... Ha.\"",
+      "pt": "\"Ah, haa... Ha.\""
+    },
+    {
+      "id": "1-1_0719_yk-kg:82",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Relax. I'm not gonna stop.\"",
+      "pt": "\"Relaxa. Eu não vou parar.\""
+    },
+    {
+      "id": "1-1_0719_yk-kg:83",
+      "kind": "narration",
+      "speaker": null,
+      "en": "My hand slid beneath her skirt.",
+      "pt": "Minha mão deslizou sob sua saia."
+    },
+    {
+      "id": "1-1_0719_yk-kg:84",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Haa... You're so warm down here. There's just this one scrap of cloth between me and you.\"",
+      "pt": "\"Haa... Você está tão quente aqui embaixo. Há apenas esse pedacinho de tecido entre mim e você.\""
+    },
+    {
+      "id": "1-1_0719_yk-kg:85",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"Ah, hya!\"",
+      "pt": "\"Ah, olá!\""
+    },
+    {
+      "id": "1-1_0719_yk-kg:86",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Kagami really was hot down there. And wet.",
+      "pt": "Kagami realmente estava quente ali embaixo. E molhado."
+    },
+    {
+      "id": "1-1_0719_yk-kg:87",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Are you sweating?\"",
+      "pt": "\"Você está suando?\""
+    },
+    {
+      "id": "1-1_0719_yk-kg:88",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"Th-That's right. It was hot today, so I was sweating.\"",
+      "pt": "\"É - É isso mesmo. Hoje estava quente, então eu estava suando.\""
+    },
+    {
+      "id": "1-1_0719_yk-kg:89",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Hmm, so your sweat's all stringy like this.\"",
+      "pt": "\"Hmm, então o seu suor fica todo em fibras assim.\""
+    },
+    {
+      "id": "1-1_0719_yk-kg:90",
+      "kind": "narration",
+      "speaker": null,
+      "en": "I drew my hand away, sticky with her fluids, and spread my fingers to show her.",
+      "pt": "Tirei a mão para trás, pegajosa com os fluidos dela, e abri os dedos para mostrar."
+    },
+    {
+      "id": "1-1_0719_yk-kg:91",
+      "kind": "narration",
+      "speaker": null,
+      "en": "I felt her body quivering underneath me.",
+      "pt": "Senti o corpo dela tremendo debaixo de mim."
+    },
+    {
+      "id": "1-1_0719_yk-kg:92",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"Ah, no, that's... Th-That's not it.\"",
+      "pt": "\"Ah, não, isso é... Th-Isa não é isso.\""
+    },
+    {
+      "id": "1-1_0719_yk-kg:93",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"What's not? This is sweat, isn't it?\"",
+      "pt": "\"O que não é? Isso é suor, né?\""
+    },
+    {
+      "id": "1-1_0719_yk-kg:94",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"Uh, I, I, uh... You know...\"",
+      "pt": "\"Hã, eu, eu, hã... Sabe...\""
+    },
+    {
+      "id": "1-1_0719_yk-kg:95",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Hehe... Your sweat is kind of slimy, but it tastes good.\"",
+      "pt": "\"Hehe... Seu suor é meio pegajoso, mas tem gosto bom.\""
+    },
+    {
+      "id": "1-1_0719_yk-kg:96",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"Ah, that's... You can't lick that. Yuki is... Yuki is... My... My...\"",
+      "pt": "\"Ah, isso é... Você não pode lamber isso. Yuki é... Yuki é... Meu... Meu...\""
+    },
+    {
+      "id": "1-1_0719_yk-kg:97",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Kagami's body was shaking. It felt like she might have cummed just from watching me lick her sweat.",
+      "pt": "O corpo de Kagami tremia. Era como se ela tivesse gozado só por ter me visto lamber o suor dela."
+    },
+    {
+      "id": "1-1_0719_yk-kg:98",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Heh... hehe... Why is your crotch the only part that's sweaty? Your thigh is soaked.\"",
+      "pt": "\"Heh... hehe... Por que a sua virilidade é a única parte suada? A sua coxa está encharcada.\""
+    },
+    {
+      "id": "1-1_0719_yk-kg:99",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"Huh? Ah... Ha!\"",
+      "pt": "\"Hã? Ah... Ha!\""
+    },
+    {
+      "id": "1-1_0719_yk-kg:100",
+      "kind": "narration",
+      "speaker": null,
+      "en": "I rubbed her through her underwear.",
+      "pt": "Eu esfreguei-a por baixo da roupa íntima dela."
+    },
+    {
+      "id": "1-1_0719_yk-kg:101",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Kagami covered her mouth with her hands, but she couldn't hold back her moans.",
+      "pt": "Kagami cobriu a boca com as mãos, mas não conseguiu conter seus gemidos."
+    },
+    {
+      "id": "1-1_0719_yk-kg:102",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"Why... Why are you picking on me? Don't pick on me like that.\"",
+      "pt": "\"Por que... Por que você tá me provocando assim? Não me provoque desse jeito.\""
+    },
+    {
+      "id": "1-1_0719_yk-kg:103",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"What? This is sweat, isn't it? There's nothing to be embarrassed about.\"",
+      "pt": "\"O quê? Isso é suor, não é? Não há nada com que se envergonhar.\""
+    },
+    {
+      "id": "1-1_0719_yk-kg:104",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"No, you can't... Y-Yuki, that... Ah, aah... No... Yuki...\"",
+      "pt": "\"Não, você não pode... Y-Yuki, isso... Ah, aah... Não... Yuki...\""
+    },
+    {
+      "id": "1-1_0719_yk-kg:105",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Kagami, what can't I do? Can you say it?\"",
+      "pt": "\"Kagami, o que eu não posso fazer? Você consegue dizer isso?\""
+    },
+    {
+      "id": "1-1_0719_yk-kg:106",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"If you touch me any more... I... I'll... Ah.\"",
+      "pt": "\"Se você tocar em mim mais uma vez... Eu... Eu vou... Ah.\""
+    },
+    {
+      "id": "1-1_0719_yk-kg:107",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"Aaah... Yuki...\"",
+      "pt": "\"Aah... Yuki...\""
+    },
+    {
+      "id": "1-1_0719_yk-kg:108",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"What's wrong?\"",
+      "pt": "\"O que houve?\""
+    },
+    {
+      "id": "1-1_0719_yk-kg:109",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"Hyaaaaha... ha.\"",
+      "pt": "\"Hiaaaaah... ha.\""
+    },
+    {
+      "id": "1-1_0719_yk-kg:110",
+      "kind": "narration",
+      "speaker": null,
+      "en": "She did her best to cover her mouth and stop her moans from escaping.",
+      "pt": "Ela fez o possível para cobrir a boca e impedir que seus gemidos escapassem."
+    },
+    {
+      "id": "1-1_0719_yk-kg:111",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Yet every time she covered her mouth, juices came out below.",
+      "pt": "Mas toda vez que ela cobria a boca, líquidos escorriam para baixo."
+    },
+    {
+      "id": "1-1_0719_yk-kg:112",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Anyone could tell what kind of state she was in. I barely had to move my finger to feel how wet she was.",
+      "pt": "Qualquer pessoa poderia perceber em que estado ela estava. Eu mal precisava mover o dedo para sentir o quão molhada ela era."
+    },
+    {
+      "id": "1-1_0719_yk-kg:113",
+      "kind": "narration",
+      "speaker": null,
+      "en": "My finger made lewd noises every time I moved it.",
+      "pt": "Meu dedo emitia sons lascivos sempre que eu o movia."
+    },
+    {
+      "id": "1-1_0719_yk-kg:114",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Your sweat is so weird. And I have to ask, does sweat come out of your vagina?\"",
+      "pt": "\"Seu suor é tão estranho. E eu preciso perguntar: o suor sai da sua vagina?\""
+    },
+    {
+      "id": "1-1_0719_yk-kg:115",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"Uhaa.\"",
+      "pt": "\"Uhaa.\""
+    },
+    {
+      "id": "1-1_0719_yk-kg:116",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"There's so much... You really are a pervert, huh? Pervert.\"",
+      "pt": "\"Tem tanta coisa... Você realmente é um pervertido, hein? Pervertido.\""
+    },
+    {
+      "id": "1-1_0719_yk-kg:117",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"P-Pervert... I-I...\"",
+      "pt": "\"P-Pervert... Eu-eu...\""
+    },
+    {
+      "id": "1-1_0719_yk-kg:118",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"If you get turned on from being touched by a woman, that makes you a pervert. Don't you agree?\"",
+      "pt": "\"Se você fica excitado ao ser tocado por uma mulher, isso faz de você um pervertido. Você não concorda?\""
+    },
+    {
+      "id": "1-1_0719_yk-kg:119",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"N-No. No. I-I... It's because it's you. It's because I'm being touched by you.\"",
+      "pt": "\"N-Não. Não. Eu... É porque é você. É porque estou sendo tocada por você.\""
+    },
+    {
+      "id": "1-1_0719_yk-kg:120",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"That's right. You're turned on because you're being touched by me.\"",
+      "pt": "\"Isso mesmo. Você fica excitada porque estou tocando você.\""
+    },
+    {
+      "id": "1-1_0719_yk-kg:121",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"Ah, haa... It feels good... Your finger... feels so good...\"",
+      "pt": "\"Ah, haa... Dá muito bem... Seu dedo... dá tão bem...\""
+    },
+    {
+      "id": "1-1_0719_yk-kg:122",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Kagami pushed my finger further into her special place.",
+      "pt": "Kagami empurrou meu dedo ainda mais para o lugar especial dela."
+    },
+    {
+      "id": "1-1_0719_yk-kg:123",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"Ah, ha... ha... Your finger... feels so good...\"",
+      "pt": "\"Ah, ha... ha... Seu dedo... fica tão bom...\""
+    },
+    {
+      "id": "1-1_0719_yk-kg:124",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"That's right. You're such a pervert.\"",
+      "pt": "\"Isso mesmo. Você é um verdadeiro pervertido.\""
+    },
+    {
+      "id": "1-1_0719_yk-kg:125",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"Ah, hnn... Sorry... I... I'm a... pervert... but I'm happy... that you're... doing this to me...\"",
+      "pt": "\"Ah, hnn... Desculpa... Eu... eu sou um... pervertido... mas estou feliz... que você... esteja fazendo isso comigo...\""
+    },
+    {
+      "id": "1-1_0719_yk-kg:126",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Heheh. Is that right? You wanted me to do this.\"",
+      "pt": "\"Heheh. É mesmo? Você queria que eu fizesse isso.\""
+    },
+    {
+      "id": "1-1_0719_yk-kg:127",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"Ooh... That's mean...\"",
+      "pt": "\"Oh... Isso é cruel...\""
+    },
+    {
+      "id": "1-1_0719_yk-kg:128",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"But that face is so cute.\"",
+      "pt": "\"Mas aquela cara é tão fofa.\""
+    },
+    {
+      "id": "1-1_0719_yk-kg:129",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Slurp, slurp. My finger felt warm and moist.",
+      "pt": "Sorvo, sorvo. Meu dedo ficou quente e úmido."
+    },
+    {
+      "id": "1-1_0719_yk-kg:130",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Kagami was wet from being fingered.",
+      "pt": "Kagami estava molhado por ter sido tocado pelo dedo."
+    },
+    {
+      "id": "1-1_0719_yk-kg:131",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Haa... Haa... You're cute, so it makes me want to pick on you.\"",
+      "pt": "\"Haa... Haa... Você é fofo, então isso me faz querer te provocar.\""
+    },
+    {
+      "id": "1-1_0719_yk-kg:132",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"Haa, ha... If you say something like that... I... I... Yuki.\"",
+      "pt": "\"Haa, ha... Se você falar algo assim... Eu... Eu... Yuki.\""
+    },
+    {
+      "id": "1-1_0719_yk-kg:133",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Heheh... You're a pervert.\"",
+      "pt": "\"Heheh... Você é um pervertido.\""
+    },
+    {
+      "id": "1-1_0719_yk-kg:134",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"But... Kagami, look. Me too. So much, I can hardly believe it myself.\"",
+      "pt": "\"Mas... Kagami, olha. Eu também. Tanto assim que mal consigo acreditar nisso sozinha.\""
+    },
+    {
+      "id": "1-1_0719_yk-kg:135",
+      "kind": "narration",
+      "speaker": null,
+      "en": "I put Kagami's hand inside my skirt. My thigh was wet like I'd pissed myself.",
+      "pt": "Coloquei a mão de Kagami dentro da minha saia. Meu quadril estava molhado, como se eu tivesse urinado."
+    },
+    {
+      "id": "1-1_0719_yk-kg:136",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"I'm a pervert, just like you...\"",
+      "pt": "\"Eu sou um pervertido, igualzinho a você...\""
+    },
+    {
+      "id": "1-1_0719_yk-kg:137",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Hmm... ha... ha... hmm...\"",
+      "pt": "\"Hmm... ha... ha... hmm...\""
+    },
+    {
+      "id": "1-1_0719_yk-kg:138",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"Ha... Haa... Haaa! Yuki... Ha! Aa...\"",
+      "pt": "\"Ha... Haa... Haaa! Yuki... Ha! Aa...\""
+    },
+    {
+      "id": "1-1_0719_yk-kg:139",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Kagami wouldn't leave my lips. We were connected at that point.",
+      "pt": "Kagami não deixou minhas bocas. Naquele momento, estávamos conectados."
+    },
+    {
+      "id": "1-1_0719_yk-kg:140",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"Aaa... Aaaaa... No, no, no, no, no... I'm about to...\"",
+      "pt": "\"Aa... Aaaaa... Não, não, não, não, não... Estou prestes a...\""
+    },
+    {
+      "id": "1-1_0719_yk-kg:141",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"Kuha, ha, ha, ha, ha! Ahhhhhh...\"",
+      "pt": "\"Kuha, ha, ha, ha, ha! Ahhhhhh...\""
+    },
+    {
+      "id": "1-1_0719_yk-kg:142",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Kagami convulsed, and then her body tensed up like she had been struck by lightning.",
+      "pt": "Kagami convulsionou, e então seu corpo se tensou como se tivesse sido atingida por um raio."
+    },
+    {
+      "id": "1-1_0719_yk-kg:143",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"Aah... ha... ha... ha...\"",
+      "pt": "\"Aaah... ha... ha... ha...\""
+    },
+    {
+      "id": "1-1_0719_yk-kg:144",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Heheh... Did that feel good?\"",
+      "pt": "\"Heheh... Isou sentiu bem?\""
+    },
+    {
+      "id": "1-1_0719_yk-kg:145",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"Y-Yeah... It felt good...\"",
+      "pt": "\"É, é... Deu prazer...\""
+    },
+    {
+      "id": "1-1_0719_yk-kg:146",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"B-But it only felt good for me...\"",
+      "pt": "\"B- Mas só pareceu bom pra mim...\""
+    },
+    {
+      "id": "1-1_0719_yk-kg:147",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Kagami... hnn... psh... ngh...\"",
+      "pt": "\"Kagami... hnn... psh... ngh...\""
+    },
+    {
+      "id": "1-1_0719_yk-kg:148",
+      "kind": "narration",
+      "speaker": null,
+      "en": "I kissed Kagami for a long time.",
+      "pt": "Eu beijei Kagami por muito tempo."
+    },
+    {
+      "id": "1-1_0719_yk-kg:149",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Then I took off all her clothes.",
+      "pt": "Então eu tirei todas as roupas dela."
+    },
+    {
+      "id": "1-1_0719_yk-kg:150",
+      "kind": "narration",
+      "speaker": null,
+      "en": "We were assaulted by a pleasure we'd never felt before.",
+      "pt": "Fomos atacados por um prazer que nunca tínhamos sentido antes."
+    },
+    {
+      "id": "1-1_0719_yk-kg:151",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Our warm, soft, moist parts were grinding up against each other.",
+      "pt": "Nossas partes quentes, macias e úmidas roçavam umas nas outras."
+    },
+    {
+      "id": "1-1_0719_yk-kg:152",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"Aah, amazing... Yuki's and mine are...\"",
+      "pt": "\"Aah, incrível... O de Yuki e o meu são...\""
+    },
+    {
+      "id": "1-1_0719_yk-kg:153",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Hmm... Ha...\"",
+      "pt": "\"Hmm... Ha...\""
+    },
+    {
+      "id": "1-1_0719_yk-kg:154",
+      "kind": "narration",
+      "speaker": null,
+      "en": "This action, just rubbing our genitals against each other, felt so good. Such a simple action...",
+      "pt": "Essa ação, apenas esfregar nossos órgãos genitais um contra o outro, foi tão gostosa. Uma ação tão simples..."
+    },
+    {
+      "id": "1-1_0719_yk-kg:155",
+      "kind": "narration",
+      "speaker": null,
+      "en": "But the feeling of our most sensitive parts aligned was only amplified by the feeling of depravity, of doing this despite being childhood friends.",
+      "pt": "Mas a sensação do alinhamento de nossas partes mais sensíveis só foi intensificada pela sensação de depravação, de fazer isso apesar de sermos amigos de infância."
+    },
+    {
+      "id": "1-1_0719_yk-kg:156",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"N-No! Yuki! No... Yuki... This feels so good... Amazing.\"",
+      "pt": "\"N-Não! Yuki! Não... Yuki... Isso dá tanta vontade... Incrível.\""
+    },
+    {
+      "id": "1-1_0719_yk-kg:157",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Kagami... it's amazing... You're so wet... So disgustingly... wet... I want to feel you... more... More.\"",
+      "pt": "\"Kagami... é incrível... você está tão molhada... Tão repugnantemente... molhada... Quero sentir você... mais... Mais.\""
+    },
+    {
+      "id": "1-1_0719_yk-kg:158",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"Ah, auh... Lining up our girl parts... I can't believe...\"",
+      "pt": "\"Ah, auh... Alinhando nossas partes de menina... Não acredito...\""
+    },
+    {
+      "id": "1-1_0719_yk-kg:159",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Incredible... Your pussy feels so good... It's amazing... Ah... Even though we're both girls... Two girls rubbing their parts together... Two girls rubbing...\"",
+      "pt": "\"Incrível... Seu pauzinho faz tanta vontade... É incrível... Ah... Mesmo que sejamos duas meninas... Duas meninas esfregando as partes umas nas outras... Duas meninas esfregando...\""
+    },
+    {
+      "id": "1-1_0719_yk-kg:160",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"Haa... Ha... But Yuki, you're wet too... I... I don't know what's happening to me...\"",
+      "pt": "\"Haa... Ha... Mas Yuki, você também está molhada... Eu... eu não sei o que tá acontecendo comigo...\""
+    },
+    {
+      "id": "1-1_0719_yk-kg:161",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Your pussy is amazing... It's bright red... You're so wet, I can't tell if it's sweat or cum.\"",
+      "pt": "\"Seu pau é incrível... Está vermelho brilhante... Você está tão molhado que não consigo distinguir se é suor ou sêmen.\""
+    },
+    {
+      "id": "1-1_0719_yk-kg:162",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"No... Don't say that... Aahhh... No no... Aah... No, Yuki... It feels way too good.\"",
+      "pt": "\"Não... Não diga isso... Aahhh... Não, não... Ah... Não, Yuki... Isso dá uma sensação muito boa demais.\""
+    },
+    {
+      "id": "1-1_0719_yk-kg:163",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Kagami and I grinded up against each other in the clubroom, in the middle of the night.",
+      "pt": "Kagami e eu nos esfregamos um contra o outro na sala de aula, no meio da noite."
+    },
+    {
+      "id": "1-1_0719_yk-kg:164",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Both of us were completely naked.",
+      "pt": "Nós duas estávamos completamente nuas."
+    },
+    {
+      "id": "1-1_0719_yk-kg:165",
+      "kind": "narration",
+      "speaker": null,
+      "en": "We did our best to grind our hottest parts together. We pushed harder and deeper, and we grew hotter still.",
+      "pt": "Fizemos o possível para esfregar nossas partes mais quentes juntas. Empurremos com mais força e profundidade, e ficamos ainda mais quentes."
+    },
+    {
+      "id": "1-1_0719_yk-kg:166",
+      "kind": "narration",
+      "speaker": null,
+      "en": "It was as if we were melting into each other. We grinded, determinedly shaking our hips.",
+      "pt": "Era como se estivéssemos derretendo um no outro. Nós gemíamos, sacudindo firmemente os quadris."
+    },
+    {
+      "id": "1-1_0719_yk-kg:167",
+      "kind": "narration",
+      "speaker": null,
+      "en": "And we kissed.",
+      "pt": "E nos beijamos."
+    },
+    {
+      "id": "1-1_0719_yk-kg:168",
+      "kind": "narration",
+      "speaker": null,
+      "en": "We shared each other's lips, top and bottom.",
+      "pt": "Compartilhamos os lábios um do outro, superior e inferior."
+    },
+    {
+      "id": "1-1_0719_yk-kg:169",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"Ah, ah, that... Your pussy... Your pussy feels so good... I can feel your pussy... Auhh...\"",
+      "pt": "\"Ah, ah, isso... Sua vagina... Sua vagina está tão gostosa... Eu consigo sentir sua vagina... Auhh...\""
+    },
+    {
+      "id": "1-1_0719_yk-kg:170",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Mm... hup... hmm... ha... psh... haa... Your pussy is so warm...\"",
+      "pt": "\"Mm... hup... hmm... ha... psh... haa... Sua buceta está tão quente...\""
+    },
+    {
+      "id": "1-1_0719_yk-kg:171",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"Hmm... haah... Yuki, Yuki, Yuki... Ahm, Hmm, hmm... Ha... Hmm hmm... Yuki, I want more. Your body... I want more...\"",
+      "pt": "\"Hmm... haah... Yuki, Yuki, Yuki... Ahm, Hmm, hmm... Ha... Hmm hmm... Yuki, eu quero mais. Seu corpo... eu quero mais...\""
+    },
+    {
+      "id": "1-1_0719_yk-kg:172",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"U... Uha... ha, your pussy... is so soft... Ee, ha... ha...\"",
+      "pt": "\"U... Uha... ha, sua buceta... é tão macia... Ee, ha... ha...\""
+    },
+    {
+      "id": "1-1_0719_yk-kg:173",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Haa... ha... ngh... ha... I want you, too... Connect our bodies more... Grind our pussies... more, more.\"",
+      "pt": "\"Haa... ha... ngh... ha... Eu também quero você... Conecte nossos corpos mais... Fazemos nosso pussy se misturar... Mais, mais.\""
+    },
+    {
+      "id": "1-1_0719_yk-kg:174",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"Yeah... I want your warmth... I want to feel your warmth more... I want to feel your warmth...\"",
+      "pt": "\"É... Eu quero o seu calor... Quero sentir mais o seu calor... Quero sentir o seu calor...\""
+    },
+    {
+      "id": "1-1_0719_yk-kg:175",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Auh... ha... ha... hmmm... Come closer... Everything, your everything... more, more...\"",
+      "pt": "\"Auh... ha... ha... hmmm... Venha mais perto... Tudo, tudo seu... mais, mais...\""
+    },
+    {
+      "id": "1-1_0719_yk-kg:176",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"Haaa, uuuh... Haa... ha... uh... It's so intense... Yuki, Yuki, Yuki... It feels good...\"",
+      "pt": "\"Haaa, uuuh... Haa... ha... uh... É tão intenso... Yuki, Yuki, Yuki... Dá uma sensação boa...\""
+    },
+    {
+      "id": "1-1_0719_yk-kg:177",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Me too... It's intense and amazing... Haa... psh... ngha... uhhh... I... I...\"",
+      "pt": "\"Também... É intenso e incrível... Haa... psh... ngha... uhhh... Eu... Eu...\""
+    },
+    {
+      "id": "1-1_0719_yk-kg:178",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"N-Nooo... Haaa! I can't... Your pussy feels so good...\"",
+      "pt": "\"N-Nãooo... Haaa! Não consigo... Sua buceta está tão gostosa...\""
+    },
+    {
+      "id": "1-1_0719_yk-kg:179",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Ah, I... I can't hold out... Kagami... Aaauu... Haa! Haa, haaa!\"",
+      "pt": "\"Ah, eu... eu não consigo aguentar... Kagami... Aaauu... Haa! Haa, haaa!\""
+    },
+    {
+      "id": "1-1_0719_yk-kg:180",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"Aah, that's fine... Me too... I... can't... I can't hold on either... Aah...\"",
+      "pt": "\"Aah, tudo bem... Eu também... Eu... não consigo... Também não aguento... Aah...\""
+    },
+    {
+      "id": "1-1_0719_yk-kg:181",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"Ahaah! Amazing... Aahh, ahhh, ahhh, I'm going to cum! No mooore!\"",
+      "pt": "\"Ahaah! Incrível... Aahh, ahhh, ahhh, vou gozar! Não mais!\""
+    },
+    {
+      "id": "1-1_0719_yk-kg:182",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Haa, hngh, I... I'm... going to cum! Haa, ha, ha, ha, haaaaa, hngh, ha, haa!\"",
+      "pt": "\"Haa, hng, eu... eu vou gozar! Haa, ha, ha, ha, haaaaa, hng, ha, haa!\""
+    },
+    {
+      "id": "1-1_0719_yk-kg:183",
+      "kind": "narration",
+      "speaker": null,
+      "en": "We came at almost the same time.",
+      "pt": "Chegamos quase ao mesmo tempo."
+    },
+    {
+      "id": "1-1_0719_yk-kg:184",
+      "kind": "narration",
+      "speaker": null,
+      "en": "We both collapsed right where we were, and then...",
+      "pt": "Nós dois caímos exatamente onde estávamos, e então..."
+    },
+    {
+      "id": "1-1_0719_yk-kg:185",
+      "kind": "narration",
+      "speaker": null,
+      "en": "The two of us, exhausted, fell asleep.",
+      "pt": "Nós dois, exaustos, adormecemos."
+    }
+  ]
+}

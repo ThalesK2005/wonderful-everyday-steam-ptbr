@@ -1,0 +1,4549 @@
+{
+  "arc": "data01101.arc",
+  "script": "1-1_0715_dream",
+  "entries": [
+    {
+      "id": "1-1_0715_dream:1",
+      "kind": "date_label",
+      "speaker": null,
+      "en": "July 15th",
+      "pt": "15 de Julho"
+    },
+    {
+      "id": "1-1_0715_dream:2",
+      "kind": "chapter_title",
+      "speaker": null,
+      "en": "Down the Rabbit-Hole",
+      "pt": "Toca do Coelho"
+    },
+    {
+      "id": "1-1_0715_dream:3",
+      "kind": "narration",
+      "speaker": null,
+      "en": "It was morning. I could tell from the birdsong outside and the light that was streaming through the gap in the curtains.",
+      "pt": "Era manhã. Eu podia perceber pelo canto dos pássaros lá fora e pela luz que entrava pela fresta das cortinas."
+    },
+    {
+      "id": "1-1_0715_dream:4",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Haa... I couldn't sleep after hearing Tsukasa say something like that.\"",
+      "pt": "\"Haa... Não consegui dormir depois de ouvir o Tsukasa dizer algo assim.\""
+    },
+    {
+      "id": "1-1_0715_dream:5",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Two nights in a row without any sleep.",
+      "pt": "Duas noites seguidas sem dormir."
+    },
+    {
+      "id": "1-1_0715_dream:6",
+      "kind": "narration",
+      "speaker": null,
+      "en": "What did she mean by \"love\"? Jeez, we're both girls.",
+      "pt": "O que ela quis dizer com \"amor\"? Cara, nós duas somos garotas."
+    },
+    {
+      "id": "1-1_0715_dream:7",
+      "kind": "narration",
+      "speaker": null,
+      "en": "But...",
+      "pt": "Mas..."
+    },
+    {
+      "id": "1-1_0715_dream:8",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"For some reason, my heart's kind of fluttering.\"",
+      "pt": "\"Por algum motivo, meu coração está meio vibrando.\""
+    },
+    {
+      "id": "1-1_0715_dream:9",
+      "kind": "narration",
+      "speaker": null,
+      "en": "I really couldn't understand this feeling.",
+      "pt": "Eu realmente não conseguia entender esse sentimento."
+    },
+    {
+      "id": "1-1_0715_dream:10",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Normally I would have felt shocked and uncomfortable, but...",
+      "pt": "Normalmente eu teria me sentido chocada e desconfortável, mas..."
+    },
+    {
+      "id": "1-1_0715_dream:11",
+      "kind": "narration",
+      "speaker": null,
+      "en": "But it didn't feel unpleasant at all.",
+      "pt": "Mas não parecia nada desagradável."
+    },
+    {
+      "id": "1-1_0715_dream:12",
+      "kind": "narration",
+      "speaker": null,
+      "en": "If I had to say, the phrase that would best describe this feeling...",
+      "pt": "Se eu tivesse que dizer, a expressão que melhor descreveria esse sentimento..."
+    },
+    {
+      "id": "1-1_0715_dream:13",
+      "kind": "narration",
+      "speaker": null,
+      "en": "The closest fit was to say my heart was \"aflutter.\"",
+      "pt": "A melhor correspondência seria dizer que meu coração estava \"floritando\"."
+    },
+    {
+      "id": "1-1_0715_dream:14",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Why was my heart fluttering like this?",
+      "pt": "Por que meu coração estava pulando assim?"
+    },
+    {
+      "id": "1-1_0715_dream:15",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"I don't get it at all.\"",
+      "pt": "\"Eu não entendo nada disso.\""
+    },
+    {
+      "id": "1-1_0715_dream:16",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Jeez, how did things end up like this anyway?",
+      "pt": "Caramba, mas como é que as coisas acabaram assim mesmo?"
+    },
+    {
+      "id": "1-1_0715_dream:17",
+      "kind": "narration",
+      "speaker": null,
+      "en": "At first, it was just Takashima-san who was going to stay here while she was searching for the sky. Then Kagami and Tsukasa ended up staying here too.",
+      "pt": "No início, foi apenas Takashima-san que ia ficar aqui enquanto procurava o céu. Depois, Kagami e Tsukasa também acabaram ficando aqui."
+    },
+    {
+      "id": "1-1_0715_dream:18",
+      "kind": "narration",
+      "speaker": null,
+      "en": "It didn't make any sense. How did it turn out like that?",
+      "pt": "Não fazia sentido. Como isso acabou assim?"
+    },
+    {
+      "id": "1-1_0715_dream:19",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Besides that...",
+      "pt": "Além disso..."
+    },
+    {
+      "id": "1-1_0715_dream:20",
+      "kind": "narration",
+      "speaker": null,
+      "en": "That's right. At first, she wanted to stay here so she could look for the sky. Why were we just laying around like this?",
+      "pt": "Isso mesmo. No começo, ela queria ficar aqui para procurar o céu. Por que estávamos apenas ficando por aí assim?"
+    },
+    {
+      "id": "1-1_0715_dream:21",
+      "kind": "narration",
+      "speaker": null,
+      "en": "To get rid of this feeling, I needed to go find whatever Takashima-san was looking for as soon as possible, send her home, and then get rid of Tsukasa and Kagami too.",
+      "pt": "Para me livrar desse sentimento, eu precisava ir encontrar o que quer que Takashima-san estivesse procurando o mais rápido possível, mandá-la para casa e depois se livrar também de Tsukasa e Kagami."
+    },
+    {
+      "id": "1-1_0715_dream:22",
+      "kind": "narration",
+      "speaker": null,
+      "en": "If this kept up...",
+      "pt": "Se isso continuasse assim..."
+    },
+    {
+      "id": "1-1_0715_dream:23",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Something weird could happen.",
+      "pt": "Poderia acontecer algo estranho."
+    },
+    {
+      "id": "1-1_0715_dream:24",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Ahaha. It feels like the way things are headed is a bit dangerous. Like it'll lead to a strange situation.\"",
+      "pt": "\"Ahaha. Parece que o rumo que as coisas estão tomando é um pouco perigoso. Como isso vai levar a uma situação estranha.\""
+    },
+    {
+      "id": "1-1_0715_dream:25",
+      "kind": "dialogue",
+      "speaker": "Tsukasa",
+      "en": "\"What's dangerous?\"",
+      "pt": "\"O que é perigoso?\""
+    },
+    {
+      "id": "1-1_0715_dream:26",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Huh?! Tsukasa.\"",
+      "pt": "\"Hã?! Tsukasa.\""
+    },
+    {
+      "id": "1-1_0715_dream:27",
+      "kind": "dialogue",
+      "speaker": "Tsukasa",
+      "en": "\"Wh-Why are you so surprised?\"",
+      "pt": "\"P-Por que você está tão surpresa?\""
+    },
+    {
+      "id": "1-1_0715_dream:28",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Oh, uh, well... Nothing.\"",
+      "pt": "\"Ah, bem... Nada.\""
+    },
+    {
+      "id": "1-1_0715_dream:29",
+      "kind": "dialogue",
+      "speaker": "Tsukasa",
+      "en": "\"Your face doesn't look like it's nothing, though.\"",
+      "pt": "\"Mas o seu rosto não parece que não seja nada.\""
+    },
+    {
+      "id": "1-1_0715_dream:30",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Th-That's because you were saying weird things last night.\"",
+      "pt": "\"Porque você estava falando coisas estranhas ontem à noite.\""
+    },
+    {
+      "id": "1-1_0715_dream:31",
+      "kind": "dialogue",
+      "speaker": "Tsukasa",
+      "en": "\"Weird things?\"",
+      "pt": "\"Coisas estranhas?\""
+    },
+    {
+      "id": "1-1_0715_dream:32",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"You were talking about love and all that.\"",
+      "pt": "\"Você estava falando sobre amor e tudo mais.\""
+    },
+    {
+      "id": "1-1_0715_dream:33",
+      "kind": "dialogue",
+      "speaker": "Tsukasa",
+      "en": "\"Is that weird? Well, now that you mention it, maybe it is.\"",
+      "pt": "\"Isso é estranho? Bem, agora que você mencionou, talvez seja.\""
+    },
+    {
+      "id": "1-1_0715_dream:34",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"That doesn't matter. Hurry up, we're gonna be late for school.\"",
+      "pt": "\"Isso não importa. Anda logo, vamos atrasar para a escola.\""
+    },
+    {
+      "id": "1-1_0715_dream:35",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Whoa, you're right. I have to get ready!\"",
+      "pt": "\"Uau, você tem razão. Eu preciso me arrumar!\""
+    },
+    {
+      "id": "1-1_0715_dream:36",
+      "kind": "narration",
+      "speaker": null,
+      "en": "We skipped yesterday, but today we went to school.",
+      "pt": "Esquecemos ontem, mas hoje fomos à escola."
+    },
+    {
+      "id": "1-1_0715_dream:37",
+      "kind": "narration",
+      "speaker": null,
+      "en": "As always, there was nothing to do but sit around idly and wait for class to end. But for some reason, the school day didn't feel very long at all.",
+      "pt": "Como sempre, não havia nada para fazer a não ser ficar sentado sem fazer nada e esperar que as aulas acabassem. Mas, por algum motivo, o dia de aula não parecia muito longo de jeito nenhum."
+    },
+    {
+      "id": "1-1_0715_dream:38",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Summer break was almost here. I just had to endure this boredom for a little longer.",
+      "pt": "Assezamento de verão estava quase chegando. Eu só precisava aguentar essa tédio por mais um pouco."
+    },
+    {
+      "id": "1-1_0715_dream:39",
+      "kind": "narration",
+      "speaker": null,
+      "en": "The four of us walked home together.",
+      "pt": "Nós quatro caminhamos juntos para casa."
+    },
+    {
+      "id": "1-1_0715_dream:40",
+      "kind": "narration",
+      "speaker": null,
+      "en": "It felt like we hadn't walked together like that in a long time.",
+      "pt": "Parecia que fazia muito tempo que não caminhávamos juntos assim."
+    },
+    {
+      "id": "1-1_0715_dream:41",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Well, we were all going to the same place, so maybe it was inevitable that we would walk home together.",
+      "pt": "Bem, todos nós íamos para o mesmo lugar, então talvez fosse inevitável que caminhássemos juntos para casa."
+    },
+    {
+      "id": "1-1_0715_dream:42",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"We need to stop screwing around. We should go sky-searching today.\"",
+      "pt": "\"Precisamos parar de enrolar. Hoje devemos fazer a busca pelo céu.\""
+    },
+    {
+      "id": "1-1_0715_dream:43",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"Yes. Yesterday, we skipped that too.\"",
+      "pt": "\"Sim. Ontem também deixamos isso de lado.\""
+    },
+    {
+      "id": "1-1_0715_dream:44",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"By sky-searching, you mean searching for the Summer Triangle?\"",
+      "pt": "\"Com \"busca no céu\", você quer dizer procurar o Triângulo de Verão?\""
+    },
+    {
+      "id": "1-1_0715_dream:45",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Yeah, there was something about the world-class girl meeting the astronaut, or something like that.\"",
+      "pt": "\"É, tinha algo a ver com a garota de classe mundial encontrando o astronauta, ou algo assim.\""
+    },
+    {
+      "id": "1-1_0715_dream:46",
+      "kind": "dialogue",
+      "speaker": "Tsukasa",
+      "en": "\"I don't think that's right, Yuki.\"",
+      "pt": "\"Eu não acho que seja verdade, Yuki.\""
+    },
+    {
+      "id": "1-1_0715_dream:47",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"Where are we going to go search?\"",
+      "pt": "\"Para onde vamos procurar?\""
+    },
+    {
+      "id": "1-1_0715_dream:48",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"There's a building in Suginomiya where we were planning on going, but...\"",
+      "pt": "\"Há um prédio em Suginomiya onde estávamos planejando ir, mas...\""
+    },
+    {
+      "id": "1-1_0715_dream:49",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"Yuki, have you ever heard of light pollution?\"",
+      "pt": "\"Yuki, você já ouviu falar de poluição luminosa?\""
+    },
+    {
+      "id": "1-1_0715_dream:50",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Of course I have. Astronomy and things like that are impossible if there's too much light, right?\"",
+      "pt": "\"Claro que tenho. Astronomia e coisas assim são impossíveis quando há muita luz, né?\""
+    },
+    {
+      "id": "1-1_0715_dream:51",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"But what's the use in trying to find a spot in Tokyo without any light? Besides, even here in Tokyo, we should at least be able to spot the Summer Triangle.\"",
+      "pt": "\"Mas para que serve tentar encontrar um lugar em Tóquio sem nenhuma luz? Além disso, mesmo aqui em Tóquio, pelo menos deveríamos conseguir avistar o Triângulo de Verão.\""
+    },
+    {
+      "id": "1-1_0715_dream:52",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"But still, you shouldn't pick the part of the city with the most lights. Suginomiya is right in the middle of the shopping district.\"",
+      "pt": "\"Mas mesmo assim, você não deve escolher a parte da cidade com mais luzes. Suginomiya fica bem no meio do distrito comercial.\""
+    },
+    {
+      "id": "1-1_0715_dream:53",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"But are there any rooftops we can get to in the parts of the city with less light? There's no point if we can't get on the roof.\"",
+      "pt": "\"Mas há algum telhado ao qual possamos chegar nas partes da cidade com menos luz? Não faz sentido se não conseguirmos subir no telhado.\""
+    },
+    {
+      "id": "1-1_0715_dream:54",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"Why don't you talk to the Astronomy Club?\"",
+      "pt": "\"Por que você não fala com o Clube de Astronomia?\""
+    },
+    {
+      "id": "1-1_0715_dream:55",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Astronomy Club?\"",
+      "pt": "\"Clube de Astronomia?\""
+    },
+    {
+      "id": "1-1_0715_dream:56",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"The Astronomy Club. They can use the school roof at night if they get permission ahead of time.\"",
+      "pt": "\"O Clube de Astronomia. Eles podem usar o telhado da escola à noite se tiverem permissão com antecedência.\""
+    },
+    {
+      "id": "1-1_0715_dream:57",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Really?\"",
+      "pt": "\"Sério?\""
+    },
+    {
+      "id": "1-1_0715_dream:58",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"Of course, it's a pain filling out the paperwork to be allowed up there in the middle of the night, but it shouldn't be a problem going just a couple hours after the sun sets.\"",
+      "pt": "\"Claro, é uma dor preencher os formulários para ter permissão de subir lá no meio da noite, mas não deve ser um problema ir só algumas horas depois do pôr do sol.\""
+    },
+    {
+      "id": "1-1_0715_dream:59",
+      "kind": "dialogue",
+      "speaker": "Tsukasa",
+      "en": "\"Can you see the stars well from there?\"",
+      "pt": "\"Você consegue ver bem as estrelas daí?\""
+    },
+    {
+      "id": "1-1_0715_dream:60",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"Yeah. The school is built on high ground, and it's surrounded by forest. Especially Building C, since its roof is the highest.\"",
+      "pt": "\"Sim. A escola fica em uma área elevada e é cercada por floresta. Especialmente o Prédio C, já que seu telhado é o mais alto.\""
+    },
+    {
+      "id": "1-1_0715_dream:61",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"Did you say... Building C?\"",
+      "pt": "\"Você disse... Edifício C?\""
+    },
+    {
+      "id": "1-1_0715_dream:62",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Takashima-san's expression suddenly clouded over as she mumbled that.",
+      "pt": "O rosto de Takashima-san de repente se obscureceu ao murmurar aquilo."
+    },
+    {
+      "id": "1-1_0715_dream:63",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"What's wrong? You looked pretty grim when she said 'Building C.'\"",
+      "pt": "\"O que houve? Você parecia bem sombria quando ela falou \"Edifício C.\"\""
+    },
+    {
+      "id": "1-1_0715_dream:64",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"Ah, no. It's nothing. Excuse me.\"",
+      "pt": "\"Ah, não. Não é nada. Desculpe.\""
+    },
+    {
+      "id": "1-1_0715_dream:65",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"But I do think that would be the best place, since it's the highest place in the school. I've been there quite a few times before.\"",
+      "pt": "\"Mas eu realmente acho que seria o melhor lugar, já que é o ponto mais alto da escola. Já estive lá várias vezes antes.\""
+    },
+    {
+      "id": "1-1_0715_dream:66",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Have you?\"",
+      "pt": "\"Você já?\""
+    },
+    {
+      "id": "1-1_0715_dream:67",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"I was in the Art Club. The only way to get to the roof of Building C is through the art room, so we used to go up there a lot.\"",
+      "pt": "\"Eu fazia parte do Clube de Arte. A única forma de chegar ao telhado do Edifício C era pela sala de arte, então costumávamos ir lá muitas vezes.\""
+    },
+    {
+      "id": "1-1_0715_dream:68",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Oh. You're not in that club anymore?\"",
+      "pt": "\"Ah. Você não está mais no clube daquele?\""
+    },
+    {
+      "id": "1-1_0715_dream:69",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"There was a little accident, so the club doesn't operate anymore.\"",
+      "pt": "\"Houve um pequeno acidente, então o clube não funciona mais.\""
+    },
+    {
+      "id": "1-1_0715_dream:70",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"The Art Club had an accident?\"",
+      "pt": "\"O Clube de Arte teve um acidente?\""
+    },
+    {
+      "id": "1-1_0715_dream:71",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"Well, I don't think that's what really matters here. We were talking about the school roof.\"",
+      "pt": "\"Bem, acho que isso não é realmente o que importa aqui. Estávamos falando do telhado da escola.\""
+    },
+    {
+      "id": "1-1_0715_dream:72",
+      "kind": "dialogue",
+      "speaker": "Tsukasa",
+      "en": "\"I don't hang around the school at night very often, but you're right, it does seem like it would get pretty dark at night.\"",
+      "pt": "\"Eu não costumo ficar na escola à noite com frequência, mas você tem razão: parece mesmo que vai ficar bem escuro à noite.\""
+    },
+    {
+      "id": "1-1_0715_dream:73",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"It might be a problem trying to look at the eastern side of the sky, since there would be too many lights, but we should be able to see the Summer Triangle pretty clearly after eight o'clock or so.\"",
+      "pt": "\"Pode ser um problema tentar observar o lado leste do céu, pois haveria muitas luzes, mas depois de por volta das oito horas, devemos conseguir ver o Triângulo de Verão bem claramente.\""
+    },
+    {
+      "id": "1-1_0715_dream:74",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Speaking of which, why do you know so much about astronomy?\"",
+      "pt": "\"A propósito, por que você sabe tanto sobre astronomia?\""
+    },
+    {
+      "id": "1-1_0715_dream:75",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"One of the girls from our class, Miu, is in the Astronomy Club.\"",
+      "pt": "\"Uma das meninas da nossa turma, Miu, está no Clube de Astronomia.\""
+    },
+    {
+      "id": "1-1_0715_dream:76",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Miu-san? Now that you mention it, I might've heard that name before.\"",
+      "pt": "\"Miu-san? Agora que você mencionou isso, talvez eu já tenha ouvido esse nome antes.\""
+    },
+    {
+      "id": "1-1_0715_dream:77",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"You really don't remember your own classmates, do you?\"",
+      "pt": "\"Você realmente não se lembra dos seus próprios colegas de classe, né?\""
+    },
+    {
+      "id": "1-1_0715_dream:78",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"Yuki-sama can't remember people's faces or names. She didn't remember me either.\"",
+      "pt": "\"Yuki-sama não consegue se lembrar dos rostos ou nomes das pessoas. Ela também não se lembra de mim.\""
+    },
+    {
+      "id": "1-1_0715_dream:79",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Huh? Really? I think I can remember people fine. I remembered you after the first time we met on the rooftop.\"",
+      "pt": "\"Hã? Sério? Acho que consigo me lembrar das pessoas bem direitinho. Lembrei de você depois da primeira vez que nos encontramos no telhado.\""
+    },
+    {
+      "id": "1-1_0715_dream:80",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"You're the only one who thinks that. It's not a big deal, though.\"",
+      "pt": "\"Só você acha isso. Mas não é grande coisa.\""
+    },
+    {
+      "id": "1-1_0715_dream:81",
+      "kind": "narration",
+      "speaker": null,
+      "en": "The way she said that.. It was like she was saying we'd met before. Actually, thinking back on it, she did say, \"Thank you for lending me another book,\" or something like that.",
+      "pt": "A forma como ela disse aquilo... Era como se estivesse dizendo que já tínhamos nos encontrado antes. Na verdade, ao pensar nisso, ela realmente disse: \"Obrigada por emprestar-me outro livro\", ou algo parecido."
+    },
+    {
+      "id": "1-1_0715_dream:82",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Which would mean that we already knew each other, at least well enough to be lending each other books. I didn't remember that at all, though.",
+      "pt": "Isso significaria que já nos conhecíamos, pelo menos o suficiente para emprestarmos livros um ao outro. No entanto, eu não me lembrava disso de jeito nenhum."
+    },
+    {
+      "id": "1-1_0715_dream:83",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"Yuki, you should try to remember people better. Who's gonna want to be friends with you if you can't even remember their name?\"",
+      "pt": "\"Yuki, você devia tentar se lembrar das pessoas melhor. Quem vai querer ser amigo de você se nem consegue se lembrar do nome delas?\""
+    },
+    {
+      "id": "1-1_0715_dream:84",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Well... Yeah, I'll try.\"",
+      "pt": "\"Bem... Sim, vou tentar.\""
+    },
+    {
+      "id": "1-1_0715_dream:85",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"Anyway, I'll call Miu and ask her. We'll probably be able to use the roof tomorrow, or at worst the day after.\"",
+      "pt": "\"De qualquer forma, vou ligar para a Miu e perguntar. Provavelmente vamos conseguir usar o telhado amanhã, ou no pior, no dia seguinte.\""
+    },
+    {
+      "id": "1-1_0715_dream:86",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Then what should we do for today?\"",
+      "pt": "\"Então, o que devemos fazer hoje?\""
+    },
+    {
+      "id": "1-1_0715_dream:87",
+      "kind": "dialogue",
+      "speaker": "Tsukasa",
+      "en": "\"Want to try going to the building you were talking about earlier?\"",
+      "pt": "\"Quer tentar ir até o prédio do qual você estava falando antes?\""
+    },
+    {
+      "id": "1-1_0715_dream:88",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"No. In that case, we should just go home. I have some important news.\"",
+      "pt": "\"Não. Nesse caso, devemos simplesmente ir para casa. Tenho algumas notícias importantes.\""
+    },
+    {
+      "id": "1-1_0715_dream:89",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Important?\"",
+      "pt": "\"Importante?\""
+    },
+    {
+      "id": "1-1_0715_dream:90",
+      "kind": "dialogue",
+      "speaker": "Tsukasa",
+      "en": "\"That's right. There's something very important today.\"",
+      "pt": "\"Isso mesmo. Hoje tem algo muito importante.\""
+    },
+    {
+      "id": "1-1_0715_dream:91",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Huh? Really?\"",
+      "pt": "\"Hã? Sério?\""
+    },
+    {
+      "id": "1-1_0715_dream:92",
+      "kind": "narration",
+      "speaker": null,
+      "en": "I wondered what they meant by \"something important.\"",
+      "pt": "Eu me perguntei o que eles queriam dizer com \"algo importante\"."
+    },
+    {
+      "id": "1-1_0715_dream:93",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Whatever they were talking about, it felt like something was up.",
+      "pt": "Seja o que fosse sobre o que eles estavam falando, parecia que algo estava acontecendo."
+    },
+    {
+      "id": "1-1_0715_dream:94",
+      "kind": "narration",
+      "speaker": null,
+      "en": "By the time we got home, the sun had set.",
+      "pt": "Quando chegamos em casa, o sol já havia se posto."
+    },
+    {
+      "id": "1-1_0715_dream:95",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Takashima-san and Tsukasa started making dinner right away.",
+      "pt": "Takashima-san e Tsukasa começaram a preparar o jantar imediatamente."
+    },
+    {
+      "id": "1-1_0715_dream:96",
+      "kind": "narration",
+      "speaker": null,
+      "en": "It looked like those two would be the ones making dinner tonight.",
+      "pt": "Parecia que esses dois seriam os responsáveis por fazer o jantar hoje à noite."
+    },
+    {
+      "id": "1-1_0715_dream:97",
+      "kind": "narration",
+      "speaker": null,
+      "en": "I didn't think Tsukasa was any good at cooking, though.",
+      "pt": "Mas eu não achava que Tsukasa fosse muito boa em cozinhar."
+    },
+    {
+      "id": "1-1_0715_dream:98",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Putting that aside, what did they mean by \"something important\"?",
+      "pt": "Deixando isso de lado, o que eles queriam dizer com \"algo importante\"?"
+    },
+    {
+      "id": "1-1_0715_dream:99",
+      "kind": "narration",
+      "speaker": null,
+      "en": "That was what I was worried about, but the two of them just started making dinner as if they had forgotten about it.",
+      "pt": "Foi isso que eu estava preocupada com, mas os dois simplesmente começaram a preparar o jantar como se tivessem esquecido disso."
+    },
+    {
+      "id": "1-1_0715_dream:100",
+      "kind": "dialogue",
+      "speaker": "Tsukasa",
+      "en": "\"Dinner's ready!\"",
+      "pt": "\"A comida está pronta!\""
+    },
+    {
+      "id": "1-1_0715_dream:101",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Whoa, that was fast!\"",
+      "pt": "\"Uau, isso foi rápido!\""
+    },
+    {
+      "id": "1-1_0715_dream:102",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"And this... is dinner?\"",
+      "pt": "\"E isso... é o jantar?\""
+    },
+    {
+      "id": "1-1_0715_dream:103",
+      "kind": "narration",
+      "speaker": null,
+      "en": "They laid out crackers, cheese, potato chips, and pizza (probably leftovers). Though I guess they probably made these fries. If I had to describe it...",
+      "pt": "Eles dispostaram batatas fritas, queijo, batatas chips e pizza (provavelmente sobras). Embora eu acho que eles provavelmente fizeram essas batatas fritas. Se eu tivesse que descrever..."
+    },
+    {
+      "id": "1-1_0715_dream:104",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"That's right. Um, I have an important announcement.\"",
+      "pt": "\"Isso mesmo. Hm, eu tenho uma declaração importante.\""
+    },
+    {
+      "id": "1-1_0715_dream:105",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"An important announcement?\"",
+      "pt": "\"Uma declaração importante?\""
+    },
+    {
+      "id": "1-1_0715_dream:106",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"Anyway, it's not fancy, but I got this box and made lots.\"",
+      "pt": "\"De qualquer forma, não é nada chique, mas eu peguei essa caixa e fiz muitas.\""
+    },
+    {
+      "id": "1-1_0715_dream:107",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Lots? We're going to draw lots to determine our roles, right?\"",
+      "pt": "\"Muitos? Vamos sortear para decidir os nossos papéis, né?\""
+    },
+    {
+      "id": "1-1_0715_dream:108",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"We're just going stargazing. What roles could there be for that?\"",
+      "pt": "\"A gente tá só indo observar as estrelas. Que papéis poderia ter isso?\""
+    },
+    {
+      "id": "1-1_0715_dream:109",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"No, these aren't roles for stargazing.\"",
+      "pt": "\"Não, esses não são papéis para observar as estrelas.\""
+    },
+    {
+      "id": "1-1_0715_dream:110",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Then what roles are they?\"",
+      "pt": "\"Então, que papéis são esses?\""
+    },
+    {
+      "id": "1-1_0715_dream:111",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"Actually, I do remember you talking last night about how important the division of labor is.\"",
+      "pt": "\"Na verdade, eu me lembro de você ter falado ontem à noite sobre como a divisão do trabalho é importante.\""
+    },
+    {
+      "id": "1-1_0715_dream:112",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"Yes. The world is divided into those who rule and those who are ruled. The people who stand above and the people who toil below.\"",
+      "pt": "\"Sim. O mundo está dividido entre aqueles que governam e aqueles que são governados. As pessoas que estão acima e as pessoas que trabalham no chão.\""
+    },
+    {
+      "id": "1-1_0715_dream:113",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Huh?\"",
+      "pt": "\"Hã?\""
+    },
+    {
+      "id": "1-1_0715_dream:114",
+      "kind": "dialogue",
+      "speaker": "Tsukasa",
+      "en": "\"Well, I guess that is pretty important.\"",
+      "pt": "\"Bem, acho que isso é bastante importante.\""
+    },
+    {
+      "id": "1-1_0715_dream:115",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"Hey, how can you be convinced so easily?\"",
+      "pt": "\"Ei, como você consegue se convencer tão facilmente?\""
+    },
+    {
+      "id": "1-1_0715_dream:116",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"Kagami-san is right. The light pollution would be a problem in Suginomiya. I don't think we would accomplish anything there. There might not be any point in going today.\"",
+      "pt": "\"Kagami-san tem razão. A poluição luminosa seria um problema em Suginomiya. Não acho que conseguiríamos alcançar alguma coisa lá. Talvez não faça sentido ir hoje.\""
+    },
+    {
+      "id": "1-1_0715_dream:117",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"What does that have to do with the rulers and the ruled?\"",
+      "pt": "\"Isso tem a ver com os governantes e os governados?\""
+    },
+    {
+      "id": "1-1_0715_dream:118",
+      "kind": "dialogue",
+      "speaker": "Tsukasa",
+      "en": "\"We're going to determine who's King tonight!\"",
+      "pt": "\"Hoje vamos decidir quem é o Rei!\""
+    },
+    {
+      "id": "1-1_0715_dream:119",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"Huh?\"",
+      "pt": "\"Hã?\""
+    },
+    {
+      "id": "1-1_0715_dream:120",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"Yes. That's exactly it. This night is ours, so we should enjoy it. It won't take that long to find what I'm searching for.\"",
+      "pt": "\"Sim. É exatamente isso. Esta noite é nossa, então devemos aproveitá-la. Não vai demorar muito para encontrar o que estou procurando.\""
+    },
+    {
+      "id": "1-1_0715_dream:121",
+      "kind": "dialogue",
+      "speaker": "Tsukasa",
+      "en": "\"Well then, let the King Game begin!\"",
+      "pt": "\"Bem então, que o Jogo do Rei comece!\""
+    },
+    {
+      "id": "1-1_0715_dream:122",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"King? King Game?! What does that have to do with stargazing?\"",
+      "pt": "\"Rei? Jogo do Rei?! O que isso tem a ver com observação das estrelas?\""
+    },
+    {
+      "id": "1-1_0715_dream:123",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"Here we go!\"",
+      "pt": "\"Vamos lá!\""
+    },
+    {
+      "id": "1-1_0715_dream:124",
+      "kind": "narration",
+      "speaker": null,
+      "en": "She shook the box.",
+      "pt": "Ela balançou a caixa."
+    },
+    {
+      "id": "1-1_0715_dream:125",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Something else was still bothering me.",
+      "pt": "Outra coisa ainda me incomodava."
+    },
+    {
+      "id": "1-1_0715_dream:126",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Um, Takashima-san, you said it wouldn't take very long?\"",
+      "pt": "\"Hã, Takashima-san, você disse que não levaria muito tempo?\""
+    },
+    {
+      "id": "1-1_0715_dream:127",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"Yes, I did.\"",
+      "pt": "\"Sim, eu fiz.\""
+    },
+    {
+      "id": "1-1_0715_dream:128",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"How do you know that?\"",
+      "pt": "\"Como você sabe disso?\""
+    },
+    {
+      "id": "1-1_0715_dream:129",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"I can't say for sure. It's just an optimistic view. With this many people searching, it shouldn't take that long. That's what I was thinking.\"",
+      "pt": "\"Não posso ter certeza. É apenas uma visão otimista. Com tantas pessoas procurando, não deveria levar tanto tempo. Era o que eu estava pensando.\""
+    },
+    {
+      "id": "1-1_0715_dream:130",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Oh, okay.\"",
+      "pt": "\"Ah, tá bom.\""
+    },
+    {
+      "id": "1-1_0715_dream:131",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Optimistic, huh? Well, okay, I guess.",
+      "pt": "Otimista, né? Bem, ok, acho que sim."
+    },
+    {
+      "id": "1-1_0715_dream:132",
+      "kind": "narration",
+      "speaker": null,
+      "en": "After all, it's not like a real beginning and end to the sky ever existed.",
+      "pt": "Afinal, não é como se um verdadeiro início e fim do céu já tenham existido."
+    },
+    {
+      "id": "1-1_0715_dream:133",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Why did she think you could find something like that so easily?",
+      "pt": "Por que ela achou que você poderia encontrar algo assim tão facilmente?"
+    },
+    {
+      "id": "1-1_0715_dream:134",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Where the girl of the sky meets the girl who is the world itself. The beginning of the sky and the end of the sky.",
+      "pt": "Onde a garota do céu encontra a garota que é o próprio mundo. O começo do céu e o fim do céu."
+    },
+    {
+      "id": "1-1_0715_dream:135",
+      "kind": "narration",
+      "speaker": null,
+      "en": "I couldn't even imagine a place like that existing.",
+      "pt": "Eu nem conseguia imaginar que um lugar assim existisse."
+    },
+    {
+      "id": "1-1_0715_dream:136",
+      "kind": "narration",
+      "speaker": null,
+      "en": "So why was I helping Zakuro search for it?",
+      "pt": "Então, por que eu estava ajudando Zakuro a procurar isso?"
+    },
+    {
+      "id": "1-1_0715_dream:137",
+      "kind": "dialogue",
+      "speaker": "Tsukasa",
+      "en": "\"Let's get started! I always dreamed of sitting around, eating junk food, and playing games with you guys.\"",
+      "pt": "\"Vamos começar! Eu sempre sonhei em ficar sentado, comer comida de merda e jogar videogame com vocês.\""
+    },
+    {
+      "id": "1-1_0715_dream:138",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"So this was your idea, Tsukasa.\"",
+      "pt": "\"Então essa foi a sua ideia, Tsukasa.\""
+    },
+    {
+      "id": "1-1_0715_dream:139",
+      "kind": "dialogue",
+      "speaker": "Tsukasa",
+      "en": "\"Yeah, we never do anything like this in our house. If we're going to have a slumber party, this is what we have to do.\"",
+      "pt": "\"Sim, na nossa casa nunca fazemos nada assim. Se vamos fazer uma festa de pijama, é isso que temos que fazer.\""
+    },
+    {
+      "id": "1-1_0715_dream:140",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"We have plenty of drinks too.\"",
+      "pt": "\"Também temos muitas bebidas.\""
+    },
+    {
+      "id": "1-1_0715_dream:141",
+      "kind": "narration",
+      "speaker": null,
+      "en": "What the heck? This was \"something important\"?",
+      "pt": "Que porra é essa? Isso era \"algo importante\"?"
+    },
+    {
+      "id": "1-1_0715_dream:142",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Jeez, Tsukasa and Takashima-san were...",
+      "pt": "Caramba, Tsukasa e Takashima-san eram..."
+    },
+    {
+      "id": "1-1_0715_dream:143",
+      "kind": "dialogue",
+      "speaker": "Tsukasa+Zakuro",
+      "en": "\"Who is the K-I-N-G?\"",
+      "pt": "\"Quem é o K-I-N-G?\""
+    },
+    {
+      "id": "1-1_0715_dream:144",
+      "kind": "dialogue",
+      "speaker": "Tsukasa",
+      "en": "\"Come on, you two have to say it too.\"",
+      "pt": "\"Vamos, vocês dois também precisam dizer isso.\""
+    },
+    {
+      "id": "1-1_0715_dream:145",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"Um, I don't know how to play this game.\"",
+      "pt": "\"Hm, eu não sei como jogar esse jogo.\""
+    },
+    {
+      "id": "1-1_0715_dream:146",
+      "kind": "dialogue",
+      "speaker": "Tsukasa",
+      "en": "\"Just say, 'Who is the K-I-N-G?' and draw a lot. Then whoever the king is gives an order to one of the numbers, and whoever drew that number has to do what the king says.\"",
+      "pt": "\"Apenas diga: \"Quem é o Rei?\" e sorteie muitos números. Depois, quem for o rei dá uma ordem para um dos números, e quem sortear esse número precisa fazer o que o rei mandar.\""
+    },
+    {
+      "id": "1-1_0715_dream:147",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"Really? Th-That's a bit scary.\"",
+      "pt": "\"Sério? Is-so é um pouco assustador.\""
+    },
+    {
+      "id": "1-1_0715_dream:148",
+      "kind": "dialogue",
+      "speaker": "Tsukasa",
+      "en": "\"So you don't want to give any really unfair orders. If everyone keeps giving orders like that, it just gets worse and worse as it escalates.\"",
+      "pt": "\"Então você não quer dar nenhuma ordem realmente injusta. Se todos continuarem dando ordens assim, só vai ficar cada vez pior e pior à medida que a situação se agrava.\""
+    },
+    {
+      "id": "1-1_0715_dream:149",
+      "kind": "dialogue",
+      "speaker": "Tsukasa",
+      "en": "\"Well, it's definitely something people would do at a party, but we're all girls, so nothing that bad's gonna happen.\"",
+      "pt": "\"Bem, isso definitivamente é algo que as pessoas fariam em uma festa, mas somos todas garotas, então nada tão ruim vai acontecer.\""
+    },
+    {
+      "id": "1-1_0715_dream:150",
+      "kind": "dialogue",
+      "speaker": "Tsukasa",
+      "en": "\"Well then, let's go.\"",
+      "pt": "\"Bem então, vamos lá.\""
+    },
+    {
+      "id": "1-1_0715_dream:151",
+      "kind": "dialogue",
+      "speaker": "Everyone",
+      "en": "\"Who is the K-I-N-G?\"",
+      "pt": "\"Quem é o Rei?\""
+    },
+    {
+      "id": "1-1_0715_dream:152",
+      "kind": "narration",
+      "speaker": null,
+      "en": "We all said that and drew our lots.",
+      "pt": "Todos dissemos isso e sorteamos nossas sortes."
+    },
+    {
+      "id": "1-1_0715_dream:153",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"Oh... Mine says 'King.'\"",
+      "pt": "\"Ah... O meu diz \"Rei.\"\""
+    },
+    {
+      "id": "1-1_0715_dream:154",
+      "kind": "dialogue",
+      "speaker": "Tsukasa",
+      "en": "\"Kagami-sama has been crowned King.\"",
+      "pt": "\"Kagami-sama foi coroada Rainha.\""
+    },
+    {
+      "id": "1-1_0715_dream:155",
+      "kind": "dialogue",
+      "speaker": "Tsukasa",
+      "en": "\"Well then, what command do you want to give to what number?\"",
+      "pt": "\"Bem então, qual ordem você quer dar ao número?\""
+    },
+    {
+      "id": "1-1_0715_dream:156",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Please, God, don't let her choose me. I beg of you.\"",
+      "pt": "\"Por favor, Deus, não deixe que ela escolha eu. Eu imploro por você.\""
+    },
+    {
+      "id": "1-1_0715_dream:157",
+      "kind": "dialogue",
+      "speaker": "Tsukasa",
+      "en": "\"Yuki, that's the death penalty! To the guillotine with you! We'll put your head on a pike!\"",
+      "pt": "\"Yuki, isso é pena de morte! Para a guilhotina com você! Vamos colocar sua cabeça em um pique!\""
+    },
+    {
+      "id": "1-1_0715_dream:158",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Huh?! What's this all of a sudden, and why a pike?\"",
+      "pt": "\"Hã?! O que é isso de repente, e por que uma lança?\""
+    },
+    {
+      "id": "1-1_0715_dream:159",
+      "kind": "dialogue",
+      "speaker": "Tsukasa",
+      "en": "\"If you talk about the king like that, you'll be put to death instantly for lese-majeste.\"",
+      "pt": "\"Se você falar sobre o rei assim, será executado imediatamente por lese-majesté.\""
+    },
+    {
+      "id": "1-1_0715_dream:160",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"What does that have to do with the King Game?\"",
+      "pt": "\"O que isso tem a ver com o Jogo do Rei?\""
+    },
+    {
+      "id": "1-1_0715_dream:161",
+      "kind": "dialogue",
+      "speaker": "Tsukasa",
+      "en": "\"What should I do with this foolish peasant, your majesty?\"",
+      "pt": "\"O que devo fazer com este camponês tolo, Vossa Majestade?\""
+    },
+    {
+      "id": "1-1_0715_dream:162",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"Let's see. Well, if she apologizes, I suppose I could deign to forgive her.\"",
+      "pt": "\"Vamos ver. Bem, se ela se disculpar, acho que eu poderia ter a gentileza de perdoá-la.\""
+    },
+    {
+      "id": "1-1_0715_dream:163",
+      "kind": "dialogue",
+      "speaker": "Tsukasa",
+      "en": "\"That's far too lenient, my lord!\"",
+      "pt": "\"Isso é muito indulgente demais, meu senhor!\""
+    },
+    {
+      "id": "1-1_0715_dream:164",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"Huh?\"",
+      "pt": "\"Hã?\""
+    },
+    {
+      "id": "1-1_0715_dream:165",
+      "kind": "dialogue",
+      "speaker": "Tsukasa",
+      "en": "\"You must be kingly and say, 'My word is law. My deeds are law. I shall not allow anyone in this world to defy me, even should I defy everyone in it.' Without that resolve, you won't be able to unite the Three Kingdoms.\"",
+      "pt": "\"Você deve ser rei e dizer: \"Minha palavra é lei. Meus atos são lei. Não permitirei que ninguém neste mundo me desafie, mesmo que eu desafie todos no mundo.\" Sem essa determinação, você não conseguirá unir os Três Reinos.\""
+    },
+    {
+      "id": "1-1_0715_dream:166",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"This isn't the Three Kingdoms Period, and besides, there are four of us.\"",
+      "pt": "\"Isto não é a Era dos Três Reinos, e além disso, somos quatro.\""
+    },
+    {
+      "id": "1-1_0715_dream:167",
+      "kind": "dialogue",
+      "speaker": "Tsukasa",
+      "en": "\"Stay your tongue!\"",
+      "pt": "\"Fica quiet!\""
+    },
+    {
+      "id": "1-1_0715_dream:168",
+      "kind": "dialogue",
+      "speaker": "Tsukasa",
+      "en": "\"With that attitude, you'll amount to nothing in the coming age.\"",
+      "pt": "\"Com essa atitude, você não passará de nada na era vindoura.\""
+    },
+    {
+      "id": "1-1_0715_dream:169",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Wh-What are you talking about?\"",
+      "pt": "\"D-Do que você está falando?\""
+    },
+    {
+      "id": "1-1_0715_dream:170",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"That's right. We don't know who's going to be the next king.\"",
+      "pt": "\"Isso mesmo. Nós não sabemos quem será o próximo rei.\""
+    },
+    {
+      "id": "1-1_0715_dream:171",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"N-Now that you mention it, I might not have another chance, and I can make Yuki do anything I want. Hehehe.\"",
+      "pt": "\"S-Se você mencionou isso, talvez eu não tenha outra chance, e posso fazer a Yuki fazer qualquer coisa que eu quiser. Hehehe.\""
+    },
+    {
+      "id": "1-1_0715_dream:172",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Th-That smile is kind of creepy, Kagami.\"",
+      "pt": "\"Esse sorriso é meio assustador, Kagami.\""
+    },
+    {
+      "id": "1-1_0715_dream:173",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Did she have some kind of grudge against me? I was kind of worried what she was going to make me do.",
+      "pt": "Ela tinha algum tipo de rancor contra mim? Eu estava meio preocupado com o que ela ia me fazer fazer."
+    },
+    {
+      "id": "1-1_0715_dream:174",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"Heheh. I hope you're ready.\"",
+      "pt": "\"Heheh. Espero que você esteja pronta.\""
+    },
+    {
+      "id": "1-1_0715_dream:175",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"A-Ahem. Well then, Yuki.\"",
+      "pt": "\"Ah-ah. Bem então, Yuki.\""
+    },
+    {
+      "id": "1-1_0715_dream:176",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"G-Give me a compliment.\"",
+      "pt": "\"Dá-me um elogio.\""
+    },
+    {
+      "id": "1-1_0715_dream:177",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Huh? What? That's all? That is a bit embarrassing, but...\"",
+      "pt": "\"Hã? O quê? Só isso? Isso é um pouco embaraçoso, mas...\""
+    },
+    {
+      "id": "1-1_0715_dream:178",
+      "kind": "dialogue",
+      "speaker": "Tsukasa",
+      "en": "\"She has proffered an armistice. She wishes to cease this bloodshed and live in peace. Can ye not even understand that much?\"",
+      "pt": "\"Ela ofereceu um cessar-fogo. Ela deseja pôr fim a este derramamento de sangue e viver em paz. Vocês não conseguem sequer entender isso, não é?\""
+    },
+    {
+      "id": "1-1_0715_dream:179",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"You can stop with the Three Kingdoms act. And that's not even really Three Kingdoms stuff. Those lines are actually all from Yokoyama *****teru's version.\"",
+      "pt": "\"Pode parar com essa atuação de Três Reinos. E isso nem é realmente coisa do Três Reinos. Aquelas falas são, na verdade, todas da versão de Yokoyama *****teru.\""
+    },
+    {
+      "id": "1-1_0715_dream:180",
+      "kind": "dialogue",
+      "speaker": "Tsukasa",
+      "en": "\"But still, you're always fighting with her. It wouldn't hurt to give her a compliment once in a while, would it?\"",
+      "pt": "\"Mas mesmo assim, você sempre está brigando com ela. Não faria mal dar um elogio para ela de vez em quando, não é?\""
+    },
+    {
+      "id": "1-1_0715_dream:181",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Hmm... Well, a compliment, you say?\"",
+      "pt": "\"Hmm... Bem, um elogio, você diz?\""
+    },
+    {
+      "id": "1-1_0715_dream:182",
+      "kind": "narration",
+      "speaker": null,
+      "en": "I looked straight at Kagami.",
+      "pt": "Olhei diretamente para Kagami."
+    },
+    {
+      "id": "1-1_0715_dream:183",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Hmm... A compliment, you say, but I don't really know what to compliment.\"",
+      "pt": "\"Hmm... Um elogio, você diz, mas eu realmente não sei o que elogiar.\""
+    },
+    {
+      "id": "1-1_0715_dream:184",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"Tsukasa, off with her head!\"",
+      "pt": "\"Tsukasa, saiba que a cabeça dela está na rua!\""
+    },
+    {
+      "id": "1-1_0715_dream:185",
+      "kind": "dialogue",
+      "speaker": "Tsukasa",
+      "en": "\"Abracadabra!\"",
+      "pt": "\"Abracadabra!\""
+    },
+    {
+      "id": "1-1_0715_dream:186",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Ts-Tsukasa!\"",
+      "pt": "\"Tsukasa!\""
+    },
+    {
+      "id": "1-1_0715_dream:187",
+      "kind": "dialogue",
+      "speaker": "Tsukasa",
+      "en": "\"No, your line is 'Guan Yu, how could you?'\"",
+      "pt": "\"Não, a sua frase é \"Guan Yu, como você pôde?\"\""
+    },
+    {
+      "id": "1-1_0715_dream:188",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"I get it, you like the Romance of the Three Kingdoms.\"",
+      "pt": "\"Entendi, você gosta da Romance dos Três Reis.\""
+    },
+    {
+      "id": "1-1_0715_dream:189",
+      "kind": "dialogue",
+      "speaker": "Tsukasa",
+      "en": "\"I love it. It's great, isn't it? If you say 'King Game,' that's the first thing that comes to mind, isn't it?\"",
+      "pt": "\"Eu adoro. É ótimo, não é? Se você disser \"Jogo do Rei\", essa é a primeira coisa que vem à mente, não é?\""
+    },
+    {
+      "id": "1-1_0715_dream:190",
+      "kind": "narration",
+      "speaker": null,
+      "en": "I was pretty sure that wasn't the first thing that would come to anyone's mind.",
+      "pt": "Eu tinha bastante certeza de que aquilo não era a primeira coisa que viria à cabeça de alguém."
+    },
+    {
+      "id": "1-1_0715_dream:191",
+      "kind": "dialogue",
+      "speaker": "Tsukasa",
+      "en": "\"Yuki, what's your OTP? It's gotta be Zhou Yu and Zhuge Liang. The Romance of the Three Kingdoms was the historical record of their blossoming love.\"",
+      "pt": "\"Yuki, qual é o seu OTP? Deve ser Zhou Yu e Zhuge Liang. A Romance of the Three Kingdoms era o registro histórico do amor florescente deles.\""
+    },
+    {
+      "id": "1-1_0715_dream:192",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Of course not. You can't just make up stories about people that actually existed.\"",
+      "pt": "\"Claro que não. Não dá para inventar histórias sobre pessoas que realmente existiram.\""
+    },
+    {
+      "id": "1-1_0715_dream:193",
+      "kind": "dialogue",
+      "speaker": "Tsukasa",
+      "en": "\"I'm not making it up. I mean, Fa-sama even said so.\"",
+      "pt": "\"Eu não estou inventando. Quer dizer, Fa-sama mesmo disse isso.\""
+    },
+    {
+      "id": "1-1_0715_dream:194",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"And who's Fa-sama?\"",
+      "pt": "\"E quem é Fa-sama?\""
+    },
+    {
+      "id": "1-1_0715_dream:195",
+      "kind": "dialogue",
+      "speaker": "Tsukasa",
+      "en": "\"Fa-sama is Fa-sama... hic.\"",
+      "pt": "\"Fa-sama é Fa-sama... hih.\""
+    },
+    {
+      "id": "1-1_0715_dream:196",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Hic?",
+      "pt": "Hic?"
+    },
+    {
+      "id": "1-1_0715_dream:197",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Huh?",
+      "pt": "Hã?"
+    },
+    {
+      "id": "1-1_0715_dream:198",
+      "kind": "narration",
+      "speaker": null,
+      "en": "I was wondering, but...",
+      "pt": "Eu estava me perguntando, mas..."
+    },
+    {
+      "id": "1-1_0715_dream:199",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Tsukasa, isn't your face a bit flushed?\"",
+      "pt": "\"Tsukasa, seu rosto não está um pouco vermelho?\""
+    },
+    {
+      "id": "1-1_0715_dream:200",
+      "kind": "dialogue",
+      "speaker": "Tsukasa",
+      "en": "\"I'm fine. I can hold my drink.\"",
+      "pt": "\"Estou bem. Consigo segurar minha bebida.\""
+    },
+    {
+      "id": "1-1_0715_dream:201",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Hold her drink?",
+      "pt": "Segurar a bebida dela?"
+    },
+    {
+      "id": "1-1_0715_dream:202",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Wait! She couldn't be...",
+      "pt": "Espera! Ela não poderia ser..."
+    },
+    {
+      "id": "1-1_0715_dream:203",
+      "kind": "narration",
+      "speaker": null,
+      "en": "I checked my drink.",
+      "pt": "Eu verifiquei minha bebida."
+    },
+    {
+      "id": "1-1_0715_dream:204",
+      "kind": "narration",
+      "speaker": null,
+      "en": "And...",
+      "pt": "E então..."
+    },
+    {
+      "id": "1-1_0715_dream:205",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"This is alcohol, isn't it?!\"",
+      "pt": "\"Isso é álcool, não é?!\""
+    },
+    {
+      "id": "1-1_0715_dream:206",
+      "kind": "dialogue",
+      "speaker": "Tsukasa",
+      "en": "\"Hehehe. You need beer to play the King Game.\"",
+      "pt": "\"Hehehe. Você precisa de cerveja para jogar o Jogo do Rei.\""
+    },
+    {
+      "id": "1-1_0715_dream:207",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"Well then...\"",
+      "pt": "\"Bem então...\""
+    },
+    {
+      "id": "1-1_0715_dream:208",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Kagami stood in front of me. Her cheeks were flushed as well.",
+      "pt": "Kagami ficou em frente a mim. Suas bochechas também estavam vermelhas."
+    },
+    {
+      "id": "1-1_0715_dream:209",
+      "kind": "narration",
+      "speaker": null,
+      "en": "When I looked her in the eyes, her gaze was unsteady.",
+      "pt": "Quando olhei nos olhos dela, seu olhar estava instável."
+    },
+    {
+      "id": "1-1_0715_dream:210",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Wait, why do you have a knife? W-Wait a second!\"",
+      "pt": "\"Espera, por que você tem uma faca? P-Pera um segundo!\""
+    },
+    {
+      "id": "1-1_0715_dream:211",
+      "kind": "dialogue",
+      "speaker": "Tsukasa",
+      "en": "\"Go ahead and say it.\"",
+      "pt": "\"Vá em frente e diga.\""
+    },
+    {
+      "id": "1-1_0715_dream:212",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Urgh.\"",
+      "pt": "\"Urgh.\""
+    },
+    {
+      "id": "1-1_0715_dream:213",
+      "kind": "dialogue",
+      "speaker": "Tsukasa",
+      "en": "\"What do you mean, 'urgh'?\"",
+      "pt": "\"Como assim, \"urgh\"?\""
+    },
+    {
+      "id": "1-1_0715_dream:214",
+      "kind": "narration",
+      "speaker": null,
+      "en": "I don't know what's going on, but these two are definitely a bit tipsy. Um, maybe I should try not to upset them too much.",
+      "pt": "Não sei o que está acontecendo, mas esses dois certamente estão um pouco embriagados. Hm, talvez eu devesse tentar não irritá-los demais."
+    },
+    {
+      "id": "1-1_0715_dream:215",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"O-Okay...\"",
+      "pt": "\"O-Okay...\""
+    },
+    {
+      "id": "1-1_0715_dream:216",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Um, let's see. Um...\"",
+      "pt": "\"Hm, vamos ver. Hm...\""
+    },
+    {
+      "id": "1-1_0715_dream:217",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Well, well, well... You see, hmm... Well...\"",
+      "pt": "\"Bem, bem, bem... Veja só, hmm... Bem...\""
+    },
+    {
+      "id": "1-1_0715_dream:218",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"Why the hesitation? Is it so hard to think of anything to compliment about me on?\"",
+      "pt": "\"Por que hesitação? É tão difícil pensar em algo para elogiar sobre mim?\""
+    },
+    {
+      "id": "1-1_0715_dream:219",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"She's starting to get on my nerves. Tsukasa, maybe we really should take off her head.\"",
+      "pt": "\"Ela tá começando a me irritar. Tsukasa, talvez a gente realmente deva tirar a cabeça dela.\""
+    },
+    {
+      "id": "1-1_0715_dream:220",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Oh, I'm joking. That was a joke. I'll say one, right now, yeah.\"",
+      "pt": "\"Ah, estou brincando. Isso foi uma piada. Vou dizer uma agora, sim.\""
+    },
+    {
+      "id": "1-1_0715_dream:221",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Um... yeah, um... Well, you see... Uhhhh... Um, that, that thing, uh... Right, like, uh...\"",
+      "pt": "\"Um... sim, um... Bem, vê... Uhhhh... Um, aquela, aquela coisa, huh... Certo, tipo, huh...\""
+    },
+    {
+      "id": "1-1_0715_dream:222",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"Tsukasa, could you hold her down? I don't think I'll be able to get all the way through with one swing.\"",
+      "pt": "\"Tsukasa, você pode segurá-la para baixo? Acho que não vou conseguir passar até o fim com só um golpe.\""
+    },
+    {
+      "id": "1-1_0715_dream:223",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"I-I think you're cute, Kagami. You have a nice figure, you stay in shape, and you're really smart, yeah!\"",
+      "pt": "\"Eu-acho que você é fofa, Kagami. Você tem uma boa forma, mantém-se em forma e é muito inteligente, sim!\""
+    },
+    {
+      "id": "1-1_0715_dream:224",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"...\"",
+      "pt": "\"...\""
+    },
+    {
+      "id": "1-1_0715_dream:225",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Huh? Huh? Wh-Why are you glaring at me? I complimented you, didn't I?\"",
+      "pt": "\"Hã? Hã? Por-Por que você está me encarando assim? Eu te elogiei, não foi?\""
+    },
+    {
+      "id": "1-1_0715_dream:226",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"No, for some reason, hearing you say that bugs me. It's like you didn't really mean it.\"",
+      "pt": "\"Não, por algum motivo, ouvir você falar isso me incomoda. É como se você não tivesse realmente querido dizer aquilo.\""
+    },
+    {
+      "id": "1-1_0715_dream:227",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Wh-What do you want me to say, then?\"",
+      "pt": "\"Quê—O que você quer que eu diga, então?\""
+    },
+    {
+      "id": "1-1_0715_dream:228",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"This isn't how the King Game should work. You have to say a number before giving a command.\"",
+      "pt": "\"Não é assim que o Jogo do Rei deveria funcionar. Você precisa dizer um número antes de dar uma ordem.\""
+    },
+    {
+      "id": "1-1_0715_dream:229",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"I-I guess so... I guess that is what the rules were. Well then, number one, do twenty sit-ups.\"",
+      "pt": "\"Eu-acho que sim... Acho que é isso que as regras eram. Bem então, número um, faça vinte abdominais.\""
+    },
+    {
+      "id": "1-1_0715_dream:230",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"Ooh... Looks like I dug my own grave.\"",
+      "pt": "\"Oh... Parece que eu cavo meu próprio túmulo.\""
+    },
+    {
+      "id": "1-1_0715_dream:231",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Huh? Takashima-san, you're number one?\"",
+      "pt": "\"Hã? Takashima-san, você é o número um?\""
+    },
+    {
+      "id": "1-1_0715_dream:232",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"Yes, unfortunately.\"",
+      "pt": "\"Sim, infelizmente.\""
+    },
+    {
+      "id": "1-1_0715_dream:233",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"I'm not very strong, but if it's the king's order, I guess I have to.\"",
+      "pt": "\"Não sou muito forte, mas se for ordem do rei, acho que tenho que fazer isso.\""
+    },
+    {
+      "id": "1-1_0715_dream:234",
+      "kind": "narration",
+      "speaker": null,
+      "en": "She laid on the ground and started doing sit-ups.",
+      "pt": "Ela deitou-se no chão e começou a fazer abdominales."
+    },
+    {
+      "id": "1-1_0715_dream:235",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"Hmm... ah... One... haa... Two.\"",
+      "pt": "\"Hmm... ah... Um... haa... Dois.\""
+    },
+    {
+      "id": "1-1_0715_dream:236",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Her movements put pressure on her chest, emphasizing her plentiful bust.",
+      "pt": "Seus movimentos pressionavam seu peito, destacando seu seio farto."
+    },
+    {
+      "id": "1-1_0715_dream:237",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"Mm... haaa... Th... ree.\"",
+      "pt": "\"Mm... haaa... Th... ree.\""
+    },
+    {
+      "id": "1-1_0715_dream:238",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Her breath was ragged. As she'd said, she wasn't very strong.",
+      "pt": "A respiração dela era ofegante. Como ela havia dito, ela não era muito forte."
+    },
+    {
+      "id": "1-1_0715_dream:239",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Could she really do twenty of them?",
+      "pt": "Ela realmente conseguiria fazer vinte delas?"
+    },
+    {
+      "id": "1-1_0715_dream:240",
+      "kind": "narration",
+      "speaker": null,
+      "en": "And...",
+      "pt": "E então..."
+    },
+    {
+      "id": "1-1_0715_dream:241",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"Haa, hhmm... Four.\"",
+      "pt": "\"Hã, hmm... Quatro.\""
+    },
+    {
+      "id": "1-1_0715_dream:242",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Her breasts were jiggling...",
+      "pt": "Seus seios estavam balançando..."
+    },
+    {
+      "id": "1-1_0715_dream:243",
+      "kind": "narration",
+      "speaker": null,
+      "en": "She really is well endowed, isn't she?",
+      "pt": "Ela realmente tem um corpo bem proporcionado, não é?"
+    },
+    {
+      "id": "1-1_0715_dream:244",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"D-Don't worry about me. Go ahead and start the next round. I'll take the one that's left over.\"",
+      "pt": "\"Não se preocupe comigo. Vá em frente e inicie a próxima rodada. Eu pego o que sobra.\""
+    },
+    {
+      "id": "1-1_0715_dream:245",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"Maybe we could lower the number?\"",
+      "pt": "\"Talvez a gente pudesse diminuir o número?\""
+    },
+    {
+      "id": "1-1_0715_dream:246",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"No. We have to play by the rules.\"",
+      "pt": "\"Não. Temos que jogar de acordo com as regras.\""
+    },
+    {
+      "id": "1-1_0715_dream:247",
+      "kind": "dialogue",
+      "speaker": "Tsukasa",
+      "en": "\"Takashima-san, don't push yourself too hard.\"",
+      "pt": "\"Takashima-san, não se esforce demais.\""
+    },
+    {
+      "id": "1-1_0715_dream:248",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"Thank you.\"",
+      "pt": "\"Obrigada.\""
+    },
+    {
+      "id": "1-1_0715_dream:249",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Uh, well then...\"",
+      "pt": "\"Hã, bem então...\""
+    },
+    {
+      "id": "1-1_0715_dream:250",
+      "kind": "narration",
+      "speaker": null,
+      "en": "We mixed up the lots again.",
+      "pt": "Reunimos os sorteios de novo."
+    },
+    {
+      "id": "1-1_0715_dream:251",
+      "kind": "dialogue",
+      "speaker": "Everyone",
+      "en": "\"Who is the K-I-N-G?\"",
+      "pt": "\"Quem é o REI?\""
+    },
+    {
+      "id": "1-1_0715_dream:252",
+      "kind": "narration",
+      "speaker": null,
+      "en": "We all drew our lots.",
+      "pt": "Todos nós sorteamos nossas sortes."
+    },
+    {
+      "id": "1-1_0715_dream:253",
+      "kind": "dialogue",
+      "speaker": "Tsukasa",
+      "en": "\"Ah! I'm the king!\"",
+      "pt": "\"Ah! Eu sou o rei!\""
+    },
+    {
+      "id": "1-1_0715_dream:254",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"Tsukasa's the king.\"",
+      "pt": "\"Tsukasa é o rei.\""
+    },
+    {
+      "id": "1-1_0715_dream:255",
+      "kind": "dialogue",
+      "speaker": "Tsukasa",
+      "en": "\"At ease, my subjects.\"",
+      "pt": "\"Senta-se, meus súditos.\""
+    },
+    {
+      "id": "1-1_0715_dream:256",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"What order do you give, and to whom, your majesty?\"",
+      "pt": "\"Qual ordem você dá, e a quem, majestade?\""
+    },
+    {
+      "id": "1-1_0715_dream:257",
+      "kind": "dialogue",
+      "speaker": "Tsukasa",
+      "en": "\"First, deploy the troops along the southern shore. Next, feign concession so you can approach, and then have Huang Gai torch Cao Cao's ships.\"",
+      "pt": "\"Primeiro, desloque as tropas ao longo da costa sul. Depois, finja uma rendição para poder se aproximar, e então faça Huang Gai incendiar os navios de Cao Cao.\""
+    },
+    {
+      "id": "1-1_0715_dream:258",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Three Kingdoms again!\"",
+      "pt": "\"Os Três Reinos de novo!\""
+    },
+    {
+      "id": "1-1_0715_dream:259",
+      "kind": "dialogue",
+      "speaker": "Tsukasa",
+      "en": "\"Onee-chan, to the guillotine with her!\"",
+      "pt": "\"Onee-chan, vá com ela para a guilhotina!\""
+    },
+    {
+      "id": "1-1_0715_dream:260",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Again with the guillotine?!\"",
+      "pt": "\"De novo com a guilhotina?!\""
+    },
+    {
+      "id": "1-1_0715_dream:261",
+      "kind": "dialogue",
+      "speaker": "Tsukasa",
+      "en": "\"Come on, Yuki. That was an official decree of the Wu clan. Don't ruin the mood.\"",
+      "pt": "\"Vamos, Yuki. Isso foi um decreto oficial do clã Wu. Não estrague a atmosfera.\""
+    },
+    {
+      "id": "1-1_0715_dream:262",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"I'm pretty sure that was actually Zhou Yu. And he wasn't a king.\"",
+      "pt": "\"Tenho certeza de que na verdade foi Zhou Yu. E ele não era um rei.\""
+    },
+    {
+      "id": "1-1_0715_dream:263",
+      "kind": "dialogue",
+      "speaker": "Tsukasa",
+      "en": "\"I love Zhou Yu!\"",
+      "pt": "\"Eu amo Zhou Yu!\""
+    },
+    {
+      "id": "1-1_0715_dream:264",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Tsukasa's face was pure red, but she looked like she was having fun.",
+      "pt": "O rosto de Tsukasa estava completamente vermelho, mas parecia estar se divertindo."
+    },
+    {
+      "id": "1-1_0715_dream:265",
+      "kind": "narration",
+      "speaker": null,
+      "en": "I had to wonder if she should be drinking.",
+      "pt": "Eu tive que me perguntar se ela deveria estar bebendo."
+    },
+    {
+      "id": "1-1_0715_dream:266",
+      "kind": "dialogue",
+      "speaker": "Tsukasa",
+      "en": "\"Oh, well... Let's see... Number two, twenty push-ups!\"",
+      "pt": "\"Ah, bem... Vamos ver... Número dois: vinte flexões!\""
+    },
+    {
+      "id": "1-1_0715_dream:267",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"Two more... Haa, ha... Nineteen!\"",
+      "pt": "\"Mais dois... Haa, ha... Dezenove!\""
+    },
+    {
+      "id": "1-1_0715_dream:268",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"You can do it, Takashima-san. One more!\"",
+      "pt": "\"Você consegue, Takashima-san. Mais um!\""
+    },
+    {
+      "id": "1-1_0715_dream:269",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"Haa... Hmmhaa, Twenty.\"",
+      "pt": "\"Haa... Hmmhaa, Vinte.\""
+    },
+    {
+      "id": "1-1_0715_dream:270",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Good work!\"",
+      "pt": "\"Bom trabalho!\""
+    },
+    {
+      "id": "1-1_0715_dream:271",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"Haa, haa... Thank you. Well then, my number is...\"",
+      "pt": "\"Haa, haa... Obrigada. Bem então, o meu número é...\""
+    },
+    {
+      "id": "1-1_0715_dream:272",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Takashima flipped over her own lot.",
+      "pt": "Takashima virou seu próprio lote."
+    },
+    {
+      "id": "1-1_0715_dream:273",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Aah...\"",
+      "pt": "\"Aah...\""
+    },
+    {
+      "id": "1-1_0715_dream:274",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"Ugh...\"",
+      "pt": "\"Ugh...\""
+    },
+    {
+      "id": "1-1_0715_dream:275",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"My condolences.\"",
+      "pt": "\"Meus sentimentos.\""
+    },
+    {
+      "id": "1-1_0715_dream:276",
+      "kind": "dialogue",
+      "speaker": "Tsukasa",
+      "en": "\"Ahaha. Maybe I should change the order.\"",
+      "pt": "\"Ahaa. Talvez eu deva trocar a ordem.\""
+    },
+    {
+      "id": "1-1_0715_dream:277",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"No. Then we couldn't call it the King Game. It's called the King Game because we have to obey the order no matter what it might be.\"",
+      "pt": "\"Não. Então não poderíamos chamar isso de Jogo do Rei. É chamado Jogo do Rei porque temos que obedecer à ordem, não importa qual ela seja.\""
+    },
+    {
+      "id": "1-1_0715_dream:278",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"So I'll do the pushups... One.\"",
+      "pt": "\"Então vou fazer os flexões... Um.\""
+    },
+    {
+      "id": "1-1_0715_dream:279",
+      "kind": "dialogue",
+      "speaker": "Tsukasa",
+      "en": "\"Let's at least change the number.\"",
+      "pt": "\"Vamos pelo menos mudar o número.\""
+    },
+    {
+      "id": "1-1_0715_dream:280",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"No. The rules are absolute. We can't change them now. Please, keep playing.\"",
+      "pt": "\"Não. As regras são absolutas. Não podemos mudá-las agora. Por favor, continue jogando.\""
+    },
+    {
+      "id": "1-1_0715_dream:281",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"All right. Then...\"",
+      "pt": "\"Tudo bem. Então...\""
+    },
+    {
+      "id": "1-1_0715_dream:282",
+      "kind": "narration",
+      "speaker": null,
+      "en": "We mixed up the lots again.",
+      "pt": "Reunimos os lotes de novo."
+    },
+    {
+      "id": "1-1_0715_dream:283",
+      "kind": "dialogue",
+      "speaker": "Everyone",
+      "en": "\"Who is the K-I-N-G?\"",
+      "pt": "\"Quem é o K-I-N-G?\""
+    },
+    {
+      "id": "1-1_0715_dream:284",
+      "kind": "narration",
+      "speaker": null,
+      "en": "We each picked our lots.",
+      "pt": "Cada um escolheu o seu número."
+    },
+    {
+      "id": "1-1_0715_dream:285",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"Ah...\"",
+      "pt": "\"Ah...\""
+    },
+    {
+      "id": "1-1_0715_dream:286",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"N-No way.\"",
+      "pt": "\"D-De jeito nenhum.\""
+    },
+    {
+      "id": "1-1_0715_dream:287",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"Exactly. I was waiting for this.\"",
+      "pt": "\"Exatamente. Eu estava esperando por isso.\""
+    },
+    {
+      "id": "1-1_0715_dream:288",
+      "kind": "dialogue",
+      "speaker": "Tsukasa",
+      "en": "\"Takashima-san is the king?\"",
+      "pt": "\"Takashima-san é o rei?\""
+    },
+    {
+      "id": "1-1_0715_dream:289",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"I am the god of the New World Order! Mmph, four.\"",
+      "pt": "\"Eu sou o deus da Nova Ordem Mundial! Mmph, quatro.\""
+    },
+    {
+      "id": "1-1_0715_dream:290",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"You're not a god. And you should finish your push-ups before declaring a new world order.\"",
+      "pt": "\"Você não é um deus. E você deveria terminar os flexões antes de declarar uma nova ordem mundial.\""
+    },
+    {
+      "id": "1-1_0715_dream:291",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"I'll be finished in just a moment...\"",
+      "pt": "\"Eu vou terminar em um instante...\""
+    },
+    {
+      "id": "1-1_0715_dream:292",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"Haa, haa, haa...\"",
+      "pt": "\"Haa, haa, haa...\""
+    },
+    {
+      "id": "1-1_0715_dream:293",
+      "kind": "dialogue",
+      "speaker": "Tsukasa",
+      "en": "\"U-Um, Takashima-san, are you okay?\"",
+      "pt": "\"Hã... Takashima-san, você está bem?\""
+    },
+    {
+      "id": "1-1_0715_dream:294",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"D-Don't worry about me. I have carried out your orders... Haa, haa...\"",
+      "pt": "\"Não se preocupe comigo. Eu executei as suas ordens... Haa, haa...\""
+    },
+    {
+      "id": "1-1_0715_dream:295",
+      "kind": "narration",
+      "speaker": null,
+      "en": "It must have been pretty tough doing all those sit-ups and push-ups, especially considering the effects of the alcohol. We waited a while for her to get her breath back.",
+      "pt": "Deve ter sido bem difícil fazer todas aquelas abdominais e flexões, especialmente considerando os efeitos do álcool. Esperamos um pouco para que ela recuperasse o fôlego."
+    },
+    {
+      "id": "1-1_0715_dream:296",
+      "kind": "narration",
+      "speaker": null,
+      "en": "When she got her breath back, her eyes still looked a bit glazed.",
+      "pt": "Quando ela recuperou o fôlego, seus olhos ainda pareciam um pouco embaçados."
+    },
+    {
+      "id": "1-1_0715_dream:297",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"Let's see... Number three!\"",
+      "pt": "\"Vamos ver... Número três!\""
+    },
+    {
+      "id": "1-1_0715_dream:298",
+      "kind": "narration",
+      "speaker": null,
+      "en": "She yelled that and looked at our faces. Apparently, her strategy was to guess whose number she had called based on our reactions.",
+      "pt": "Ela gritou isso e olhou para os nossos rostos. Aparentemente, sua estratégia era adivinhar de quem ela havia chamado o número com base nas nossas reações."
+    },
+    {
+      "id": "1-1_0715_dream:299",
+      "kind": "narration",
+      "speaker": null,
+      "en": "But no one would fall for...",
+      "pt": "Mas ninguém ia cair em..."
+    },
+    {
+      "id": "1-1_0715_dream:300",
+      "kind": "dialogue",
+      "speaker": "Tsukasa",
+      "en": "\"Wha-Wha-Whaa...\"",
+      "pt": "\"Quê-Quê-Quaaa...\""
+    },
+    {
+      "id": "1-1_0715_dream:301",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"Oh, it's Tsukasa-san?\"",
+      "pt": "\"Ah, é a Tsukasa-san?\""
+    },
+    {
+      "id": "1-1_0715_dream:302",
+      "kind": "dialogue",
+      "speaker": "Tsukasa",
+      "en": "\"Yes... I'm number three.\"",
+      "pt": "\"Sim... Eu sou o número três.\""
+    },
+    {
+      "id": "1-1_0715_dream:303",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"You were kind to me, so... hic.\"",
+      "pt": "\"Você foi gentil comigo, então... hih.\""
+    },
+    {
+      "id": "1-1_0715_dream:304",
+      "kind": "dialogue",
+      "speaker": "Tsukasa",
+      "en": "\"Ahahaha...\"",
+      "pt": "\"Ahaaha...\""
+    },
+    {
+      "id": "1-1_0715_dream:305",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"I'll let you off easy. Get naked.\"",
+      "pt": "\"Vou deixar você sair com facilidade. Tire a roupa.\""
+    },
+    {
+      "id": "1-1_0715_dream:306",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Huh?!\"",
+      "pt": "\"Hã?!\""
+    },
+    {
+      "id": "1-1_0715_dream:307",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"Guh?!\"",
+      "pt": "\"Guh?!\""
+    },
+    {
+      "id": "1-1_0715_dream:308",
+      "kind": "dialogue",
+      "speaker": "Tsukasa",
+      "en": "\"Uwaaah!\"",
+      "pt": "\"Uwaaah!\""
+    },
+    {
+      "id": "1-1_0715_dream:309",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Th-That was a really rough one.",
+      "pt": "Is-sim foi realmente difícil."
+    },
+    {
+      "id": "1-1_0715_dream:310",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Wasn't that the kind of order that usually happened in the last stages of the game?",
+      "pt": "Não era esse o tipo de ordem que normalmente acontecia nas fases finais do jogo?"
+    },
+    {
+      "id": "1-1_0715_dream:311",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Though it probably did seem like the last stage to her after she drank that much and we made her do all those exercises.",
+      "pt": "Mas provavelmente pareceu mesmo o último estágio para ela depois de beber tanto e nós fizemos ela fazer todas aquelas exercícios."
+    },
+    {
+      "id": "1-1_0715_dream:312",
+      "kind": "narration",
+      "speaker": null,
+      "en": "But still, why naked?",
+      "pt": "Mas ainda assim, por que nu?"
+    },
+    {
+      "id": "1-1_0715_dream:313",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"Hic... Um, can't you do it? It's fine if you can't do it... It's just a game, after all... Hehe.\"",
+      "pt": "\"Hic... Hm, você não consegue fazer isso? Tudo bem se você não conseguir... Afinal, é só um jogo... Hehe.\""
+    },
+    {
+      "id": "1-1_0715_dream:314",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Hey, you were the one that insisted we had to follow the orders no matter what!",
+      "pt": "Ei, foi você quem insistiu que tivéssemos de seguir as ordens, não importasse nada!"
+    },
+    {
+      "id": "1-1_0715_dream:315",
+      "kind": "dialogue",
+      "speaker": "Tsukasa",
+      "en": "\"O-Of course I can do it!\"",
+      "pt": "\"O-Claro que eu consigo fazer isso!\""
+    },
+    {
+      "id": "1-1_0715_dream:316",
+      "kind": "dialogue",
+      "speaker": "Tsukasa",
+      "en": "\"As a general, it's my duty to live on and become the next king, even if it means bearing this shame!\"",
+      "pt": "\"De modo geral, é meu dever continuar vivendo e me tornar o próximo rei, mesmo que isso signifique carregar essa vergonha!\""
+    },
+    {
+      "id": "1-1_0715_dream:317",
+      "kind": "narration",
+      "speaker": null,
+      "en": "What was she even talking about?",
+      "pt": "O que ela estava falando mesmo?"
+    },
+    {
+      "id": "1-1_0715_dream:318",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"U-Um, Tsukasa...\"",
+      "pt": "\"Hã, Tsukasa...\""
+    },
+    {
+      "id": "1-1_0715_dream:319",
+      "kind": "dialogue",
+      "speaker": "Tsukasa",
+      "en": "\"B-Besides, w-we're all girls! There's nothing to be embarrassed about!\"",
+      "pt": "\"B-Além disso, nós somos todas meninas! Não há nada com que se envergonhar!\""
+    },
+    {
+      "id": "1-1_0715_dream:320",
+      "kind": "dialogue",
+      "speaker": "Tsukasa",
+      "en": "\"But when I'm crowned as king, I'll make you do something even worse!\"",
+      "pt": "\"Mas quando eu me coroar rei, vou fazer você fazer algo ainda pior!\""
+    },
+    {
+      "id": "1-1_0715_dream:321",
+      "kind": "narration",
+      "speaker": null,
+      "en": "The King Game was pointlessly escalating. I wondered if Tsukasa was serious about that.",
+      "pt": "O Jogo do Rei estava se intensificando sem sentido. Eu me perguntei se Tsukasa estava falando sério sobre isso."
+    },
+    {
+      "id": "1-1_0715_dream:322",
+      "kind": "dialogue",
+      "speaker": "Tsukasa",
+      "en": "\"Th-There, I did it.\"",
+      "pt": "\"E-Eu consegui.\""
+    },
+    {
+      "id": "1-1_0715_dream:323",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"Uh, maybe we should use the three second rule, or something like that?\"",
+      "pt": "\"Hã, talvez devêssemos usar a regra dos três segundos, ou algo assim?\""
+    },
+    {
+      "id": "1-1_0715_dream:324",
+      "kind": "dialogue",
+      "speaker": "Tsukasa",
+      "en": "\"I-I don't need that. Come on, start the next round.\"",
+      "pt": "\"Eu—eu não preciso disso. Vamos lá, comece a próxima rodada.\""
+    },
+    {
+      "id": "1-1_0715_dream:325",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Tsukasa's face was red and streaked with tears. If it was that embarrassing, she didn't have to go that far. Takashima-san even said she didn't have to do it.",
+      "pt": "O rosto de Tsukasa estava vermelho e manchado de lágrimas. Se fosse tão envergonhante assim, ela não precisava ir até esse ponto. Takashima-san até disse que ela não precisava fazer aquilo."
+    },
+    {
+      "id": "1-1_0715_dream:326",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Um, Tsukasa...\"",
+      "pt": "\"Hm, Tsukasa...\""
+    },
+    {
+      "id": "1-1_0715_dream:327",
+      "kind": "dialogue",
+      "speaker": "Tsukasa",
+      "en": "\"I-I'm not embarrassed! Start the next round!\"",
+      "pt": "\"Eu—eu não estou envergonhada! Comece o próximo round!\""
+    },
+    {
+      "id": "1-1_0715_dream:328",
+      "kind": "narration",
+      "speaker": null,
+      "en": "It was true that we were all the same sex, and we wouldn't care if we were at a bath house or someplace where we were all naked. It just felt weird because we were in the living room and she was the only one naked.",
+      "pt": "Era verdade que éramos do mesmo sexo, e não nos importaria se estivéssemos em um banho público ou em algum lugar onde todos estivéssemos nus. Só parecia estranho porque estávamos no salão de estar e ela era a única nua."
+    },
+    {
+      "id": "1-1_0715_dream:329",
+      "kind": "narration",
+      "speaker": null,
+      "en": "And it didn't help that Tsukasa herself was so clearly embarrassed. It was kind of making the rest of us feel embarrassed too.",
+      "pt": "E não ajudava que a própria Tsukasa estivesse claramente envergonhada. Isso, de certa forma, fazia com que o resto de nós também nos sentíssemos envergonhados."
+    },
+    {
+      "id": "1-1_0715_dream:330",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Tsukasa's face was so red that it seemed like steam was about to billow out of her ears. She was huddled on the floor, trying to hide her shame.",
+      "pt": "O rosto de Tsukasa estava tão vermelho que parecia que vapor estava prestes a se levantar das suas orelhas. Ela estava encolhida no chão, tentando esconder sua vergonha."
+    },
+    {
+      "id": "1-1_0715_dream:331",
+      "kind": "narration",
+      "speaker": null,
+      "en": "We mixed up the lots again.",
+      "pt": "Reabrimos os lotes de novo."
+    },
+    {
+      "id": "1-1_0715_dream:332",
+      "kind": "dialogue",
+      "speaker": "Everyone",
+      "en": "\"Who is the K-I-N-G?\"",
+      "pt": "\"Quem é o REI?\""
+    },
+    {
+      "id": "1-1_0715_dream:333",
+      "kind": "dialogue",
+      "speaker": "Tsukasa",
+      "en": "\"Uwooah, I got it! I'm the king!\"",
+      "pt": "\"Uau, entendi! Eu sou o rei!\""
+    },
+    {
+      "id": "1-1_0715_dream:334",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Th-That's amazing. I guess your tenacity paid off.\"",
+      "pt": "\"Is-são incríveis. Acho que sua tenacidade deu resultado.\""
+    },
+    {
+      "id": "1-1_0715_dream:335",
+      "kind": "dialogue",
+      "speaker": "Tsukasa",
+      "en": "\"Hehehe... Now it's my turn.\"",
+      "pt": "\"Hehehe... Agora é a minha vez.\""
+    },
+    {
+      "id": "1-1_0715_dream:336",
+      "kind": "dialogue",
+      "speaker": "Tsukasa",
+      "en": "\"Number two!\"",
+      "pt": "\"Número dois!\""
+    },
+    {
+      "id": "1-1_0715_dream:337",
+      "kind": "narration",
+      "speaker": null,
+      "en": "King Tsukasa yelled out a number and looked at our faces... No one fell for it.",
+      "pt": "O Rei Tsukasa gritou um número e olhou para os nossos rostos... Ninguém se deixou enganar."
+    },
+    {
+      "id": "1-1_0715_dream:338",
+      "kind": "dialogue",
+      "speaker": "Tsukasa",
+      "en": "\"Hmm? Why are you looking away, Takashima-san?\"",
+      "pt": "\"Hmm? Por que você está olhando para o lado, Takashima-san?\""
+    },
+    {
+      "id": "1-1_0715_dream:339",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"B-Because...\"",
+      "pt": "\"Porque...\""
+    },
+    {
+      "id": "1-1_0715_dream:340",
+      "kind": "dialogue",
+      "speaker": "Tsukasa",
+      "en": "\"Number two, take off all your clothes!\"",
+      "pt": "\"Número dois, tire todas as suas roupas!\""
+    },
+    {
+      "id": "1-1_0715_dream:341",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"Heheheh...\"",
+      "pt": "\"Heheheh...\""
+    },
+    {
+      "id": "1-1_0715_dream:342",
+      "kind": "dialogue",
+      "speaker": "Tsukasa",
+      "en": "\"Huh?\"",
+      "pt": "\"Hã?\""
+    },
+    {
+      "id": "1-1_0715_dream:343",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"Number two... is me, Tsukasa.\"",
+      "pt": "\"Número dois... sou eu, Tsukasa.\""
+    },
+    {
+      "id": "1-1_0715_dream:344",
+      "kind": "dialogue",
+      "speaker": "Tsukasa",
+      "en": "\"One of Zhuge Liang's traps!\"",
+      "pt": "\"Uma das armadilhas de Zhuge Liang!\""
+    },
+    {
+      "id": "1-1_0715_dream:345",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"No, that trap was obvious.\"",
+      "pt": "\"Não, aquela armadilha era óbvia.\""
+    },
+    {
+      "id": "1-1_0715_dream:346",
+      "kind": "dialogue",
+      "speaker": "Tsukasa",
+      "en": "\"After that, off with Yuki's head.\"",
+      "pt": "\"Depois disso, corte a cabeça de Yuki.\""
+    },
+    {
+      "id": "1-1_0715_dream:347",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"That has nothing to do with the King Game!\"",
+      "pt": "\"Isso não tem nada a ver com o Jogo do Rei!\""
+    },
+    {
+      "id": "1-1_0715_dream:348",
+      "kind": "dialogue",
+      "speaker": "Tsukasa",
+      "en": "\"Um, Onee-chan...\"",
+      "pt": "\"Hm, Onee-chan...\""
+    },
+    {
+      "id": "1-1_0715_dream:349",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"Ugh... Whatever, we won't be able to get revenge if we change the rules now.\"",
+      "pt": "\"Ugh... Tanto faz, não vamos conseguir nos vingar se mudarmos as regras agora.\""
+    },
+    {
+      "id": "1-1_0715_dream:350",
+      "kind": "dialogue",
+      "speaker": "Tsukasa",
+      "en": "\"Onee-chan...\"",
+      "pt": "\"Onee-chan...\""
+    },
+    {
+      "id": "1-1_0715_dream:351",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"I won't let you off with just stripping. We'll show you the power of the twins working together.\"",
+      "pt": "\"Eu não vou deixar você sair por só tirar a roupa. Vamos mostrar a força dos gêmeos quando trabalham juntos.\""
+    },
+    {
+      "id": "1-1_0715_dream:352",
+      "kind": "narration",
+      "speaker": null,
+      "en": "But you two weren't working together at all. That's why you fell into that trap.",
+      "pt": "Mas vocês dois não estavam trabalhando juntos de jeito nenhum. É por isso que caíram naquela armadilha."
+    },
+    {
+      "id": "1-1_0715_dream:353",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"We can stop now if you want. Hic.\"",
+      "pt": "\"Se quiser, podemos parar agora. Hic.\""
+    },
+    {
+      "id": "1-1_0715_dream:354",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"I won't let you get away with humiliating Tsukasa!\"",
+      "pt": "\"Eu não vou deixar você se safar humilhando Tsukasa!\""
+    },
+    {
+      "id": "1-1_0715_dream:355",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"Ooh...\"",
+      "pt": "\"Oh...\""
+    },
+    {
+      "id": "1-1_0715_dream:356",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Jeez... Those three really weren't thinking straight. The alcohol probably had something to do with it, but really, it was the game that was making them act like that.",
+      "pt": "Caramba... Aqueles três realmente não estavam pensando direito. O álcool provavelmente teve algo a ver com isso, mas, na verdade, foi o jogo que os fazia agir assim."
+    },
+    {
+      "id": "1-1_0715_dream:357",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"I-I did it...\"",
+      "pt": "\"Eu... eu consegui...\""
+    },
+    {
+      "id": "1-1_0715_dream:358",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"I'll let you two off with the three second rule. You don't have to be stubborn.\"",
+      "pt": "\"Vou deixar vocês dois em paz com a regra dos três segundos. Não precisam ser teimosos.\""
+    },
+    {
+      "id": "1-1_0715_dream:359",
+      "kind": "dialogue",
+      "speaker": "Kagami+Tsukasa",
+      "en": "\"No, thank you!\"",
+      "pt": "\"Não, agradeço!\""
+    },
+    {
+      "id": "1-1_0715_dream:360",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"Ugh, i-it's not embarrassing at all. A-After all, we're all girls...\"",
+      "pt": "\"Ugh, n-não é nada vergonhoso. A-Afinal de contas, somos todas garotas...\""
+    },
+    {
+      "id": "1-1_0715_dream:361",
+      "kind": "dialogue",
+      "speaker": "Tsukasa",
+      "en": "\"I feel a little better now that you're naked too.\"",
+      "pt": "\"Agora me sinto um pouco melhor, já que você também está nu.\""
+    },
+    {
+      "id": "1-1_0715_dream:362",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"Y-Yeah. Anyway, start the next round already.\"",
+      "pt": "\"É-é. Enfim, já comecem a próxima rodada.\""
+    },
+    {
+      "id": "1-1_0715_dream:363",
+      "kind": "dialogue",
+      "speaker": "Tsukasa",
+      "en": "\"Yeah. We can't back down now.\"",
+      "pt": "\"Sim. Não podemos recuar agora.\""
+    },
+    {
+      "id": "1-1_0715_dream:364",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Ooh...\"",
+      "pt": "\"Oh...\""
+    },
+    {
+      "id": "1-1_0715_dream:365",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"Wh-What are you looking at?!\"",
+      "pt": "\"Quem - O que você tá olhando?!\""
+    },
+    {
+      "id": "1-1_0715_dream:366",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"N-Nothing. I was thinking that it's kind of weird having just the two of you naked here in the living room.\"",
+      "pt": "\"N-Nada. Eu estava pensando que é meio estranho termos só vocês duas nu aqui no quarto.\""
+    },
+    {
+      "id": "1-1_0715_dream:367",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"Y-You don't have to say it!\"",
+      "pt": "\"V-Você não precisa dizer isso!\""
+    },
+    {
+      "id": "1-1_0715_dream:368",
+      "kind": "dialogue",
+      "speaker": "Tsukasa",
+      "en": "\"You dummy! W-We're trying not to think about it!\"",
+      "pt": "\"Seu idiota! Nós estamos tentando não pensar nisso!\""
+    },
+    {
+      "id": "1-1_0715_dream:369",
+      "kind": "narration",
+      "speaker": null,
+      "en": "The two of them suddenly turned beet-red. They almost looked like they were going to cry.",
+      "pt": "Os dois de repente ficaram vermelhos como sangue. Eles quase pareciam prestes a chorar."
+    },
+    {
+      "id": "1-1_0715_dream:370",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"C-Can we call this whole thing off now?\"",
+      "pt": "\"Podemos cancelar toda essa situação agora?\""
+    },
+    {
+      "id": "1-1_0715_dream:371",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"What are you saying? There's no way we can stop now.\"",
+      "pt": "\"O que você tá dizendo? Não tem como a gente parar agora.\""
+    },
+    {
+      "id": "1-1_0715_dream:372",
+      "kind": "dialogue",
+      "speaker": "Tsukasa",
+      "en": "\"We can't stop after coming this far.\"",
+      "pt": "\"Não podemos parar depois de terem chegado até aqui.\""
+    },
+    {
+      "id": "1-1_0715_dream:373",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"Let's do our best, Tsukasa.\"",
+      "pt": "\"Vamos fazer o nosso melhor, Tsukasa.\""
+    },
+    {
+      "id": "1-1_0715_dream:374",
+      "kind": "dialogue",
+      "speaker": "Tsukasa",
+      "en": "\"Let's do it!\"",
+      "pt": "\"Vamos lá!\""
+    },
+    {
+      "id": "1-1_0715_dream:375",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Y-You don't have to try that hard. It's just a game.\"",
+      "pt": "\"V-Você não precisa se esforçar tanto. É só um jogo.\""
+    },
+    {
+      "id": "1-1_0715_dream:376",
+      "kind": "dialogue",
+      "speaker": "Tsukasa",
+      "en": "\"Yes, we do!\"",
+      "pt": "\"Sim, nós fazemos!\""
+    },
+    {
+      "id": "1-1_0715_dream:377",
+      "kind": "dialogue",
+      "speaker": "Everyone",
+      "en": "\"Who is the K-I-N-G?\"",
+      "pt": "\"Quem é o K-I-N-G?\""
+    },
+    {
+      "id": "1-1_0715_dream:378",
+      "kind": "narration",
+      "speaker": null,
+      "en": "We all picked our lots.",
+      "pt": "Todos escolhemos nossas sortes."
+    },
+    {
+      "id": "1-1_0715_dream:379",
+      "kind": "narration",
+      "speaker": null,
+      "en": "And the result was...",
+      "pt": "E o resultado foi..."
+    },
+    {
+      "id": "1-1_0715_dream:380",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"I'm the king.\"",
+      "pt": "\"Eu sou o rei.\""
+    },
+    {
+      "id": "1-1_0715_dream:381",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"Ahh...\"",
+      "pt": "\"Ah...\""
+    },
+    {
+      "id": "1-1_0715_dream:382",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"Well then, I'll give my order to... number three!\"",
+      "pt": "\"Bem então, vou dar minha ordem para... número três!\""
+    },
+    {
+      "id": "1-1_0715_dream:383",
+      "kind": "narration",
+      "speaker": null,
+      "en": "The same strategy. But I couldn't imagine anyone falling for it at this point.",
+      "pt": "A mesma estratégia. Mas eu não conseguia imaginar que alguém pudesse cair nela nesse momento."
+    },
+    {
+      "id": "1-1_0715_dream:384",
+      "kind": "narration",
+      "speaker": null,
+      "en": "For the record, I held number two, so it had to be Tsukasa or Takashima-san.",
+      "pt": "Para registro, eu fiquei com o número dois, então tinha que ser Tsukasa ou Takashima-san."
+    },
+    {
+      "id": "1-1_0715_dream:385",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"Heheh. Number three is Takashima-san, huh? It shows on your face.\"",
+      "pt": "\"Heheh. O número três é Takashima-san, né? Isso fica claro no seu rosto.\""
+    },
+    {
+      "id": "1-1_0715_dream:386",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"No, it doesn't! There's nothing on my face!\"",
+      "pt": "\"Não, não é! Não tem nada no meu rosto!\""
+    },
+    {
+      "id": "1-1_0715_dream:387",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"Just kidding.\"",
+      "pt": "\"Só brincando.\""
+    },
+    {
+      "id": "1-1_0715_dream:388",
+      "kind": "narration",
+      "speaker": null,
+      "en": "As expected of Kagami, she was a much better strategist than Takashima-san.",
+      "pt": "Como era de se esperar de Kagami, ela era muito melhor estrategista do que Takashima-san."
+    },
+    {
+      "id": "1-1_0715_dream:389",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"That was a bluff. I could tell it wasn't Tsukasa from her face, so I just needed to figure out if it was you or Yuki.\"",
+      "pt": "\"Foi um blefe. Eu podia perceber que não era Tsukasa pelo rosto dela, então só precisava descobrir se era você ou Yuki.\""
+    },
+    {
+      "id": "1-1_0715_dream:390",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"It didn't show on either of your faces, so I went ahead and said it was you. Doesn't cost me anything to say it.\"",
+      "pt": "\"Não ficou evidente em nenhuma das suas faces, então eu avancei e disse que era você. Não me custa nada dizer isso.\""
+    },
+    {
+      "id": "1-1_0715_dream:391",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"If I was wrong, you wouldn't've had that kind of expression. You would've just said 'Huh?' like usual. Even if you try to pretend otherwise, it shows on your face for a moment.\"",
+      "pt": "\"Se eu estivesse errada, você não teria aquela expressão. Você só diria \"Hã?\" como de costume. Mesmo que tente fingir o contrário, isso aparece no seu rosto por um instante.\""
+    },
+    {
+      "id": "1-1_0715_dream:392",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"Ooh... W-Well done.\"",
+      "pt": "\"Oh... M-Muito bem.\""
+    },
+    {
+      "id": "1-1_0715_dream:393",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"So, number three, please take off all your clothes.\"",
+      "pt": "\"Então, número três, por favor, tire todas as suas roupas.\""
+    },
+    {
+      "id": "1-1_0715_dream:394",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"A-All right...\"",
+      "pt": "\"A-Ok...\""
+    },
+    {
+      "id": "1-1_0715_dream:395",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Wait, what the hell is going on here?",
+      "pt": "Espera, o que diabos está acontecendo aqui?"
+    },
+    {
+      "id": "1-1_0715_dream:396",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Takashima-san's face was red, but she took off her clothes as if it were perfectly natural.",
+      "pt": "O rosto de Takashima-san estava vermelho, mas ela tirou suas roupas como se fosse algo perfeitamente natural."
+    },
+    {
+      "id": "1-1_0715_dream:397",
+      "kind": "narration",
+      "speaker": null,
+      "en": "How far did this game have to escalate before they'd be satisfied?",
+      "pt": "Até que ponto o jogo precisava se intensificar para que eles ficassem satisfeitos?"
+    },
+    {
+      "id": "1-1_0715_dream:398",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"I d-did it...\"",
+      "pt": "\"Eu eu fiz isso...\""
+    },
+    {
+      "id": "1-1_0715_dream:399",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"Uh... this is kind of...\"",
+      "pt": "\"Hm... isso é meio que...\""
+    },
+    {
+      "id": "1-1_0715_dream:400",
+      "kind": "dialogue",
+      "speaker": "Tsukasa",
+      "en": "\"Your chest is so big. You're making me feel self-conscious.\"",
+      "pt": "\"Seu peito é tão grande. Você está me deixando sentir vergonha.\""
+    },
+    {
+      "id": "1-1_0715_dream:401",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"P-Please don't say that.\"",
+      "pt": "\"P-Por favor, não diga isso.\""
+    },
+    {
+      "id": "1-1_0715_dream:402",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"But now Takashima-san is naked too, and the next order will be even better.\"",
+      "pt": "\"Mas agora Takashima-san também está nua, e a próxima ordem será ainda melhor.\""
+    },
+    {
+      "id": "1-1_0715_dream:403",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"If you get me again, what exactly are you thinking of making me do?\"",
+      "pt": "\"Se você me pegar de novo, no que exatamente está pensando para me fazer fazer isso?\""
+    },
+    {
+      "id": "1-1_0715_dream:404",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"You'll see next time it happens.\"",
+      "pt": "\"A próxima vez que isso acontecer, você vai ver.\""
+    },
+    {
+      "id": "1-1_0715_dream:405",
+      "kind": "dialogue",
+      "speaker": "Tsukasa",
+      "en": "\"And Takashima-san, you're...\"",
+      "pt": "\"E Takashima-san, você é...\""
+    },
+    {
+      "id": "1-1_0715_dream:406",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"Since you made me strip, my revenge will be even more embarrassing.\"",
+      "pt": "\"Já que você me fez tirar a roupa, minha vingança será ainda mais embaraçosa.\""
+    },
+    {
+      "id": "1-1_0715_dream:407",
+      "kind": "dialogue",
+      "speaker": "Tsukasa",
+      "en": "\"Ugh... What do you mean by 'embarrassing'?\"",
+      "pt": "\"Ugh... O que você quer dizer com \"embaraçoso\"?\""
+    },
+    {
+      "id": "1-1_0715_dream:408",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"What are you imagining, Tsukasa?\"",
+      "pt": "\"Tsukasa, você está imaginando o quê?\""
+    },
+    {
+      "id": "1-1_0715_dream:409",
+      "kind": "dialogue",
+      "speaker": "Tsukasa",
+      "en": "\"Hmm... Well, if we get Yuki, I guess we should make her strip too?\"",
+      "pt": "\"Hmm... Bem, se conseguirmos a Yuki, acho que deveríamos fazer ela se depillar também?\""
+    },
+    {
+      "id": "1-1_0715_dream:410",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"M-Me too?\"",
+      "pt": "\"Eu também?\""
+    },
+    {
+      "id": "1-1_0715_dream:411",
+      "kind": "dialogue",
+      "speaker": "Tsukasa",
+      "en": "\"Yeah, and if it's Onee-chan, I can make her put her clothes back on. And if it's Takashima-san... Heheh.\"",
+      "pt": "\"É, e se for Onee-chan, eu posso fazer ela colocar suas roupas de volta. E se for Takashima-san... Heheh.\""
+    },
+    {
+      "id": "1-1_0715_dream:412",
+      "kind": "dialogue",
+      "speaker": "Tsukasa",
+      "en": "\"I'll have her do something you might see in an eroge.\"",
+      "pt": "\"Vou fazer ela fazer algo que você talvez veja em um eroge.\""
+    },
+    {
+      "id": "1-1_0715_dream:413",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"E-Eroge?\"",
+      "pt": "\"E-eroge?\""
+    },
+    {
+      "id": "1-1_0715_dream:414",
+      "kind": "dialogue",
+      "speaker": "Tsukasa",
+      "en": "\"Yeah. There are devilish games that are said to corrupt your mind once you play them. Rumors speak of games where every embarrassing situation imaginable is on display.\"",
+      "pt": "\"Sim. Há jogos demoníacos que dizem corromper a mente de quem os joga. Há rumores sobre jogos em que todas as situações vergonhosas que se possa imaginar estão expostas.\""
+    },
+    {
+      "id": "1-1_0715_dream:415",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"B-But something like that could only exist in some fictional world.\"",
+      "pt": "\"B- Mas algo assim só poderia existir em algum mundo fictício.\""
+    },
+    {
+      "id": "1-1_0715_dream:416",
+      "kind": "dialogue",
+      "speaker": "Tsukasa",
+      "en": "\"No. Sometimes at night when I get sleepy, I have trouble telling the difference between fantasy and reality... Or when I'm drinking, heheheh.\"",
+      "pt": "\"Não. Às vezes, à noite, quando fico sonolenta, tenho dificuldade para distinguir entre fantasia e realidade... Ou quando estou bebendo, heheheh.\""
+    },
+    {
+      "id": "1-1_0715_dream:417",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Y-You shouldn't do that, Tsukasa.",
+      "pt": "V-Você não deveria fazer isso, Tsukasa."
+    },
+    {
+      "id": "1-1_0715_dream:418",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"Well then, there's no holding back in the next round.\"",
+      "pt": "\"Bem, então, na próxima rodada não vai ter mais nada a esconder.\""
+    },
+    {
+      "id": "1-1_0715_dream:419",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"Yeah, no holding back. After you made us do this, we're going to make you do something really kinky.\"",
+      "pt": "\"É, sem controle nenhum. Depois que você nos fez fazer isso, vamos fazer você fazer algo bem kinky mesmo.\""
+    },
+    {
+      "id": "1-1_0715_dream:420",
+      "kind": "narration",
+      "speaker": null,
+      "en": "She was talking about \"kinky\" stuff already?",
+      "pt": "Ela já estava falando de coisas \"eróticas\"?"
+    },
+    {
+      "id": "1-1_0715_dream:421",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Well, let's get started...\"",
+      "pt": "\"Bem, vamos começar...\""
+    },
+    {
+      "id": "1-1_0715_dream:422",
+      "kind": "nvl",
+      "speaker": null,
+      "en": "Everyone",
+      "pt": "Todos"
+    },
+    {
+      "id": "1-1_0715_dream:423",
+      "kind": "dialogue",
+      "speaker": "Everyone",
+      "en": "\"Yeah!\"",
+      "pt": "\"Sim!\""
+    },
+    {
+      "id": "1-1_0715_dream:424",
+      "kind": "dialogue",
+      "speaker": "Everyone",
+      "en": "\"Yeah!\"",
+      "pt": "\"Sim!\""
+    },
+    {
+      "id": "1-1_0715_dream:425",
+      "kind": "narration",
+      "speaker": null,
+      "en": "We mixed up the lots again.",
+      "pt": "Reunimos os grupos de novo."
+    },
+    {
+      "id": "1-1_0715_dream:426",
+      "kind": "dialogue",
+      "speaker": "Everyone",
+      "en": "\"Who is the K-I-N-G?\"",
+      "pt": "\"Quem é o K-I-N-G?\""
+    },
+    {
+      "id": "1-1_0715_dream:427",
+      "kind": "narration",
+      "speaker": null,
+      "en": "We pulled our lots, and for the first time...",
+      "pt": "Nós tiramos nossos lotes, e pela primeira vez..."
+    },
+    {
+      "id": "1-1_0715_dream:428",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Huh?\"",
+      "pt": "\"Hã?\""
+    },
+    {
+      "id": "1-1_0715_dream:429",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"Excuse me...\"",
+      "pt": "\"Desculpe...\""
+    },
+    {
+      "id": "1-1_0715_dream:430",
+      "kind": "dialogue",
+      "speaker": "Tsukasa",
+      "en": "\"Did you...\"",
+      "pt": "\"Você...\""
+    },
+    {
+      "id": "1-1_0715_dream:431",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"Yuki is the king?\"",
+      "pt": "\"Yuki é o rei?\""
+    },
+    {
+      "id": "1-1_0715_dream:432",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Ahaha. Looks like it.\"",
+      "pt": "\"Ahaha. Parece mesmo.\""
+    },
+    {
+      "id": "1-1_0715_dream:433",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Normally I'd joke around and say, \"I'll have all of your heads!\" or something to that effect, but the atmosphere was kind of tense.",
+      "pt": "Normalmente eu brincaria e diria: \"Vou pegar todas as suas cabeças!\" ou algo do tipo, mas a atmosfera estava meio tensa."
+    },
+    {
+      "id": "1-1_0715_dream:434",
+      "kind": "narration",
+      "speaker": null,
+      "en": "I wondered if there was any order I could give that would lighten the mood.",
+      "pt": "Pensei se havia alguma ordem que eu pudesse dar para aliviar o clima."
+    },
+    {
+      "id": "1-1_0715_dream:435",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"Hmm... Even when I was the king, I never got Yuki's number right.\"",
+      "pt": "\"Hmm... Mesmo quando eu era o rei, nunca consegui acertar o número de Yuki.\""
+    },
+    {
+      "id": "1-1_0715_dream:436",
+      "kind": "dialogue",
+      "speaker": "Tsukasa",
+      "en": "\"Why are you the one that got to be king?\"",
+      "pt": "\"Por que você é quem tem que ser o rei?\""
+    },
+    {
+      "id": "1-1_0715_dream:437",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"Come on, this is the part where we're supposed to get you, not the other way around.\"",
+      "pt": "\"Vamos, essa é a parte em que nós deveríamos te pegar, não o contrário.\""
+    },
+    {
+      "id": "1-1_0715_dream:438",
+      "kind": "narration",
+      "speaker": null,
+      "en": "They were awfully impudent considering they were talking to the king.",
+      "pt": "Eles eram terrivelmente descarados, considerando que estavam falando com o rei."
+    },
+    {
+      "id": "1-1_0715_dream:439",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"What were you guys going to do if you got my number? Probably something terrible, right?\"",
+      "pt": "\"Vocês iam fazer o quê se conseguiram meu número? Provavelmente algo terrível, né?\""
+    },
+    {
+      "id": "1-1_0715_dream:440",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"Not at all. I was going to ask for a kiss.\"",
+      "pt": "\"De jeito nenhum. Eu ia pedir um beijo.\""
+    },
+    {
+      "id": "1-1_0715_dream:441",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"What?!\"",
+      "pt": "\"O quê?!\""
+    },
+    {
+      "id": "1-1_0715_dream:442",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"I'm sure that's not what the other two had in mind, but that's what I wanted to ask for.\"",
+      "pt": "\"Tenho certeza de que não foi isso que os outros dois tinham em mente, mas foi isso que eu queria perguntar.\""
+    },
+    {
+      "id": "1-1_0715_dream:443",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"Why do you assume we had something else in mind?!\"",
+      "pt": "\"Por que você presume que tínhamos outra coisa em mente?!\""
+    },
+    {
+      "id": "1-1_0715_dream:444",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"Well then, what were you thinking of?\"",
+      "pt": "\"Bem, então, do que você estava pensando?\""
+    },
+    {
+      "id": "1-1_0715_dream:445",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"Oh, um... It's not like that was my goal, but... I was just thinking, if that's how it ended up, that might not be bad, either...\"",
+      "pt": "\"Ah, hm... Não foi esse o meu objetivo, mas... Eu só estava pensando: se isso acabou assim, talvez também não seja tão ruim...\""
+    },
+    {
+      "id": "1-1_0715_dream:446",
+      "kind": "dialogue",
+      "speaker": "Tsukasa",
+      "en": "\"That's right. Now then, your majesty, first of all, please state your order.\"",
+      "pt": "\"Isso mesmo. Então, Vossa Majestade, em primeiro lugar, por favor, declare sua ordem.\""
+    },
+    {
+      "id": "1-1_0715_dream:447",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Wh-Why are the rules different for me?\"",
+      "pt": "\"P-Por que as regras são diferentes para mim?\""
+    },
+    {
+      "id": "1-1_0715_dream:448",
+      "kind": "dialogue",
+      "speaker": "Tsukasa",
+      "en": "\"Yuki, this is the part where one of us was supposed to be the king, so show us that you're fit to rule.\"",
+      "pt": "\"Yuki, essa é a parte em que uma de nós deveria ser a rainha, então mostre que você está à altura de governar.\""
+    },
+    {
+      "id": "1-1_0715_dream:449",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"How am I supposed to do that?\"",
+      "pt": "\"Como é que eu vou fazer isso?\""
+    },
+    {
+      "id": "1-1_0715_dream:450",
+      "kind": "dialogue",
+      "speaker": "Tsukasa",
+      "en": "\"Give the people what they want. If you do that, the public opinion of you will soar.\"",
+      "pt": "\"Dê às pessoas o que elas querem. Se você fizer isso, a opinião pública sobre você vai subir como uma montanha.\""
+    },
+    {
+      "id": "1-1_0715_dream:451",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Even if I do, it's not like there's one single thing all of you want.\"",
+      "pt": "\"Mesmo que eu faça isso, não é como se todos vocês quisessem só uma única coisa.\""
+    },
+    {
+      "id": "1-1_0715_dream:452",
+      "kind": "dialogue",
+      "speaker": "Tsukasa",
+      "en": "\"Everyone wants a kiss from you.\"",
+      "pt": "\"Todos querem um beijo seu.\""
+    },
+    {
+      "id": "1-1_0715_dream:453",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Everyone wants to kiss me...\"",
+      "pt": "\"Todos querem me beijar...\""
+    },
+    {
+      "id": "1-1_0715_dream:454",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"What?!\"",
+      "pt": "\"O quê?!\""
+    },
+    {
+      "id": "1-1_0715_dream:455",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Th-That doesn't make any sense. I mean, Tsukasa, there's no way you want to kiss me, right?\"",
+      "pt": "\"Is-só não faz sentido. Quer dizer, Tsukasa, é impossível que você queira me beijar, né?\""
+    },
+    {
+      "id": "1-1_0715_dream:456",
+      "kind": "dialogue",
+      "speaker": "Tsukasa",
+      "en": "\"No. I did think of ordering you to kiss me if I got the chance.\"",
+      "pt": "\"Não. Eu realmente pensei em pedir que você me beijasse, se tivesse a oportunidade.\""
+    },
+    {
+      "id": "1-1_0715_dream:457",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"Ts-Tsukasa...\"",
+      "pt": "\"Tsukasa...\""
+    },
+    {
+      "id": "1-1_0715_dream:458",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"But, Kagami...\"",
+      "pt": "\"Mas, Kagami...\""
+    },
+    {
+      "id": "1-1_0715_dream:459",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"I-I just said it, didn't I? I wouldn't mind...\"",
+      "pt": "\"Eu eu só disse isso, né? Eu não me importaria...\""
+    },
+    {
+      "id": "1-1_0715_dream:460",
+      "kind": "narration",
+      "speaker": null,
+      "en": "......",
+      "pt": "......"
+    },
+    {
+      "id": "1-1_0715_dream:461",
+      "kind": "narration",
+      "speaker": null,
+      "en": "But why?",
+      "pt": "Mas por quê?"
+    },
+    {
+      "id": "1-1_0715_dream:462",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Why are they all after my lips?",
+      "pt": "Por que todos eles estão atrás dos meus lábios?"
+    },
+    {
+      "id": "1-1_0715_dream:463",
+      "kind": "narration",
+      "speaker": null,
+      "en": "These idiots are drunk. They're acting on their natural impulses. No, this isn't even natural.",
+      "pt": "Esses idiotas estão bêbados. Eles agem de acordo com seus impulsos naturais. Não, isso nem é natural."
+    },
+    {
+      "id": "1-1_0715_dream:464",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"U-Um... we're the same sex, you know?\"",
+      "pt": "\"Hã... nós somos do mesmo sexo, sabia?\""
+    },
+    {
+      "id": "1-1_0715_dream:465",
+      "kind": "dialogue",
+      "speaker": "Tsukasa",
+      "en": "\"We won't make you if you don't want to.\"",
+      "pt": "\"Se você não quiser, nós não farão você.\""
+    },
+    {
+      "id": "1-1_0715_dream:466",
+      "kind": "narration",
+      "speaker": null,
+      "en": "I-I...",
+      "pt": "Eu-eu..."
+    },
+    {
+      "id": "1-1_0715_dream:467",
+      "kind": "narration",
+      "speaker": null,
+      "en": "I should decide?",
+      "pt": "Eu devo decidir?"
+    },
+    {
+      "id": "1-1_0715_dream:468",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Even though we were all girls?",
+      "pt": "Mesmo que fôssemos todas meninas?"
+    },
+    {
+      "id": "1-1_0715_dream:469",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"A-All right... I'll do it.\"",
+      "pt": "\"A-Tá bom... Eu vou fazer isso.\""
+    },
+    {
+      "id": "1-1_0715_dream:470",
+      "kind": "narration",
+      "speaker": null,
+      "en": "I was the king. I should've been the one to decide the order, but for some reason I gave in to their demands.",
+      "pt": "Eu era o rei. Eu deveria ter sido quem decidisse a ordem, mas, por algum motivo, cedi às exigências deles."
+    },
+    {
+      "id": "1-1_0715_dream:471",
+      "kind": "narration",
+      "speaker": null,
+      "en": "I was probably drunk too. I wasn't sure, but that was probably it.",
+      "pt": "Eu provavelmente também estava bêbada. Não tinha certeza, mas era provavelmente isso."
+    },
+    {
+      "id": "1-1_0715_dream:472",
+      "kind": "narration",
+      "speaker": null,
+      "en": "If I wasn't, there's no way I would've said yes. Normally, there's no way I'd kiss another girl.",
+      "pt": "Se eu não fosse assim, de jeito nenhum eu teria concordado. Normalmente, de jeito nenhum eu beijaria outra garota."
+    },
+    {
+      "id": "1-1_0715_dream:473",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"Uhh.\"",
+      "pt": "\"Hã.\""
+    },
+    {
+      "id": "1-1_0715_dream:474",
+      "kind": "dialogue",
+      "speaker": "Tsukasa",
+      "en": "\"Sh-She'll do it...\"",
+      "pt": "\"E-Ela vai fazer...\""
+    },
+    {
+      "id": "1-1_0715_dream:475",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"Well then, what number?\"",
+      "pt": "\"Bem então, qual número?\""
+    },
+    {
+      "id": "1-1_0715_dream:476",
+      "kind": "narration",
+      "speaker": null,
+      "en": "What number? I had no idea who had what number.",
+      "pt": "Qual número? Eu não fazia ideia de quem tinha qual número."
+    },
+    {
+      "id": "1-1_0715_dream:477",
+      "kind": "narration",
+      "speaker": null,
+      "en": "What should I do?",
+      "pt": "O que eu devo fazer?"
+    },
+    {
+      "id": "1-1_0715_dream:478",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Number one!\"",
+      "pt": "\"Número um!\""
+    },
+    {
+      "id": "1-1_0715_dream:479",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"Huh? U-Uh... Really?\"",
+      "pt": "\"Hã? U-Uh... Sério?\""
+    },
+    {
+      "id": "1-1_0715_dream:480",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Okay, I'll change it.\"",
+      "pt": "\"Tá bom, vou mudar.\""
+    },
+    {
+      "id": "1-1_0715_dream:481",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"What do you mean?!\"",
+      "pt": "\"Como assim?!\""
+    },
+    {
+      "id": "1-1_0715_dream:482",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"But I mean, you don't really want to do it, right?\"",
+      "pt": "\"Mas quer dizer, você na verdade não quer fazer isso, né?\""
+    },
+    {
+      "id": "1-1_0715_dream:483",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"Why do you think that?!\"",
+      "pt": "\"Por que você acha isso?!\""
+    },
+    {
+      "id": "1-1_0715_dream:484",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"I thought you were just being obstinate like usual.\"",
+      "pt": "\"Achei que você só estivesse sendo teimosa, como de costume.\""
+    },
+    {
+      "id": "1-1_0715_dream:485",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"It would be a shame to force you to do it if you didn't want to.\"",
+      "pt": "\"Seria uma pena forçar você a fazer isso se você não quisesse.\""
+    },
+    {
+      "id": "1-1_0715_dream:486",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"You dummy...\"",
+      "pt": "\"Seu idiota...\""
+    },
+    {
+      "id": "1-1_0715_dream:487",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Huh?\"",
+      "pt": "\"Hã?\""
+    },
+    {
+      "id": "1-1_0715_dream:488",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"Just now, you gave your order! The order is absolute! Yuki!\"",
+      "pt": "\"Agora mesmo você deu a ordem! A ordem é absoluta! Yuki!\""
+    },
+    {
+      "id": "1-1_0715_dream:489",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Huh?\"",
+      "pt": "\"Hã?\""
+    },
+    {
+      "id": "1-1_0715_dream:490",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Her naked body pressed up against mine, and just like that...",
+      "pt": "O corpo nu dela pressionou o meu, e assim mesmo..."
+    },
+    {
+      "id": "1-1_0715_dream:491",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Mmpph.\"",
+      "pt": "\"Mmpph.\""
+    },
+    {
+      "id": "1-1_0715_dream:492",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"Haa...\"",
+      "pt": "\"Haa...\""
+    },
+    {
+      "id": "1-1_0715_dream:493",
+      "kind": "narration",
+      "speaker": null,
+      "en": "What?",
+      "pt": "O quê?"
+    },
+    {
+      "id": "1-1_0715_dream:494",
+      "kind": "narration",
+      "speaker": null,
+      "en": "What's happening?",
+      "pt": "O que está acontecendo?"
+    },
+    {
+      "id": "1-1_0715_dream:495",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Kagami was kissing me... Hey!\n&",
+      "pt": "Kagami estava me beijando... Ei!"
+    },
+    {
+      "id": "1-1_0715_dream:496",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Not just that, she was pushing her tongue inside my mouth.",
+      "pt": "Não é só isso: ela estava inserindo a língua dentro da minha boca."
+    },
+    {
+      "id": "1-1_0715_dream:497",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"Pch, haa... Yuki.\"",
+      "pt": "\"Pch, haa... Yuki.\""
+    },
+    {
+      "id": "1-1_0715_dream:498",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Mm, hmm?!\"",
+      "pt": "\"Hmm, hein?!\""
+    },
+    {
+      "id": "1-1_0715_dream:499",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Wh-What? Why?",
+      "pt": "O-O quê? Por quê?"
+    },
+    {
+      "id": "1-1_0715_dream:500",
+      "kind": "narration",
+      "speaker": null,
+      "en": "I was surprised she kissed me, but I was even more surprised by something else.",
+      "pt": "Fiquei surpresa por ela ter me beijado, mas fiquei ainda mais surpresa com outra coisa."
+    },
+    {
+      "id": "1-1_0715_dream:501",
+      "kind": "narration",
+      "speaker": null,
+      "en": "My heart was beating so fast.",
+      "pt": "Meu coração batia tão rápido."
+    },
+    {
+      "id": "1-1_0715_dream:502",
+      "kind": "narration",
+      "speaker": null,
+      "en": "It was like...",
+      "pt": "Era como..."
+    },
+    {
+      "id": "1-1_0715_dream:503",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Maybe I'm actually...",
+      "pt": "Talvez eu na verdade seja..."
+    },
+    {
+      "id": "1-1_0715_dream:504",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"I did it.\"",
+      "pt": "\"Eu fiz isso.\""
+    },
+    {
+      "id": "1-1_0715_dream:505",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Uwhoa.\"",
+      "pt": "\"Uhuau.\""
+    },
+    {
+      "id": "1-1_0715_dream:506",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"It was my first kiss...\"",
+      "pt": "\"Foi o meu primeiro beijo...\""
+    },
+    {
+      "id": "1-1_0715_dream:507",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"It was mine too! A-And I lost it to a girl!\"",
+      "pt": "\"Também era meu! A- E eu perdi pra uma garota!\""
+    },
+    {
+      "id": "1-1_0715_dream:508",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"S-Sorry. Was it unpleasant?\"",
+      "pt": "\"Eu... Desculpa. Foi desconfortável?\""
+    },
+    {
+      "id": "1-1_0715_dream:509",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Uhh...\"",
+      "pt": "\"Hm...\""
+    },
+    {
+      "id": "1-1_0715_dream:510",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Kagami looked up at me with tearful eyes.",
+      "pt": "Kagami olhou para mim com olhos cheios de lágrimas."
+    },
+    {
+      "id": "1-1_0715_dream:511",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Wh-Why did she react like that? Kagami wouldn't react like that, would she?",
+      "pt": "Quem - Por que ela reagiu assim? Kagami não reagiria assim, né?"
+    },
+    {
+      "id": "1-1_0715_dream:512",
+      "kind": "narration",
+      "speaker": null,
+      "en": "When she looked at me like that...",
+      "pt": "Quando ela me olhou assim..."
+    },
+    {
+      "id": "1-1_0715_dream:513",
+      "kind": "narration",
+      "speaker": null,
+      "en": "I...",
+      "pt": "Eu..."
+    },
+    {
+      "id": "1-1_0715_dream:514",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Um... it wasn't unpleasant, but...\"",
+      "pt": "\"Um... não foi desagradável, mas...\""
+    },
+    {
+      "id": "1-1_0715_dream:515",
+      "kind": "narration",
+      "speaker": null,
+      "en": "I couldn't meet her eyes. I couldn't look straight at her.",
+      "pt": "Eu não conseguia olhar nos olhos dela. Eu não conseguia encará-la diretamente."
+    },
+    {
+      "id": "1-1_0715_dream:516",
+      "kind": "narration",
+      "speaker": null,
+      "en": "I couldn't look at her.",
+      "pt": "Eu não conseguia olhar para ela."
+    },
+    {
+      "id": "1-1_0715_dream:517",
+      "kind": "narration",
+      "speaker": null,
+      "en": "This feeling...",
+      "pt": "Essa sensação..."
+    },
+    {
+      "id": "1-1_0715_dream:518",
+      "kind": "narration",
+      "speaker": null,
+      "en": "It was like...",
+      "pt": "Foi como..."
+    },
+    {
+      "id": "1-1_0715_dream:519",
+      "kind": "dialogue",
+      "speaker": "Tsukasa",
+      "en": "\"I'm so jealous, Onee-chan.\"",
+      "pt": "\"Eu tô tão invejosa, Onee-chan.\""
+    },
+    {
+      "id": "1-1_0715_dream:520",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"You really wanted to kiss her too?\"",
+      "pt": "\"Você também realmente queria beijá-la?\""
+    },
+    {
+      "id": "1-1_0715_dream:521",
+      "kind": "dialogue",
+      "speaker": "Tsukasa",
+      "en": "\"Huh? You say that like the rest of us were just joking around.\"",
+      "pt": "\"Hã? Você diz isso como se todos nós estivéssemos só brincando.\""
+    },
+    {
+      "id": "1-1_0715_dream:522",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"Th-That's not what I mean. It's just...\"",
+      "pt": "\"É - É isso que eu não quero dizer. É só...\""
+    },
+    {
+      "id": "1-1_0715_dream:523",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"...\"",
+      "pt": "\"...\""
+    },
+    {
+      "id": "1-1_0715_dream:524",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Well then, can we call that the last round?\"",
+      "pt": "\"Bem, então, podemos chamar isso de última rodada?\""
+    },
+    {
+      "id": "1-1_0715_dream:525",
+      "kind": "narration",
+      "speaker": null,
+      "en": "I don't even know what would have happened if I let them keep playing any further than this.",
+      "pt": "Eu nem sei o que teria acontecido se eu tivesse deixado eles continuarem jogando mais do que isso."
+    },
+    {
+      "id": "1-1_0715_dream:526",
+      "kind": "narration",
+      "speaker": null,
+      "en": "We were already at the point where I couldn't even look straight at Kagami.",
+      "pt": "Já estávamos no ponto em que eu nem conseguia olhar diretamente para Kagami."
+    },
+    {
+      "id": "1-1_0715_dream:527",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"Y-Yeah, let's...\"",
+      "pt": "\"É-é, vamos...\""
+    },
+    {
+      "id": "1-1_0715_dream:528",
+      "kind": "dialogue",
+      "speaker": "Tsukasa",
+      "en": "\"It's not fair to quit before the rest of us get a chance.\"",
+      "pt": "\"Não é justo desistir antes que o resto de nós tenha uma chance.\""
+    },
+    {
+      "id": "1-1_0715_dream:529",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"She's right. It's late, and the cold has sobered us up.\"",
+      "pt": "\"Ela está certa. Já está tarde, e o frio nos fez racionalizar.\""
+    },
+    {
+      "id": "1-1_0715_dream:530",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Takashima-san started putting her clothes back on.",
+      "pt": "Takashima-san começou a colocar suas roupas de volta."
+    },
+    {
+      "id": "1-1_0715_dream:531",
+      "kind": "dialogue",
+      "speaker": "Tsukasa",
+      "en": "\"I guess so. And it's kind of weird to be sitting around naked in the living room.\"",
+      "pt": "\"Acho que sim. E é meio estranho ficar sentado sem roupas no salão de estar.\""
+    },
+    {
+      "id": "1-1_0715_dream:532",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"Hehe... Though we kind of got used to that.\"",
+      "pt": "\"Hehe... Mas a gente já meio que se acostumou com isso.\""
+    },
+    {
+      "id": "1-1_0715_dream:533",
+      "kind": "dialogue",
+      "speaker": "Tsukasa",
+      "en": "\"I didn't.\"",
+      "pt": "\"Eu não.\""
+    },
+    {
+      "id": "1-1_0715_dream:534",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Tsukasa started putting her clothes back on too.",
+      "pt": "Tsukasa também começou a colocar suas roupas de volta."
+    },
+    {
+      "id": "1-1_0715_dream:535",
+      "kind": "narration",
+      "speaker": null,
+      "en": "I couldn't believe the King Game ended with everyone but me completely naked.",
+      "pt": "Eu não conseguia acreditar que o Jogo do Rei terminou com todos, exceto eu, completamente nus."
+    },
+    {
+      "id": "1-1_0715_dream:536",
+      "kind": "narration",
+      "speaker": null,
+      "en": "I felt like the game helped me sort out my uncertain feelings.",
+      "pt": "Senti que o jogo me ajudou a organizar meus sentimentos incertos."
+    },
+    {
+      "id": "1-1_0715_dream:537",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Though I was still trying my hardest not to think about them.",
+      "pt": "Embora eu ainda estivesse fazendo o meu melhor para não pensar neles."
+    },
+    {
+      "id": "1-1_0715_dream:538",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Number two!\"",
+      "pt": "\"Número dois!\""
+    },
+    {
+      "id": "1-1_0715_dream:539",
+      "kind": "dialogue",
+      "speaker": "Tsukasa",
+      "en": "\"Huh? R-Really?\"",
+      "pt": "\"Hã? S-Sério?\""
+    },
+    {
+      "id": "1-1_0715_dream:540",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Wait, you mean...\"",
+      "pt": "\"Espera, você quer dizer...\""
+    },
+    {
+      "id": "1-1_0715_dream:541",
+      "kind": "dialogue",
+      "speaker": "Tsukasa",
+      "en": "\"Yeah, that's me.\"",
+      "pt": "\"Sim, sou eu.\""
+    },
+    {
+      "id": "1-1_0715_dream:542",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"U-Uh, maybe I should change the order.\"",
+      "pt": "\"Hã, talvez eu deva trocar a ordem.\""
+    },
+    {
+      "id": "1-1_0715_dream:543",
+      "kind": "dialogue",
+      "speaker": "Tsukasa",
+      "en": "\"You shouldn't say mean things like that.\"",
+      "pt": "\"Você não deveria dizer coisas maldosas assim.\""
+    },
+    {
+      "id": "1-1_0715_dream:544",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"B-But I mean, it's not like you want to do it either. You just went with the flow, right?\"",
+      "pt": "\"B- Mas quer dizer, não é como se você também quisesse fazer isso. Você só seguiu o fluxo, né?\""
+    },
+    {
+      "id": "1-1_0715_dream:545",
+      "kind": "dialogue",
+      "speaker": "Tsukasa",
+      "en": "\"I said it last night, Yuki.\"",
+      "pt": "\"Eu disse isso ontem à noite, Yuki.\""
+    },
+    {
+      "id": "1-1_0715_dream:546",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Huh?\"",
+      "pt": "\"Hã?\""
+    },
+    {
+      "id": "1-1_0715_dream:547",
+      "kind": "dialogue",
+      "speaker": "Tsukasa",
+      "en": "\"I'll give up if you say you don't want to, but if you don't mind, it would make me really happy if I could kiss you.\"",
+      "pt": "\"Eu desisto se você disser que não quer, mas, se não se importar, isso me deixaria muito feliz se eu pudesse beijar você.\""
+    },
+    {
+      "id": "1-1_0715_dream:548",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Y-You mean...\"",
+      "pt": "\"V-Você quer dizer...\""
+    },
+    {
+      "id": "1-1_0715_dream:549",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"The order is final, Yuki.\"",
+      "pt": "\"A ordem é definitiva, Yuki.\""
+    },
+    {
+      "id": "1-1_0715_dream:550",
+      "kind": "dialogue",
+      "speaker": "Tsukasa",
+      "en": "\"Onee-chan...\"",
+      "pt": "\"Onee-chan...\""
+    },
+    {
+      "id": "1-1_0715_dream:551",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"Go ahead, Yuki. Do it.\"",
+      "pt": "\"Vá em frente, Yuki. Faça isso.\""
+    },
+    {
+      "id": "1-1_0715_dream:552",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Uh...\"",
+      "pt": "\"Hm...\""
+    },
+    {
+      "id": "1-1_0715_dream:553",
+      "kind": "narration",
+      "speaker": null,
+      "en": "While I was deliberating, Tsukasa suddenly drew near.",
+      "pt": "Enquanto eu estava ponderando, Tsukasa de repente se aproximou."
+    },
+    {
+      "id": "1-1_0715_dream:554",
+      "kind": "dialogue",
+      "speaker": "Tsukasa",
+      "en": "\"Ey!\"",
+      "pt": "\"Ei!\""
+    },
+    {
+      "id": "1-1_0715_dream:555",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Her naked body pressed up against me. Even compared to the other girls, Tsukasa's body was thin and delicate. It felt like I might break her if I wasn't careful.",
+      "pt": "Seu corpo nu encostou-se em mim. Mesmo comparado às outras garotas, o corpo de Tsukasa era magro e delicado. Era como se eu pudesse quebrá-la se não tivesse cuidado."
+    },
+    {
+      "id": "1-1_0715_dream:556",
+      "kind": "dialogue",
+      "speaker": "Tsukasa",
+      "en": "\"If you don't want to, just say so.\"",
+      "pt": "\"Se você não quiser, só diga.\""
+    },
+    {
+      "id": "1-1_0715_dream:557",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Uh, no... It's not that I don't want to, really... b-but... ?!\"",
+      "pt": "\"Uh, não... Não é que eu não queira, de verdade... mas...?!\""
+    },
+    {
+      "id": "1-1_0715_dream:558",
+      "kind": "dialogue",
+      "speaker": "Tsukasa",
+      "en": "\"Mm...\"",
+      "pt": "\"Mm...\""
+    },
+    {
+      "id": "1-1_0715_dream:559",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Is this really Tsukasa?\n&",
+      "pt": "É mesmo a Tsukasa?"
+    },
+    {
+      "id": "1-1_0715_dream:560",
+      "kind": "narration",
+      "speaker": null,
+      "en": "She suddenly brought her lips to mine.",
+      "pt": "Ela de repente aproximou os lábios aos meus."
+    },
+    {
+      "id": "1-1_0715_dream:561",
+      "kind": "narration",
+      "speaker": null,
+      "en": "And Tsukasa was...",
+      "pt": "E Tsukasa era..."
+    },
+    {
+      "id": "1-1_0715_dream:562",
+      "kind": "dialogue",
+      "speaker": "Tsukasa",
+      "en": "\"Mm... Hmm...\"",
+      "pt": "\"Mm... Hmm...\""
+    },
+    {
+      "id": "1-1_0715_dream:563",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Her tongue was pushing at my closed lips. Was she trying to kiss me even more deeply?",
+      "pt": "A língua dela estava pressionando meus lábios fechados. Será que ela estava tentando beijar-me ainda mais profundamente?"
+    },
+    {
+      "id": "1-1_0715_dream:564",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Mm, hmm?!\"",
+      "pt": "\"Mm, hmm?!\""
+    },
+    {
+      "id": "1-1_0715_dream:565",
+      "kind": "narration",
+      "speaker": null,
+      "en": "I slowly opened my mouth, and her tongue darted in.",
+      "pt": "Eu abri a boca lentamente, e sua língua se enfiou lá dentro."
+    },
+    {
+      "id": "1-1_0715_dream:566",
+      "kind": "dialogue",
+      "speaker": "Tsukasa",
+      "en": "\"Haa... Hmm, hmm...\"",
+      "pt": "\"Haa... Hmm, hmm...\""
+    },
+    {
+      "id": "1-1_0715_dream:567",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Hhm?\"",
+      "pt": "\"Hm?\""
+    },
+    {
+      "id": "1-1_0715_dream:568",
+      "kind": "narration",
+      "speaker": null,
+      "en": "My mind went numb.",
+      "pt": "Minha mente ficou entorpecida."
+    },
+    {
+      "id": "1-1_0715_dream:569",
+      "kind": "narration",
+      "speaker": null,
+      "en": "I couldn't believe how good the inside of another girl's mouth felt.",
+      "pt": "Eu não conseguia acreditar como era gostoso o interior da boca de outra garota."
+    },
+    {
+      "id": "1-1_0715_dream:570",
+      "kind": "narration",
+      "speaker": null,
+      "en": "That's all that went through my mind.",
+      "pt": "Isso foi tudo o que passou pela minha cabeça."
+    },
+    {
+      "id": "1-1_0715_dream:571",
+      "kind": "narration",
+      "speaker": null,
+      "en": "It felt so good.",
+      "pt": "Isso foi tão bom."
+    },
+    {
+      "id": "1-1_0715_dream:572",
+      "kind": "narration",
+      "speaker": null,
+      "en": "So good that I was hit with an urge to push her to the ground, right here...\n&",
+      "pt": "Tão bom que tive vontade de empurrar ela para o chão, bem aqui..."
+    },
+    {
+      "id": "1-1_0715_dream:573",
+      "kind": "narration",
+      "speaker": null,
+      "en": "But of course I couldn't do that.",
+      "pt": "Mas, claro que eu não podia fazer isso."
+    },
+    {
+      "id": "1-1_0715_dream:574",
+      "kind": "narration",
+      "speaker": null,
+      "en": "But I couldn't push her away either.",
+      "pt": "Mas eu também não conseguia afastá-la."
+    },
+    {
+      "id": "1-1_0715_dream:575",
+      "kind": "dialogue",
+      "speaker": "Tsukasa",
+      "en": "\"Mmhaa... haa... Mmm...\"",
+      "pt": "\"Mmhaa... haa... Mmm...\""
+    },
+    {
+      "id": "1-1_0715_dream:576",
+      "kind": "narration",
+      "speaker": null,
+      "en": "I couldn't have imagined her doing this before tonight. She was lusting after me, thrusting her tongue deep inside my mouth.",
+      "pt": "Eu não poderia imaginar que ela faria isso antes desta noite. Ela estava ardendo por mim, empurrando sua língua profundamente dentro da minha boca."
+    },
+    {
+      "id": "1-1_0715_dream:577",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Her privates rubbed up against my thigh.",
+      "pt": "Suas partes íntimas roçaram meu quadril."
+    },
+    {
+      "id": "1-1_0715_dream:578",
+      "kind": "narration",
+      "speaker": null,
+      "en": "I felt something moist dripping down my leg from the spot she was touching.",
+      "pt": "Senti algo úmido escorrendo pela minha perna, vindo do local onde ela estava tocando."
+    },
+    {
+      "id": "1-1_0715_dream:579",
+      "kind": "narration",
+      "speaker": null,
+      "en": "At this rate...",
+      "pt": "Nesse ritmo..."
+    },
+    {
+      "id": "1-1_0715_dream:580",
+      "kind": "narration",
+      "speaker": null,
+      "en": "If this kept up...",
+      "pt": "Se isso continuasse assim..."
+    },
+    {
+      "id": "1-1_0715_dream:581",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Even if she was drunk, we were standing in front of everyone.",
+      "pt": "Mesmo que ela estivesse bêbada, estávamos parados na frente de todos."
+    },
+    {
+      "id": "1-1_0715_dream:582",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Wait, y-you're overdoing it.\"",
+      "pt": "\"Espera, você tá exagerando.\""
+    },
+    {
+      "id": "1-1_0715_dream:583",
+      "kind": "dialogue",
+      "speaker": "Tsukasa",
+      "en": "\"Huh? Did I do something wrong?\"",
+      "pt": "\"Hã? Eu fiz algo errado?\""
+    },
+    {
+      "id": "1-1_0715_dream:584",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"N-No, but... Well...\"",
+      "pt": "\"N-Não, mas... Bem...\""
+    },
+    {
+      "id": "1-1_0715_dream:585",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Tsukasa looked at me.",
+      "pt": "Tsukasa olhou para mim."
+    },
+    {
+      "id": "1-1_0715_dream:586",
+      "kind": "narration",
+      "speaker": null,
+      "en": "But I couldn't return her gaze.",
+      "pt": "Mas eu não consegui retribuir o olhar dela."
+    },
+    {
+      "id": "1-1_0715_dream:587",
+      "kind": "narration",
+      "speaker": null,
+      "en": "My heart was pounding just from looking at her face.",
+      "pt": "Meu coração batia forte só de olhar para o rosto dela."
+    },
+    {
+      "id": "1-1_0715_dream:588",
+      "kind": "dialogue",
+      "speaker": "Tsukasa",
+      "en": "\"You were my first kiss.\"",
+      "pt": "\"Você foi meu primeiro beijo.\""
+    },
+    {
+      "id": "1-1_0715_dream:589",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Tsukasa said that with a laugh, but I couldn't believe she could kiss someone so erotically if it was her first time.",
+      "pt": "Tsukasa disse isso com um sorriso, mas eu não conseguia acreditar que ela pudesse beijar alguém de forma tão erótica se fosse sua primeira vez."
+    },
+    {
+      "id": "1-1_0715_dream:590",
+      "kind": "narration",
+      "speaker": null,
+      "en": "My leg was cold. My thigh was still drenched from before.",
+      "pt": "Minha perna estava fria. Meu quadril ainda estava encharcado do antes."
+    },
+    {
+      "id": "1-1_0715_dream:591",
+      "kind": "narration",
+      "speaker": null,
+      "en": "When I looked closely, Tsukasa's thighs were covered with the same liquid.",
+      "pt": "Quando olhei de perto, as coxas de Tsukasa estavam cobertas do mesmo líquido."
+    },
+    {
+      "id": "1-1_0715_dream:592",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Wh-Why do you look so happy?\"",
+      "pt": "\"Yuki: Por que você está tão feliz?\""
+    },
+    {
+      "id": "1-1_0715_dream:593",
+      "kind": "dialogue",
+      "speaker": "Tsukasa",
+      "en": "\"Because I enjoyed it. Didn't you?\"",
+      "pt": "\"Porque eu gostei disso. Você também não gostou?\""
+    },
+    {
+      "id": "1-1_0715_dream:594",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"No, it's not that I disliked it. Uh...\"",
+      "pt": "\"Não, não é que eu não tenha gostado disso. Hm...\""
+    },
+    {
+      "id": "1-1_0715_dream:595",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"...\"",
+      "pt": "\"...\""
+    },
+    {
+      "id": "1-1_0715_dream:596",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Well then, can we call that the last round?\"",
+      "pt": "\"Bem, então, podemos chamar isso de última rodada?\""
+    },
+    {
+      "id": "1-1_0715_dream:597",
+      "kind": "narration",
+      "speaker": null,
+      "en": "I don't even know what would have happened if I allowed the game to continue.",
+      "pt": "Eu nem sei o que teria acontecido se eu tivesse deixado o jogo continuar."
+    },
+    {
+      "id": "1-1_0715_dream:598",
+      "kind": "narration",
+      "speaker": null,
+      "en": "We were already at the point where I couldn't even look straight at Tsukasa.",
+      "pt": "Já estávamos no ponto em que eu nem conseguia olhar diretamente para Tsukasa."
+    },
+    {
+      "id": "1-1_0715_dream:599",
+      "kind": "dialogue",
+      "speaker": "Tsukasa",
+      "en": "\"Are you fine with that, Onee-chan?\"",
+      "pt": "\"Onee-chan, você está bem com isso?\""
+    },
+    {
+      "id": "1-1_0715_dream:600",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"I don't mind. It kind of feels like that was the climax.\"",
+      "pt": "\"Não me importo. Parece que foi mais ou menos o clímax.\""
+    },
+    {
+      "id": "1-1_0715_dream:601",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"You're right. It's getting late, and the cold has sobered us up a lot.\"",
+      "pt": "\"Você está certa. Já está tarde, e o frio nos deixou bem mais sóbrios.\""
+    },
+    {
+      "id": "1-1_0715_dream:602",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Takashima-san started putting her clothes back on.",
+      "pt": "Takashima-san começou a vestir-se novamente."
+    },
+    {
+      "id": "1-1_0715_dream:603",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"Even in summer, you'll catch a cold if you run around naked. Come on, Tsukasa, put your clothes back on.\"",
+      "pt": "\"Mesmo no verão, você vai pegar um resfriado se ficar correndo pelado. Vamos lá, Tsukasa, coloque suas roupas de volta.\""
+    },
+    {
+      "id": "1-1_0715_dream:604",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Kagami started getting dressed too.",
+      "pt": "Kagami também começou a se vestir."
+    },
+    {
+      "id": "1-1_0715_dream:605",
+      "kind": "narration",
+      "speaker": null,
+      "en": "I couldn't believe the King Game ended with everyone but me completely naked.",
+      "pt": "Eu não conseguia acreditar que o Jogo do Rei terminou com todos, exceto eu, completamente nus."
+    },
+    {
+      "id": "1-1_0715_dream:606",
+      "kind": "narration",
+      "speaker": null,
+      "en": "I felt like the game helped me sort out my uncertain feelings.",
+      "pt": "Senti que o jogo me ajudou a organizar meus sentimentos incertos."
+    },
+    {
+      "id": "1-1_0715_dream:607",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Though I was still trying my hardest not to think about them.",
+      "pt": "Embora eu ainda estivesse fazendo o meu melhor para não pensar nelas."
+    },
+    {
+      "id": "1-1_0715_dream:608",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Number three!\"",
+      "pt": "\"Número três!\""
+    },
+    {
+      "id": "1-1_0715_dream:609",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"That's me.\"",
+      "pt": "\"É eu.\""
+    },
+    {
+      "id": "1-1_0715_dream:610",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"Wha-!\"",
+      "pt": "\"Quê?!\""
+    },
+    {
+      "id": "1-1_0715_dream:611",
+      "kind": "dialogue",
+      "speaker": "Tsukasa",
+      "en": "\"Ugh.\"",
+      "pt": "\"Argh.\""
+    },
+    {
+      "id": "1-1_0715_dream:612",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"Well then, excuse me.\"",
+      "pt": "\"Bem então, desculpe-me.\""
+    },
+    {
+      "id": "1-1_0715_dream:613",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Ah.\"",
+      "pt": "\"Ah.\""
+    },
+    {
+      "id": "1-1_0715_dream:614",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"Mm... smooch.\"",
+      "pt": "\"Hmm... beijo.\""
+    },
+    {
+      "id": "1-1_0715_dream:615",
+      "kind": "narration",
+      "speaker": null,
+      "en": "I closed my eyes.",
+      "pt": "Fechei os olhos."
+    },
+    {
+      "id": "1-1_0715_dream:616",
+      "kind": "narration",
+      "speaker": null,
+      "en": "But there was no need. She just gave me a kiss on the cheek.",
+      "pt": "Mas não havia necessidade. Ela simplesmente me deu um beijo na bochecha."
+    },
+    {
+      "id": "1-1_0715_dream:617",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"On the ch-cheek?\"",
+      "pt": "\"No rosto da bochecha?\""
+    },
+    {
+      "id": "1-1_0715_dream:618",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"Yes. Isn't that enough?\"",
+      "pt": "\"Sim. Is isso não é o suficiente?\""
+    },
+    {
+      "id": "1-1_0715_dream:619",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Well, uh... I guess...\"",
+      "pt": "\"Bem, hm... Acho que...\""
+    },
+    {
+      "id": "1-1_0715_dream:620",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"Well then, shall we call it a night?\"",
+      "pt": "\"Bem, então, vamos chamar isso de uma noite?\""
+    },
+    {
+      "id": "1-1_0715_dream:621",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"You want to end it now?\"",
+      "pt": "\"Você quer acabar com isso agora?\""
+    },
+    {
+      "id": "1-1_0715_dream:622",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"Yes. I'm sorry. My prank went a little too far. I don't want to know what might happen if we let the game escalate any further.\"",
+      "pt": "\"Sim. Desculpe. Meu truque foi um pouco demais. Não quero saber o que pode acontecer se deixarmos o jogo escalar ainda mais.\""
+    },
+    {
+      "id": "1-1_0715_dream:623",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"You're right. Besides, I think we've all sobered up from the cold. Maybe we overdid it.\"",
+      "pt": "\"Você tem razão. Além disso, acho que todos já nos recuperamos do choque. Talvez tenhamos exagerado.\""
+    },
+    {
+      "id": "1-1_0715_dream:624",
+      "kind": "dialogue",
+      "speaker": "Tsukasa",
+      "en": "\"Ahaha. Maybe we let it escalate a bit too far.\"",
+      "pt": "\"Ahaha. Talvez tenhamos deixado a situação se complicar um pouco demais.\""
+    },
+    {
+      "id": "1-1_0715_dream:625",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"That's right. And it's getting late, too.\"",
+      "pt": "\"Isso mesmo. E também está ficando tarde.\""
+    },
+    {
+      "id": "1-1_0715_dream:626",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Takashima-san started putting her clothes back on.",
+      "pt": "Takashima-san começou a colocar suas roupas de volta."
+    },
+    {
+      "id": "1-1_0715_dream:627",
+      "kind": "dialogue",
+      "speaker": "Tsukasa",
+      "en": "\"Ahaha. It's kind of scary playing with you guys. We got a bit reckless.\"",
+      "pt": "\"Ahaha. É meio assustador brincar com vocês. Fomos um pouco imprudentes.\""
+    },
+    {
+      "id": "1-1_0715_dream:628",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"Well, you really shouldn't kiss someone just for the sake of a prank anyway.\"",
+      "pt": "\"Bem, de qualquer forma você realmente não deveria beijar alguém só por causa de uma peça.\""
+    },
+    {
+      "id": "1-1_0715_dream:629",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Kagami started getting dressed too.",
+      "pt": "Kagami também começou a se vestir."
+    },
+    {
+      "id": "1-1_0715_dream:630",
+      "kind": "narration",
+      "speaker": null,
+      "en": "I couldn't believe the King Game ended with everyone but me completely naked.",
+      "pt": "Eu não conseguia acreditar que o Jogo do Rei terminou com todos, exceto eu, completamente nus."
+    },
+    {
+      "id": "1-1_0715_dream:631",
+      "kind": "narration",
+      "speaker": null,
+      "en": "But I was glad it didn't go any further than that.",
+      "pt": "Mas fiquei aliviada por não ter ido além disso."
+    },
+    {
+      "id": "1-1_0715_dream:632",
+      "kind": "narration",
+      "speaker": null,
+      "en": "I was relieved at that, if nothing else.",
+      "pt": "Fiquei alivi por isso, pelo menos."
+    },
+    {
+      "id": "1-1_0715_dream:633",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"As if I could do something like that!\"",
+      "pt": "\"Como se eu pudesse fazer algo assim!\""
+    },
+    {
+      "id": "1-1_0715_dream:634",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Number one, number two, number three! Put on your clothes!\"",
+      "pt": "\"Número um, número dois, número três! Vista suas roupas!\""
+    },
+    {
+      "id": "1-1_0715_dream:635",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"Huh?\"",
+      "pt": "\"Hã?\""
+    },
+    {
+      "id": "1-1_0715_dream:636",
+      "kind": "dialogue",
+      "speaker": "Tsukasa",
+      "en": "\"You mean...\"",
+      "pt": "\"Você quer dizer...\""
+    },
+    {
+      "id": "1-1_0715_dream:637",
+      "kind": "dialogue",
+      "speaker": "Zakuro",
+      "en": "\"Understood. If that is the king's command, we must obey.\"",
+      "pt": "\"Entendido. Se esse é o comando do rei, devemos obedecer.\""
+    },
+    {
+      "id": "1-1_0715_dream:638",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Takashima-san started getting dressed.",
+      "pt": "Takashima-san começou a se vestir."
+    },
+    {
+      "id": "1-1_0715_dream:639",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"Th-That's right. If we can put our clothes back on, that's perfect.\"",
+      "pt": "\"É-é certo. Se conseguirmos colocar nossas roupas de volta, isso é perfeito.\""
+    },
+    {
+      "id": "1-1_0715_dream:640",
+      "kind": "dialogue",
+      "speaker": "Tsukasa",
+      "en": "\"Yeah. She's the king, so her word is law.\"",
+      "pt": "\"Sim. Ela é a rainha, então sua palavra é lei.\""
+    },
+    {
+      "id": "1-1_0715_dream:641",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"That's right. This was just a little prank. You shouldn't kiss someone for something like that. Ahaha.\"",
+      "pt": "\"Isso mesmo. Isso foi só um pequeno truque. Você não deveria beijar alguém por algo assim. Ahaha.\""
+    },
+    {
+      "id": "1-1_0715_dream:642",
+      "kind": "dialogue",
+      "speaker": "Tsukasa",
+      "en": "\"We kind of got carried away since we were all drunk, but I think the cold is starting to sober us up.\"",
+      "pt": "\"Nós meio que nos excedemos porque estávamos todos bêbados, mas acho que o frio está começando a nos tirar o álcool da cabeça.\""
+    },
+    {
+      "id": "1-1_0715_dream:643",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Kagami and Tsukasa started dressing too.",
+      "pt": "Kagami e Tsukasa também começaram a se vestir."
+    },
+    {
+      "id": "1-1_0715_dream:644",
+      "kind": "dialogue",
+      "speaker": "Yuki",
+      "en": "\"Let's call it a night, then?\"",
+      "pt": "\"Vamos chamar isso de noite, então?\""
+    },
+    {
+      "id": "1-1_0715_dream:645",
+      "kind": "dialogue",
+      "speaker": "Kagami",
+      "en": "\"Yeah. It's pretty late.\"",
+      "pt": "\"Sim. Já tá bem tarde.\""
+    },
+    {
+      "id": "1-1_0715_dream:646",
+      "kind": "dialogue",
+      "speaker": "Tsukasa",
+      "en": "\"We played a bit too much, didn't we?\"",
+      "pt": "\"Nós jogamos um pouco demais, não foi?\""
+    },
+    {
+      "id": "1-1_0715_dream:647",
+      "kind": "narration",
+      "speaker": null,
+      "en": "I couldn't believe the King Game ended with everyone but me completely naked.",
+      "pt": "Eu não conseguia acreditar que o Jogo do Rei terminou com todos, menos eu, completamente nus."
+    },
+    {
+      "id": "1-1_0715_dream:648",
+      "kind": "narration",
+      "speaker": null,
+      "en": "Though I was glad it didn't go any further than this.",
+      "pt": "Embora eu tenha ficado aliviada por não ter ido além disso."
+    },
+    {
+      "id": "1-1_0715_dream:649",
+      "kind": "narration",
+      "speaker": null,
+      "en": "I was relieved at that, if nothing else.",
+      "pt": "Fiquei alivi por isso, pelo menos."
+    }
+  ]
+}

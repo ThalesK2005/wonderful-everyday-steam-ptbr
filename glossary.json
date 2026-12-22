@@ -1,0 +1,91 @@
+{
+  "characters": {
+    "Yuki Minakami": {
+      "gender": "feminino",
+      "voice": "Protagonista do Capítulo 1 (Down the Rabbit-Hole). Estudante inteligente, observadora, sarcástica, confiante e poética. Usa linguagem natural e expressiva em PT-BR com as amigas, e um tom perspicaz/irônico em seus monólogos internos."
+    },
+    "Zakuro Takashima": {
+      "gender": "feminino",
+      "voice": "Gentil, sonhadora, educada, introspectiva e um pouco melancólica. Adora literatura e filosofia; fala com delicadeza e certa formalidade (usa '-san' com Yuki)."
+    },
+    "Kagami Wakatsuki": {
+      "gender": "feminino",
+      "voice": "Gêmea mais velha. Extrovertida, energética, provocadora, falante e espirituosa. Brinca constantemente com Yuki e usa um português bem coloquial e animado."
+    },
+    "Tsukasa Wakatsuki": {
+      "gender": "feminino",
+      "voice": "Gêmea mais nova. Doce, tímida, educada e quieta; costuma gaguejar quando fica envergonhada ou surpresa ('S-Sim...', 'E-Espera...')."
+    },
+    "Takuji Mamiya": {
+      "gender": "masculino",
+      "voice": "Colega de classe introvertido e esquisito no Cap. 1; nos capítulos seguintes mostra-se ansioso, intenso e obcecado."
+    },
+    "Ayana Otonashi": {
+      "gender": "feminino",
+      "voice": "Garota misteriosa, serena e enigmática. Fala com calma quase etérea, muitas vezes em tom filosófico ou profético."
+    },
+    "Hasaki Mamiya": {
+      "gender": "feminino",
+      "voice": "Irmã mais nova de Takuji. Quieta, protetora, séria e direta."
+    },
+    "Kimika Tachibana": {
+      "gender": "feminino",
+      "voice": "Amiga leal de Zakuro. Emotiva, determinada e afetuosa."
+    },
+    "Tomosane Yuuki": {
+      "gender": "masculino",
+      "voice": "Frio, direto, realista e protetor; fala de maneira seca e objetiva."
+    },
+    "Riruru": {
+      "gender": "feminino",
+      "voice": "Energética, dramática e excêntrica."
+    },
+    "Miu": {
+      "gender": "feminino",
+      "voice": "Personagem ligada à família/memórias de Yuki; tom afetuoso e marcante."
+    }
+  },
+  "speakerLabels": {
+    "Everyone": "Todos",
+    "Doll": "Boneca",
+    "Mysterious Person": "Pessoa Misteriosa",
+    "Book": "Livro",
+    "Old Man": "Senhor",
+    "Old Lady": "Senhora",
+    "Male Student": "Estudante",
+    "Female Student": "Estudante"
+  },
+  "terms": {
+    "Down the Rabbit-Hole": "Toca do Coelho",
+    "It's My Own Invention": "É Minha Própria Invenção",
+    "Looking-Glass Insects": "Insetos do Espelho",
+    "Jabberwocky": "Jaguadarte",
+    "Which Dreamed It": "Quem Sonhou",
+    "Wonderful Everyday": "Dias Maravilhosos",
+    "Prologue": "Prólogo",
+    "July 10th": "10 de Julho",
+    "July 12th": "12 de Julho",
+    "July 13th": "13 de Julho",
+    "July 14th": "14 de Julho",
+    "July 15th": "15 de Julho",
+    "July 16th": "16 de Julho",
+    "July 17th": "17 de Julho",
+    "July 18th": "18 de Julho",
+    "July 19th": "19 de Julho",
+    "July 20th": "20 de Julho",
+    "Kitao Academy": "Academia Kitao",
+    "Cyrano de Bergerac": "Cyrano de Bergerac",
+    "Night on the Galactic Railroad": "Noite na Ferrovia Galáctica",
+    "Tractatus Logico-Philosophicus": "Tractatus Logico-Philosophicus",
+    "Whereof one cannot speak, thereof one must be silent.": "Sobre aquilo de que não se pode falar, deve-se calar.",
+    "The world is everything that is the case.": "O mundo é tudo o que é o caso.",
+    "The limits of my language mean the limits of my world.": "Os limites da minha linguagem significam os limites do meu mundo."
+  },
+  "literaryReferences": [
+    "Cyrano de Bergerac (Edmond Rostand): versos recitados no prólogo e ao longo do Cap. 1 devem soar poéticos, líricos e teatrais em português.",
+    "Alice no País das Maravilhas / Através do Espelho (Lewis Carroll): títulos de capítulos e metáforas de sonho, espelho e toca do coelho.",
+    "Tractatus Logico-Philosophicus (Ludwig Wittgenstein): proposições filosóficas sobre linguagem, mundo e silêncio — usar tradução filosófica consagrada em português.",
+    "Noite na Ferrovia Galáctica (Kenji Miyazawa): referências a Campanella, Giovanni, o trem noturno e a Via Láctea.",
+    "Falas com 'Takashima-san', 'Minakami-san', 'Wakatsuki-san' devem manter os honoríficos '-san'/'-chan'/'-kun' presentes no texto em inglês."
+  ]
+}

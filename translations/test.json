@@ -1,0 +1,20 @@
+{
+  "arc": "data01999.arc",
+  "script": "test",
+  "entries": [
+    {
+      "id": "test:1",
+      "kind": "narration",
+      "speaker": null,
+      "en": "It wasn't very far. The school was just a few stations down the line, in Suginomiya.",
+      "pt": "Não estava muito longe. A escola ficava apenas algumas estações adiante, em Suginomiya."
+    },
+    {
+      "id": "test:2",
+      "kind": "narration",
+      "speaker": null,
+      "en": "test end.",
+      "pt": "Test finalizado."
+    }
+  ]
+}
